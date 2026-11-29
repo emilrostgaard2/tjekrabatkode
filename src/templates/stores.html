@@ -4,11 +4,11 @@
 {{ breadcrumbs(crumbs) }}
 <section class="sec" style="padding-top:18px"><div class="wrap">
  <h1>Alle butikker A-Å</h1>
- <p style="color:var(--ink-2)">{{ N_STORES }} butikker med rabatkoder og tilbud. Tal i grønt = antal aktive koder.</p>
+ <p style="color:var(--ink-2)">{{ N_STORES }} butikker, vi følger. Tallet i grønt viser, hvor mange aktive rabatkoder butikken har lige nu.</p>
  <input id="storeFilter" type="search" placeholder="Filtrér butikker…" style="width:100%;max-width:420px;height:46px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:inherit;margin:8px 0 18px" aria-label="Filtrér butikker">
  <nav class="az-nav" aria-label="Bogstaver">{% for k,_ in groups %}<a href="#l-{{ k }}">{{ k }}</a>{% endfor %}</nav>
  {% for k, ss in groups %}
- <div class="az-group" id="l-{{ k }}"><h3>{{ k }}</h3><ul class="az-list">{% for s in ss %}<li><a href="{{ s.url }}">{{ s.name }} rabatkode</a>{% if s.n_codes %}<b>{{ s.n_codes }}</b>{% endif %}</li>{% endfor %}</ul></div>
+ <div class="az-group" id="l-{{ k }}"><h2>{{ k }}</h2><ul class="az-list">{% for s in ss %}<li><a href="{{ s.url }}">{{ s.name }} rabatkode</a>{% if s.n_codes %}<b>{{ s.n_codes }}</b>{% endif %}</li>{% endfor %}</ul></div>
  {% endfor %}
 </div></section>
 {% endblock %}

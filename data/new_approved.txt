@@ -212,3 +212,11 @@
 12943|119193|ra-genbrug.dk|Smykker og genbrugsfund.
 12960|119373|vakuumini.dk|Håndholdt vakuumforsegler.
 12977|119325|goblend.dk|GoBlender 3.0 – bærbar smoothie-blender.
+7693|74163|comtek.dk|Alarm, netværk, wifi og IT-udstyr, som COMTEK selv har testet og afprøvet.
+7913|76795|www.livingnature.dk|Naturplakater, børneplakater og laserskårne træprodukter som verdenskort, festpynt og julepynt.
+8992|89040|nautii.dk|Danskejet sexshop med sexlegetøj og tilbehør. Diskret levering.
+9464|93890|plakana.dk|Personlige plakater, som kunden selv tilpasser i en editor med live-visning.
+12239|114823|easyclean.dk|Rengøringswebshop med elektriske rengøringsbørster, støvsugere og robotvinduespudsere. Produkter fra 49 kr. til 4.000 kr.
+12789|118096|danskebilleder.net|Fotokunst af fotografen Martin Søby: plakater fra dansk natur og danske byer samt abstrakt kunst på lærred.
+12827|118177|houselab.dk|Møbler, belysning, tekstiler og boligtilbehør med fokus på unikt design.
+12830|118628|sugarpilots.com|Håndlavede, personlige slikkepinde med navn, tekst eller logo til bryllup, konfirmation og events.

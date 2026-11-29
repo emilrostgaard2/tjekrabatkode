@@ -8,48 +8,43 @@
   <div>
    <h1>{{ s.name }} rabatkode{% if s.h1v %}: {{ s.h1v }} rabat{% endif %} – {{ MONTH }}</h1>
    <p class="sub">{% if s.n_codes %}{{ s.n_codes }} aktiv{{ 'e' if s.n_codes>1 }} rabatkode{{ 'r' if s.n_codes>1 }}{% elif s.codes %}Aktuelt tilbud{% else %}Ingen aktiv kode lige nu{% endif %} · {{ s.host }}</p>
-   <span class="upd"><i></i>Opdateret {{ DATE_DK }} – koder fra {{ s.name }} via Partner-ads</span>
+   <span class="upd"><i></i>Tjekket {{ DATE_DK }} <span class="upd-src">· koder udsendt af {{ s.name }} via Partner-ads</span></span>
   </div>
  </header>
- {% if c.intro %}<p class="prose" style="color:var(--ink-2);font-size:1.05rem">{{ c.intro }}</p>{% endif %}
+ <p class="answer"><strong>Har {{ s.name }} en rabatkode?</strong> {{ answer }}</p>
 </div>
 <div class="wrap layout">
  <div>
   <section class="list" aria-label="Rabatkoder og tilbud">
   {% for x in s.codes %}{{ row(s, x, loop.first and s.codes|length > 1) }}{% endfor %}
   {% if not s.codes %}
-   <div class="empty"><h2 style="font-size:1.15rem">Ingen aktiv rabatkode til {{ s.name }} lige nu</h2><p>{{ s.name }} har ikke udsendt en rabatkode, der gælder i øjeblikket. Vi opdaterer siden, så snart der kommer en ny. Indtil da kan du se butikkens aktuelle tilbud.</p><a class="btn" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener">Se tilbud hos {{ s.name }} →</a></div>
+   <div class="empty"><p style="margin:0 0 12px">Vi viser kun koder, som butikken selv har udsendt, så her står ingen kode, før {{ s.name }} sender en ny.</p><a class="btn" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener">Se tilbud hos {{ s.name }} →</a></div>
   {% endif %}
   </section>
 
-  <section class="box" style="margin-top:22px">
-   <h2>Sådan bruger du din {{ s.name }} rabatkode</h2>
-   <ol class="steps">
-    <li>Klik på <strong>"Vis rabatkode"</strong> ovenfor. Koden kopieres, og {{ s.name }} åbner i en ny fane.</li>
-    <li>Læg de varer, du vil købe, i kurven på {{ s.host }}.</li>
-    <li>Find feltet <strong>"Rabatkode"</strong> i kurven eller ved betalingen, og indsæt koden (Ctrl/Cmd + V).</li>
-    <li>Tryk "Anvend" og tjek, at rabatten er trukket fra totalen, før du betaler.</li>
-   </ol>
-  </section>
+  {% if s.n_codes %}
+  <p class="howto">Koden indsættes i feltet til rabatkode i kurven på {{ s.host }}, før du betaler.{% if terms_hint %} Betingelser: {{ terms_hint }}{% endif %} <a href="/saadan-bruger-du-en-rabatkode/">Se guiden, hvis koden ikke virker</a>.</p>
+  {% endif %}
 
-  {% if c.about %}
-  <section class="box prose" style="max-width:none">
+  {% if c.intro or c.about %}
+  <section class="box prose" style="max-width:none;margin-top:22px">
    <h2>Om {{ s.name }}</h2>
-   <p>{{ c.about }}</p>
+   {% if c.intro %}<p>{{ c.intro }}</p>{% endif %}
+   {% if c.about %}<p>{{ c.about }}</p>{% endif %}
   </section>
   {% endif %}
 
   {% if c.tips %}
   <section class="box">
-   <h2>Spar mere hos {{ s.name }}</h2>
+   <h2>Værd at vide, før du handler hos {{ s.name }}</h2>
    <ul class="check">{% for t in c.tips %}<li>{{ t }}</li>{% endfor %}</ul>
   </section>
   {% endif %}
 
-  {{ faqblock(faq, 'Spørgsmål om ' ~ s.name ~ ' rabatkoder') }}
+  {{ faqblock(faq, 'Spørgsmål og svar om ' ~ s.name) }}
 
   <section style="margin-top:22px">
-   <h2>Lignende butikker med rabatkoder</h2>
+   <h2>Andre butikker i {{ s.cat|lower }}</h2>
    <div class="rel">{% for r in related %}<a href="{{ r.url }}">{{ mono(r) }}<span>{{ r.name }}{% if r.best_label %}<br><small style="color:var(--brand)">{{ r.best_label }}</small>{% endif %}</span></a>{% endfor %}</div>
   </section>
  </div>
@@ -74,7 +69,7 @@
    </div>
    <div class="box author">
     <span class="mono" aria-hidden="true">TR</span>
-    <div>Opdateret af <a href="/om-os/">{{ OWNER or ('redaktionen på ' ~ NAME) }}</a><br><small>Koderne kommer direkte fra {{ s.name }}</small></div>
+    <div>Tjekket af <a href="/om-os/">{{ OWNER or ('redaktionen på ' ~ NAME) }}</a><br><small><a href="/om-os/">Sådan tjekker vi koder</a></small></div>
    </div>
   </div>
  </aside>

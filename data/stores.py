@@ -170,3 +170,26 @@ CODES = {
  "7003": [dict(kind="code", code="rabat10", value="10%", title="10% rabat", terms="", expires=None)],
  "9875": [dict(kind="code", code="Givmig2", value="2%", title="2% rabat", terms="", expires=None)],
 }
+
+# ---- Tilføjet 29.11.2026: flere koder og tilbud fra annoncørernes program-info i Partner-ads ----
+def _add(pid, **kw):
+    kw.setdefault("terms", ""); kw.setdefault("expires", None); kw.setdefault("code", "")
+    CODES.setdefault(pid, []).append(kw)
+
+_add("8033", kind="code", code="F9XJ6MRY", value="10%", title="10% rabat på udvalgte brands", terms="Gælder Celestials, Bound, Pleaser, Mr. Dixon, Sustain og Lovelii. Kan ikke kombineres med andre koder.")
+_add("8033", kind="code", code="875WTSW4", value="Gave", title="Gratis glidecreme med i købet", terms="Produktet tilføjes automatisk, når koden bruges. Kan ikke kombineres med andre koder.")
+_add("8033", kind="code", code="SR5CCU7B", value="Gave", title="Gratis pakke kondomer med i købet", terms="Produktet tilføjes automatisk, når koden bruges. Kan ikke kombineres med andre koder.")
+_add("11704", kind="code", code="FRIFRAGT48", value="Fri fragt", title="Fri fragt til pakkeshop", terms="1 gang pr. kunde. Gælder kun levering til pakkeshop.")
+_add("12102", kind="code", code="juli", value="15%", title="15% rabat hos PawFix")
+_add("10060", kind="deal", value="3 for 2", title="Tag 3, betal for 2", terms="Tilbuddet er oplyst af Djævlehuen.")
+_add("11666", kind="deal", value="15-20%", title="15% ved mere end to sæt, 20% ved mere end fem", terms="Rabatten trækkes automatisk fra i kurven.")
+_add("12446", kind="deal", value="10%", title="10% rabat ved tilmelding til nyhedsbrev")
+_add("10901", kind="deal", value="10%", title="10% rabatkode ved tilmelding til nyhedsbrev", terms="Butikken har også pakketilbud, bl.a. 2 grydeorganizere for 599 kr.")
+_add("12977", kind="deal", value="15%", title="15% på din første GoBlender via nyhedsbrevet", terms="Tilmeld dig nyhedsbrevet på goblend.dk for at få rabatten.")
+_add("11199", kind="deal", value="15%", title="15% rabat ved tilmelding til nyhedsbrev", terms="Rabatkoden sendes ved tilmelding.")
+_add("9952", kind="deal", value="10%", title="10% rabat som medlem af Songshape Family")
+_add("12642", kind="deal", value="5%", title="5% rabat ved tilmelding til nyhedsbrev")
+_add("10144", kind="deal", value="2%", title="2% loyalitetsrabat på alle køb", terms="10% loyalitetsrabat på stop madspild-programmet.")
+_add("12260", kind="deal", value="Deal", title="Ny ugens deal hver mandag")
+_add("11630", kind="deal", value="Fri fragt", title="Gratis fragt og gratis retur")
+_add("12601", kind="deal", value="Fri fragt", title="Fri fragt ved køb over 499 kr.")

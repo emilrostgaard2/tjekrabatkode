@@ -1,561 +1,323 @@
 {
  "billigerobotknive": {
-  "meta_desc": "BilligeRobotknive.dk rabatkode: Se aktuelle tilbud på knive og reservedele til robotplæneklippere, og hold din græsslåning skarp hele sæsonen.",
-  "intro": "Sløve knive giver en robotplæneklipper, der flænser græsset i stedet for at klippe det. Hos BilligeRobotknive.dk finder du knive og reservedele til robotplæneklippere. Lige nu har vi ingen aktiv BilligeRobotknive.dk rabatkode, men vi holder øje med butikken og opdaterer siden, så snart der dukker en kode eller et tilbud op. Indtil da kan du spare ved at købe smart ind.",
-  "about": "BilligeRobotknive.dk er en dansk webshop med et klart fokus: knive og reservedele til robotplæneklippere. Butikken henvender sig til haveejere, der allerede har en robot kørende og gerne vil holde den i god stand uden at skulle forbi en forhandler, hver gang en kniv er slidt. Det vigtigste, du skal være opmærksom på, er kompatibilitet. Robotplæneklippere fra forskellige mærker og modeller bruger ofte forskellige knive og skruer, så tjek din models navn og nummer, før du lægger noget i kurven. Se også efter, om knivene sælges enkeltvis eller i sæt, og sammenlign stykprisen. Tjek desuden fragtprisen i kurven, inden du betaler, så du kender den samlede pris.",
+  "intro": "Sløve knive får en robotplæneklipper til at flænse græsset, så spidserne bliver brune. BilligeRobotknive.dk sælger knive og reservedele til robotplæneklippere og henvender sig til haveejere, der selv skifter knive i løbet af sæsonen.",
+  "about": "Robotplæneklippere bruger små knive, der sidder løst på en roterende skive. Knivene er ikke ens på tværs af mærker. Hullets form, knivens længde og tykkelsen varierer, så find modelnavnet på din klipper og sammenlign med kompatibilitetslisten. Tykkelsen ligger typisk mellem 0,6 og 1 mm. Tykke knive holder længere mod grene og kogler, tynde skærer finere og bruger mindre strøm. Knive med titaniumbelægning er hårdere i overfladen. Skift altid alle knive og skruer på samme tid, så skiven forbliver i balance. De fleste knive har to skær og kan vendes, før de skal kasseres.",
   "tips": [
-   "Køb knive i større pakker, hvis butikken tilbyder det. Robotknive slides løbende, og stykprisen er ofte lavere, når du køber flere ad gangen.",
-   "Saml udskiftning af knive og andre reservedele i én ordre, så du kun betaler fragt én gang i stedet for flere gange i løbet af sæsonen.",
-   "Notér din robotplæneklippers præcise model, før du handler. Et forkert køb og en returforsendelse koster både tid og penge."
+   "Skift skruerne sammen med knivene. Slidte skruer kan knække, og så slynges kniven af skiven.",
+   "Vend knivene midt på sæsonen, hvis de har to skær. Så holder et sæt cirka dobbelt så længe."
   ],
   "faq": [
    {
-    "q": "Har BilligeRobotknive.dk en rabatkode lige nu?",
-    "a": "Nej, der er ikke en aktiv rabatkode til BilligeRobotknive.dk i øjeblikket. Vi opdaterer siden, når butikken lancerer en kode eller en kampagne, så kig gerne forbi igen, før du bestiller nye knive."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos BilligeRobotknive.dk?",
-    "a": "Når der er en kode, kopierer du den fra denne side og indsætter den i rabatfeltet i kurven eller ved kassen. Kontrollér, at prisen bliver justeret, før du gennemfører betalingen."
-   },
-   {
     "q": "Hvor ofte skal knivene på en robotplæneklipper skiftes?",
-    "a": "Det afhænger af græsplænens størrelse, hvor meget robotten kører, og om der ligger grene og sten. Mange producenter anbefaler jævnlige skift. Se din klippers manual, og kig efter flossede græsspidser som tegn på sløve knive."
+    "a": "Producenterne anbefaler typisk hver anden til tredje måned i sæsonen, oftere på store plæner eller hvor der ligger grene og kogler. Flossede, lyse græsspidser efter klipning er tegnet på, at knivene er sløve."
+   },
+   {
+    "q": "Passer alle robotknive til alle klippere?",
+    "a": "Nej. Monteringshullet og knivens mål er forskellige fra mærke til mærke, og nogle modeller bruger faste knive eller stjerneformede klinger. Brug klipperens modelbetegnelse, når du søger, og sammenlign med knivens kompatibilitetsliste."
    }
   ]
  },
  "daily-living": {
-  "meta_desc": "Daily-Living.dk rabatkode: Find aktuelle tilbud på kvalitetsmøbler og brugskunst til hjemmet. Vi opdaterer, når der kommer nye koder.",
-  "intro": "Drømmer du om et nyt spisebord, en lampe eller lidt brugskunst til reolen? Daily-Living.dk sælger kvalitetsmøbler og brugskunst til hjemmet og lover selv fornuftige priser. Vi har ikke en aktiv Daily-Living.dk rabatkode for øjeblikket, men du kan stadig holde udgiften nede ved at følge butikkens aktuelle tilbud og planlægge dine indkøb. Vi opdaterer siden, når en ny kode dukker op.",
-  "about": "Daily-Living.dk er en webshop med møbler og brugskunst til hjemmet. Ifølge butikken selv handler det om kvalitetsmøbler til fornuftige priser, og sortimentet henvender sig til dig, der vil indrette et hjem med både funktionelle møbler og små dekorative detaljer. Når du køber møbler online, er der et par ting, der er værd at tjekke. Mål op derhjemme, før du bestiller, og læs produktbeskrivelsen grundigt for mål, materialer og om møblet leveres samlet eller skal samles. Store varer kan have en anden fragtpris end små, så se den samlede pris i kurven, inden du betaler. Læs også butikkens betingelser for levering og returnering, især hvis du køber større møbler.",
+  "intro": "Møbler og brugskunst til hjemmet er det, Daily-Living.dk sælger. Butikken beskriver selv varerne som kvalitetsmøbler til fornuftige priser og henvender sig til folk, der skal indrette en bolig eller skifte enkelte møbler ud.",
+  "about": "Materialet fortæller mest om, hvor længe et møbel holder. Massivt træ kan slibes og olieres igen, finér er et tyndt lag ægte træ på en plade, og melamin eller folie er en trykt overflade, der ikke kan repareres, når den først er skadet. På sofaer og stole opgives stoffets slidstyrke i Martindale. Omkring 20.000 er nok til almindelig privat brug, og 30.000 eller mere passer til en sofa, der bruges hver dag. Mål døråbninger og trappe, før du bestiller store møbler, og læs, om varen leveres samlet eller som samlesæt. Skuffer med fuldt udtræk og dæmpning er et tegn på bedre beslag.",
   "tips": [
-   "Mål både rummet og døråbninger, før du bestiller større møbler. Det sparer dig for en dyr og besværlig returforsendelse, hvis sofaen ikke kan komme ind.",
-   "Saml større møbelkøb i én ordre i stedet for at bestille løbende. Så betaler du typisk kun for én levering.",
-   "Skriv dig op til butikkens nyhedsbrev, hvis den har et. Webshops med boligindretning sender ofte kampagner og tilbud ud den vej først."
+   "Se efter Martindale-tallet på polstrede møbler. Under 15.000 er tænkt til let brug og pynt, ikke hverdagssofaen."
   ],
   "faq": [
    {
-    "q": "Har Daily-Living.dk en rabatkode lige nu?",
-    "a": "Der er ingen aktiv rabatkode til Daily-Living.dk lige nu. Hold øje med butikkens egne tilbud på webshoppen, og kig forbi denne side igen. Vi tilføjer nye koder, så snart vi får dem."
-   },
-   {
-    "q": "Hvordan indløser jeg en rabatkode hos Daily-Living.dk?",
-    "a": "Kopiér koden fra denne side, læg dine varer i kurven, og indsæt koden i rabatfeltet ved kassen. Tjek, at rabatten er trukket fra totalen, inden du betaler."
-   },
-   {
-    "q": "Hvad skal jeg tjekke, før jeg køber møbler online?",
-    "a": "Se på mål, materialer og om møblet skal samles. Kontrollér også leveringsform og fragtpris for store varer, og læs butikkens returbetingelser, så du ved, hvad der gælder, hvis møblet ikke passer ind."
+    "q": "Hvad er forskellen på massivt træ og finér?",
+    "a": "Massivt træ er gennemgående træ og kan slibes ned flere gange. Finér er et lag ægte træ på typisk under en millimeter, limet på spånplade eller MDF. Finér er billigere og slår sig mindre, men tåler kun let slibning."
    }
   ]
  },
  "gammelholm-copenhagen": {
-  "meta_desc": "Gammelholm Copenhagen rabatkode: Se aktuelle tilbud på Cocoon-sengetøj, madrasser og dyner i kapok, uld og silke fra naturlige materialer.",
-  "intro": "Gammelholm Copenhagen sælger naturlige produkter til soveværelset, blandt andet Cocoon-sengetøj samt madrasser og dyner i kapok, uld og silke. Lige nu er der ingen aktiv Gammelholm Copenhagen rabatkode, men vi følger butikken og opdaterer, når der kommer en. Overvejer du at skifte dyne eller madras, kan det betale sig at sammenligne materialerne og holde øje med butikkens egne kampagner.",
-  "about": "Gammelholm Copenhagen, som du finder på gammelholmslove.dk, har specialiseret sig i naturlige sengeprodukter. Sortimentet tæller Cocoon-sengetøj og madrasser og dyner fyldt med kapok, uld og silke. Butikken er relevant for dig, der foretrækker naturmaterialer frem for syntetisk fyld, eller som bare vil prøve noget andet end den klassiske dun- eller fiberdyne. Kapok, uld og silke har hver deres egenskaber, så læs produktbeskrivelserne for at finde det materiale, der passer til, om du sover varmt eller koldt. Sengeprodukter er ofte en større investering, så tjek størrelser nøje, se fragtprisen i kurven, inden du betaler, og læs butikkens betingelser, hvis du vil være sikker på, hvad der gælder ved returnering.",
+  "intro": "Kapok, uld og silke er de tre materialer, Gammelholm Copenhagen bygger sit sortiment på. Butikken sælger Cocoon-sengetøj samt madrasser og dyner i naturlige materialer til folk, der helst vil sove uden syntetisk fyld.",
+  "about": "Kapok er en plantefiber fra kapoktræets frøkapsler. Fibrene er hule, meget lette og bruges som fyld i dyner, puder og madrasser. Kapok klumper lettere end dun og tåler sjældent maskinvask, så læs vaskeanvisningen. Uld kan optage en stor mængde fugt uden at føles våd og bruges derfor i dyner og topmadrasser. Silkesengetøj vurderes i momme, som er vægten af stoffet. 19 til 22 momme er almindeligt til sengetøj, og et højere tal giver tykkere og mere holdbart stof. Morbærsilke regnes for den fineste kvalitet. Silke vaskes skånsomt ved 30 grader med vaskemiddel til silke eller uld.",
   "tips": [
-   "Køb dyne og pude eller dyne og sengetøj samtidig, hvis du alligevel skal bruge begge dele. Så slipper du for at betale fragt flere gange.",
-   "Tjek om du sover varmt eller koldt, før du vælger materiale. Den rigtige dyne fra start er billigere end at skulle købe en ny senere.",
-   "Følg butikken op til større kampagneperioder. Mange webshops med sengetøj sænker priserne i forbindelse med sæsonudsalg og særlige tilbudsuger."
+   "Sammenlign momme-tallet på silkesengetøj. Under 19 momme er tyndt stof, som slides hurtigere ved vask.",
+   "Luft dyner i uld og kapok jævnligt i tørt vejr, da de fleste ikke kan vaskes i maskine."
   ],
   "faq": [
    {
-    "q": "Har Gammelholm Copenhagen en rabatkode lige nu?",
-    "a": "Nej, i øjeblikket er der ingen aktiv rabatkode til Gammelholm Copenhagen. Vi opdaterer siden, så snart butikken udsender en ny kode eller en kampagne, så tjek gerne igen inden dit næste køb."
+    "q": "Hvad er kapok, og hvordan er det at sove med?",
+    "a": "Kapok er en naturlig plantefiber fra frøkapslerne på kapoktræet. Den er let, fjedrende og bruges som fyld. En kapokdyne føles let og luftig, lidt fastere end dun, og fyldet kan presses sammen over tid og skal rystes op."
    },
    {
-    "q": "Hvordan bruger jeg en rabatkode hos Gammelholm Copenhagen?",
-    "a": "Kopiér koden, gå til kurven på gammelholmslove.dk, og indsæt koden i feltet til rabatkoder. Totalprisen bør opdateres med det samme. Gør den ikke det, så tjek kodens betingelser."
-   },
-   {
-    "q": "Hvad er forskellen på dyner i kapok, uld og silke?",
-    "a": "Materialerne har forskellige egenskaber med hensyn til varme, vægt og fugtregulering. Læs Gammelholm Copenhagens produktbeskrivelser for at se, hvilket fyld der passer til din søvn, og om du sover varmt eller koldt."
+    "q": "Hvad betyder momme på silkesengetøj?",
+    "a": "Momme er et vægtmål for silke og svarer til stoffets tæthed. Jo højere tal, jo mere silke er der brugt pr. kvadratmeter. Sengetøj ligger typisk på 19 til 25 momme, hvor 22 regnes som et godt kompromis mellem holdbarhed og pris."
    }
   ]
  },
  "roboshine": {
-  "meta_desc": "RoboShine rabatkode: Se aktuelle tilbud på elektriske vinduespudsere og få rene ruder med mindre besvær. Vi opdaterer siden løbende.",
-  "intro": "Vinduespudsning er sjældent nogens yndlingsopgave. RoboShine sælger elektriske vinduespudsere, der kan tage noget af slæbet. Vi har ingen aktiv RoboShine rabatkode at tilbyde lige nu, men vi holder øje og tilføjer en, så snart den findes. Indtil da kan du spare ved at sammenligne modellerne grundigt og vælge den, der faktisk passer til dine vinduer.",
-  "about": "RoboShine er en dansk webshop på roboshine.dk, der sælger elektriske vinduespudsere. Produkterne er til dig, der gerne vil have rene ruder uden at stå med svaber og spand, for eksempel ved store glaspartier eller vinduer, der er svære at komme til. Før du køber, er det en god idé at se på, hvilke typer glas og vinduesstørrelser en model er beregnet til, hvordan den sikres under brug, og om den kører på batteri eller kabel. Tjek også, om der følger rengøringsklude eller væske med, eller om det er noget, du skal købe ekstra. Se den samlede pris i kurven, inden du betaler, og læs butikkens betingelser for levering og returnering.",
+  "intro": "Store glaspartier og ruder højt oppe er besværlige at pudse i hånden. RoboShine sælger elektriske vinduespudsere, som tager en del af det arbejde, og henvender sig til boligejere med mange eller svært tilgængelige ruder.",
+  "about": "Elektriske vinduespudsere findes i to hovedtyper. Robotten suger sig fast på ruden og kører selv hen over glasset med mikrofiberklude. Den håndholdte vinduessuger suger vandet af ruden, mens du selv fører den. På robotter bør du se efter sikkerhedsline og et indbygget nødbatteri, som holder sugeevnen, hvis strømmen forsvinder. Tjek mindste rudestørrelse, og om modellen kan køre på rammeløst glas, for nogle kræver en kant at registrere. Firkantede robotter når bedre ud i hjørnerne end runde. Meget snavsede ruder skal ofte have en tur med tør klud først og derefter en med fugtig.",
   "tips": [
-   "Undersøg om ekstra klude og rengøringsmiddel følger med. Hvis ikke, kan det betale sig at købe dem sammen med maskinen og spare en ekstra fragt.",
-   "Vælg en model efter dine faktiske vinduer. En dyr model med funktioner, du ikke har brug for, er sjældent en god forretning.",
-   "Planlæg købet, så du ikke har travlt. Så kan du vente på et tilbud i stedet for at købe til fuld pris lige før foråret."
+   "Fastgør altid sikkerhedslinen indendørs, når en pudserobot arbejder på ydersiden af et vindue over stueplan."
   ],
   "faq": [
    {
-    "q": "Har RoboShine en rabatkode lige nu?",
-    "a": "Der er ingen aktiv RoboShine rabatkode i øjeblikket. Vi tilføjer koder og tilbud på denne side, når de bliver tilgængelige, så det kan være en fordel at tjekke igen, før du bestiller."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos RoboShine?",
-    "a": "Læg din vinduespudser i kurven på roboshine.dk og indtast koden i rabatfeltet ved kassen. Sørg for, at rabatten fremgår af totalen, før du går videre til betaling."
-   },
-   {
-    "q": "Kan en elektrisk vinduespudser bruges på alle vinduer?",
-    "a": "Ikke nødvendigvis. Det afhænger af modellen, glastypen og vinduets størrelse og ramme. Læs produktbeskrivelsen hos RoboShine, og kontakt butikken, hvis du er i tvivl om, hvorvidt maskinen passer til dine vinduer."
+    "q": "Kan en vinduespudserobot bruges på alle vinduer?",
+    "a": "Ikke alle. De fleste kræver en rude over en vis størrelse, ofte omkring 40 x 40 cm, og en nogenlunde plan flade. Sprossevinduer med små felter er for små. Rammeløst glas og spejle kræver en model med kantsensorer."
    }
   ]
  },
  "gebenna": {
-  "meta_desc": "Gebenna.com rabatkode: Se aktuelle tilbud på maling og dekorative produkter fra online farvehandlen. Vi opdaterer, når der er nye koder.",
-  "intro": "Skal stuen have en ny farve, eller står et gammelt møbel og venter på en makeover? Gebenna.com er en online farvehandel med maling og dekorative produkter, som butikken selv beskriver som høj kvalitet. Vi har ingen aktiv Gebenna.com rabatkode lige nu, men du kan spare penge ved at beregne mængden af maling præcist og handle det hele på én gang.",
-  "about": "Gebenna.com er en online farvehandel, der sælger maling og dekorative produkter. Ifølge butikken selv er der tale om produkter i høj kvalitet. Butikken er relevant for både gør-det-selv-folk, der skal male vægge og lofter, og for dem, der arbejder med dekorative projekter som møbler og detaljer. Når du køber maling online, er det vigtigt at regne mængden ud på forhånd. Tjek dækkeevnen på produktet, mål de flader, du skal male, og husk, at mange overflader kræver mere end ét lag. Farver kan se forskellige ud på skærmen og i virkeligheden, så overvej at bestille en prøve, hvis butikken tilbyder det. Se fragtprisen i kurven, inden du betaler, især hvis du køber flere spande.",
+  "intro": "På nettet fungerer Gebenna.com som farvehandel. Sortimentet består af maling og dekorative produkter, som butikken selv beskriver som høj kvalitet, og kunderne er boligejere og gør-det-selv-folk, der vil male vægge, træværk eller møbler selv.",
+  "about": "Glans er det første valg ved maling. Glans 5 til 10 er mat og skjuler ujævnheder på vægge og lofter, mens glans 20 til 40 tåler mere aftørring og bruges i køkken, entré og på træværk. Vådrum kræver en maling, der er beregnet til det. Rækkeevnen står på spanden, typisk 8 til 10 kvadratmeter pr. liter, og du skal regne med to lag. Grund sugende eller nyspartlede flader først, ellers bliver resultatet skjoldet. Dekorative produkter som kalkmaling og effektmaling giver et levende, uens udtryk og påføres ofte med pensel eller spartel. Køb al maling til samme flade på én gang, så farven er ens.",
   "tips": [
-   "Beregn malingsmængden ud fra produktets dækkeevne og antallet af lag. Det forhindrer både spild og en ekstra ordre med ny fragt.",
-   "Køb pensler, ruller og afdækning i samme ordre som malingen. Så samler du alt i én forsendelse og betaler kun fragt én gang.",
-   "Bestil en lille farveprøve før de store spande, hvis det er muligt. En forkert farve på væggen er en dyr fejl at rette."
+   "Beregn vægarealet og divider med rækkeevnen på spanden. Gang med to, da de fleste flader skal have to lag."
   ],
   "faq": [
    {
-    "q": "Har Gebenna.com en rabatkode lige nu?",
-    "a": "Nej, der er ikke en aktiv rabatkode til Gebenna.com for øjeblikket. Vi opdaterer siden, så snart der kommer en kode eller en kampagne, så kig forbi igen, før du bestiller maling."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Gebenna.com?",
-    "a": "Kopiér rabatkoden, læg dine produkter i kurven på gebenna.com, og indsæt koden i rabatfeltet ved kassen. Kontrollér, at beløbet er justeret korrekt, inden du går videre til betaling."
-   },
-   {
-    "q": "Hvor meget maling skal jeg bruge?",
-    "a": "Mål de flader, du vil male, og gang med antallet af lag. Del derefter med malingens dækkeevne, som står i produktbeskrivelsen. Læg gerne lidt ekstra til, især på sugende eller ru overflader."
+    "q": "Hvilken glans skal jeg vælge til vægge?",
+    "a": "Glans 5 til 7 er standard i stuer og soveværelser, fordi den matte flade skjuler ujævnheder. I køkken, gang og børneværelse er glans 10 til 20 mere praktisk, da den tåler at blive tørret af med en klud."
    }
   ]
  },
  "dania-bikes": {
-  "meta_desc": "Dania Bikes rabatkode: Brug outletkoden og få ekstra rabat på udvalgte outletvarer. Cykler, tilbehør, reservedele og cykeltøj.",
-  "intro": "Dania Bikes sælger cykler, tilbehør, reservedele og cykelbeklædning og har sit eget værksted. Med Dania Bikes rabatkode får du ekstra rabat på udvalgte outletvarer. Koden giver altså fradrag oven i de outletpriser, der i forvejen er sat ned, så det er værd at kigge outlet-sektionen igennem, hvis du mangler en ny cykel, en hjelm eller dele til den gamle.",
-  "about": "Dania Bikes, der findes på daniabikes.com, er en cykelbutik med et bredt sortiment: cykler, tilbehør, reservedele og cykelbeklædning. Butikken har sit eget værksted, hvilket kan være praktisk, hvis du både vil købe og have hjælp til service. Den aktuelle outletkode giver ekstra rabat på udvalgte outletvarer. Vær opmærksom på, at koden ikke gælder hele sortimentet, men kun de outletvarer, der er udvalgt, så tjek i kurven, at rabatten bliver trukket fra. Når du køber cykel eller dele online, bør du kontrollere rammestørrelse, hjulstørrelse og kompatibilitet med din nuværende cykel. Se også fragtprisen i kurven, inden du betaler, da en hel cykel kan have en anden leveringspris end småting.",
+  "intro": "Cyklister kan hos Dania Bikes købe cykel, tilbehør, reservedele og cykelbeklædning, og butikken har sit eget værksted. Sortimentet dækker dermed både den, der skal have ny cykel, og den, der holder en ældre kørende. En fast kode giver ekstra rabat på udvalgte outletvarer.",
+  "about": "Stelstørrelsen er det vigtigste valg ved en ny cykel. Den afhænger af din højde og skridtlængde, og producenternes størrelsesskemaer er ikke ens, så en medium hos ét mærke kan svare til en large hos et andet. Mål skridtlængden med en bog mellem benene op mod skridtet. Reservedele skal passe til det, der sidder på cyklen. Kæde og kassette følger antallet af gear, og bremseklodser er specifikke for bremsemodellen. Dæk er mærket med ETRTO-mål, for eksempel 28-622, som er mere pålidelige end tommemål. En cykel købt på nettet leveres ofte delvist samlet og skal justeres, før den er klar.",
   "tips": [
-   "Start i outlet-sektionen og brug outletkoden. Den giver ekstra rabat på udvalgte outletvarer, så du får fradrag oven i den allerede nedsatte pris.",
-   "Kontrollér rammestørrelse og hjulstørrelse før du køber en cykel. Den rigtige størrelse første gang sparer dig for returfragt og ventetid.",
-   "Køb slid-dele som slanger, bremseklodser og kæde i samme ordre. Så har du dem klar, når der skal skiftes, og betaler kun fragt én gang."
+   "Koden gælder kun udvalgte outletvarer, så læg varen i kurven og se, om rabatten trækkes, før du betaler.",
+   "Aflæs ETRTO-målet på siden af dit gamle dæk, før du bestiller nyt dæk eller ny slange."
   ],
   "faq": [
    {
-    "q": "Har Dania Bikes en rabatkode lige nu?",
-    "a": "Ja. Med outletkoden får du ekstra rabat på udvalgte outletvarer hos Dania Bikes. Koden har ingen angivet udløbsdato, men den gælder kun de outletvarer, der er udvalgt, ikke hele butikken."
-   },
-   {
-    "q": "Hvordan bruger jeg rabatkoden hos Dania Bikes?",
-    "a": "Læg de ønskede outletvarer i kurven på daniabikes.com, og indsæt outletkoden i feltet til rabatkoder ved kassen. Se efter, at den ekstra rabat dukker op på de varer, koden gælder for, før du betaler."
-   },
-   {
-    "q": "Kan rabatkoden kombineres med andre tilbud?",
-    "a": "Betingelserne siger kun, at outletkoden gælder udvalgte outletvarer. Om den kan bruges sammen med andre kampagner, fremgår ikke, så tjek betingelserne og totalen i kurven, før du gennemfører købet."
-   },
-   {
-    "q": "Hvad skal jeg være opmærksom på, når jeg køber en cykel i outlet?",
-    "a": "Tjek rammestørrelse, hjulstørrelse og udstyr nøje, da udvalget i outlet ofte er begrænset til bestemte størrelser og modeller. Læs produktbeskrivelsen, så du ved, præcis hvad du får."
+    "q": "Hvordan finder jeg den rigtige stelstørrelse?",
+    "a": "Mål din skridtlængde uden sko, og sammenlign med producentens størrelsesskema for den konkrete model. Ligger du mellem to størrelser, giver den mindste en kortere og mere sporty position, mens den største giver længere rækkevidde og mere ro."
    }
   ]
  },
  "ascendic": {
-  "meta_desc": "Ascendic rabatkode: Få 12% rabat på reformers med reformer-koden. Se også træningsmaskiner som løbebånd, motionscykler og romaskiner.",
-  "intro": "Vil du træne pilates eller cardio hjemme i stuen? Ascendic sælger træningsmaskiner til hjemmet, blandt andet reformers, motionscykler, løbebånd og romaskiner. Med Ascendic rabatkode får du 12% rabat på reformers. Rabatten gælder netop reformers, så overvejer du at komme i gang med reformer-pilates derhjemme, er det et godt tidspunkt at slå til.",
-  "about": "Ascendic er en webshop på ascendic.dk med træningsmaskiner til hjemmet. Sortimentet dækker både styrke- og konditionstræning med reformers, motionscykler, løbebånd og romaskiner. Butikken er relevant for dig, der vil træne hjemme frem for i et fitnesscenter, eller som vil supplere holdtræningen med en maskine i stuen. Den aktuelle rabatkode giver 12% rabat og gælder reformers. Koden gælder altså ikke løbebånd eller romaskiner. Træningsmaskiner fylder, så mål pladsen op, før du bestiller, og tjek maskinens mål både i brug og eventuelt sammenklappet. Læs også om maksimal brugervægt og strømforbrug, hvor det er relevant. Store maskiner kan have særlige leveringsforhold, så se fragtprisen i kurven, inden du betaler.",
+  "intro": "Hjemmetræning med maskiner er Ascendics område. Butikken sælger reformers, motionscykler, løbebånd og romaskiner til private, der vil træne derhjemme frem for i et center. En fast kode på 12% gælder reformers.",
+  "about": "Plads og støj afgør ofte, hvilken maskine der bliver brugt i længden. Et løbebånd bør have en motor på mindst 2 HK kontinuerlig effekt til løb og et bånd på omkring 140 cm i længden, hvis du er høj. Det er også den maskine, der larmer mest for underboen. Romaskiner med luftmodstand giver hårdere modstand, jo hårdere du trækker, men suser hørbart, mens magnetmodstand er næsten lydløs. På motionscykler giver et tungt svinghjul et mere jævnt tråd. En reformer fylder omkring 240 cm i længden. Se efter maksimal brugervægt på alle maskiner, og om de kan foldes eller stilles på højkant.",
   "tips": [
-   "Brug reformer-koden på 12%, hvis du køber en reformer. Den giver 12% rabat, og på en stor maskine kan det hurtigt blive til et mærkbart beløb.",
-   "Mål gulvpladsen og loftshøjden, før du bestiller en maskine. Det er dyrt og besværligt at sende en tung træningsmaskine retur.",
-   "Tænk over hvilken træning, du faktisk vil lave. En maskine, du bruger ofte, er en bedre investering end den dyreste model, der står ubrugt."
+   "Rabatkoden på 12% gælder kun reformers, ikke cykler, løbebånd eller romaskiner.",
+   "Mål loftshøjden, før du køber løbebånd. Læg båndets højde og cirka 40 cm til din egen højde."
   ],
   "faq": [
    {
-    "q": "Har Ascendic en rabatkode lige nu?",
-    "a": "Ja. Rabatkoden på 12% giver 12% rabat på reformers hos Ascendic. Der er ingen udløbsdato angivet, men koden gælder kun reformers og ikke shoppens øvrige træningsmaskiner."
+    "q": "Hvilken træningsmaskine støjer mindst i en lejlighed?",
+    "a": "Motionscykler og romaskiner med magnetmodstand er de mest stille. Løbebånd giver trinlyd gennem gulvet, og romaskiner med luftmodstand suser. En tyk gummimåtte under maskinen dæmper vibrationer, men fjerner ikke trinlyd helt."
    },
    {
-    "q": "Hvordan bruger jeg rabatkoden hos Ascendic?",
-    "a": "Læg en reformer i kurven på ascendic.dk, og indsæt koden, som du får vist ved at klikke på den, i rabatfeltet ved kassen. Kontrollér, at de 12% er trukket fra, før du betaler."
-   },
-   {
-    "q": "Kan rabatkoden bruges på løbebånd og romaskiner?",
-    "a": "Nej, ifølge betingelserne gælder 12%-koden kun reformers. Hvis du kigger efter et løbebånd, en motionscykel eller en romaskine, så hold øje med andre tilbud fra Ascendic."
-   },
-   {
-    "q": "Hvor meget plads kræver en reformer?",
-    "a": "Det afhænger af modellen. Se målene i produktbeskrivelsen hos Ascendic, og læg ekstra plads til, så du kan bevæge dig frit omkring maskinen under øvelserne."
+    "q": "Hvad er forskellen på luft- og magnetmodstand på en romaskine?",
+    "a": "Luftmodstand skabes af et vifteblad og stiger, jo hårdere du trækker, hvilket minder om at ro på vand. Magnetmodstand indstilles i faste trin og er næsten lydløs. Vandmodstand er en tredje type med lyden af skvulpende vand."
    }
   ]
  },
  "cbl-fitness": {
-  "meta_desc": "CBL-Fitness.dk rabatkode: Se aktuelle tilbud på træningsleggings, toppe og headsets fra den danske webshop. Vi opdaterer løbende.",
-  "intro": "CBL-Fitness.dk er en dansk webshop med træningsleggings, toppe og headsets til dig, der træner. Lige nu er der ingen aktiv CBL-Fitness.dk rabatkode, men vi opdaterer siden, når der kommer nye koder eller kampagner. Mangler du et par nye leggings eller et headset til løbeturen, kan du stadig spare lidt ved at planlægge købet og samle dine varer i én ordre.",
-  "about": "CBL-Fitness.dk er en dansk webshop, der sælger træningstøj og tilbehør. Sortimentet består af træningsleggings, toppe og headsets, så du kan finde både tøj til træningen og lyd til ørerne. Butikken er oplagt for dig, der træner i fitnesscenter, løber eller dyrker holdtræning og vil have tøj, der er lavet til at bevæge sig i. Når du køber træningstøj online, er størrelsen det vigtigste. Tjek butikkens størrelsesguide og læs produktbeskrivelsen for pasform og materiale, så du undgår at skulle bytte. Ved headsets bør du se på, om de passer til din telefon og din type træning. Tjek fragtprisen i kurven, inden du betaler, og læs butikkens returbetingelser.",
+  "intro": "Træningsleggings, toppe og headsets er de tre varegrupper hos CBL-Fitness.dk. Den danske webshop henvender sig til folk, der træner i fitnesscenter eller løber, og som vil købe tøj og lyd til træningen samme sted.",
+  "about": "Træningsleggings bør bestå testen i en dyb squat: Stoffet må ikke blive gennemsigtigt, og taljen skal blive siddende. En høj talje med bred linning ruller mindre ned. Polyamid med elastan føles blødere og mere mat end polyester, som til gengæld tørrer hurtigere. Flade sømme gnaver mindre på lange ture. Sportstoppe inddeles efter støtte, hvor let støtte passer til yoga og styrke, og høj støtte til løb og spring. Headsets til træning bør have en IP-klassificering. IPX4 tåler sved og stænk, IPX7 tåler at blive skyllet. Tjek batteritid, og om ørepropperne har bøjle eller vinger, så de bliver siddende.",
   "tips": [
-   "Brug størrelsesguiden før du bestiller leggings og toppe. Korrekt størrelse første gang sparer dig for returfragt og ventetid.",
-   "Køb et sæt med leggings og top på samme tid frem for enkeltvis. Så betaler du kun fragt én gang og får tøj, der passer sammen.",
-   "Følg webshoppen op til januar og andre perioder, hvor mange starter på ny træning. Det er ofte her, træningstøj kommer på tilbud."
+   "Lav en squat foran spejlet i godt lys, når leggings ankommer. Kan du se huden gennem stoffet, er de for små eller for tynde."
   ],
   "faq": [
    {
-    "q": "Har CBL-Fitness.dk en rabatkode lige nu?",
-    "a": "Der er ikke nogen aktiv rabatkode til CBL-Fitness.dk i øjeblikket. Kig forbi siden igen, for vi tilføjer nye koder og tilbud, så snart de er tilgængelige."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos CBL-Fitness.dk?",
-    "a": "Find dine varer på cbl-fitness.dk, læg dem i kurven, og indsæt rabatkoden i det tilhørende felt ved kassen. Kontrollér, at rabatten er trukket fra, inden du betaler."
-   },
-   {
-    "q": "Hvordan finder jeg den rigtige størrelse i træningsleggings?",
-    "a": "Mål talje, hofte og indvendig benlængde, og sammenlign med butikkens størrelsesguide. Læs også produktbeskrivelsen, da pasform og materialets elasticitet kan variere fra model til model."
+    "q": "Hvilken IP-klassificering skal et headset til træning have?",
+    "a": "IPX4 er minimum og betyder, at headsettet tåler sved og stænk fra alle retninger. IPX5 tåler vandstråler, og IPX7 tåler kortvarig nedsænkning. Ingen af dem dækker normalt svømning, hvor Bluetooth alligevel ikke virker under vand."
    }
   ]
  },
  "smartscan": {
-  "meta_desc": "Smartscan rabatkode: Brug rabatkoden på kropsscanner-badevægten, der måler fedtprocent, muskelmasse og 27 andre værdier. Se rabatten i kurven.",
-  "intro": "Smartscan sælger en kropsscanner-badevægt, der måler mere end bare din vægt: fedtprocent, muskelmasse og 27 andre målinger. Med Smartscan rabatkode får du rabat på dit køb. Koden er udleveret af Smartscan selv, og du ser den præcise rabat i kurven, når koden er indtastet. Det er en nem måde at spare lidt, hvis du vil følge din krop tættere.",
-  "about": "Smartscan, som du finder på smartscan.dk, sælger en kropsscanner i form af en badevægt. Ud over vægten måler den fedtprocent, muskelmasse og 27 andre målinger, så du får et mere detaljeret billede af din kropssammensætning. Produktet er relevant for dig, der træner, er i gang med et vægttab eller blot vil følge med i udviklingen over tid. Den aktuelle rabatkode er udleveret af Smartscan, og rabattens størrelse fremgår først i kurven. Husk, at målinger fra en badevægt bedst bruges til at følge udviklingen, så vej dig gerne på samme tidspunkt af dagen for at få sammenlignelige tal. Tjek fragtprisen og den samlede pris i kurven, inden du betaler.",
+  "intro": "Vægten alene fortæller ikke, om et vægttab består af fedt eller muskler. Smartscan er en badevægt med kropsscanner, som ud over kiloene viser fedtprocent, muskelmasse og 27 andre målinger. Butikken har en fast rabatkode, hvor rabatten først vises i kurven.",
+  "about": "Kropsanalysevægte bruger bioimpedans. En svag strøm sendes gennem kroppen, og modstanden omregnes til skøn over fedt, muskler og væske ud fra din højde, alder og køn. Tallene er altså beregnede og ikke målt direkte, og de svinger med væskebalancen. Vej dig derfor på samme tidspunkt hver gang, helst om morgenen før mad, og hold øje med tendensen over uger frem for det enkelte tal. Vægte med elektroder i både fodplade og håndtag måler gennem hele kroppen, mens rene fodvægte primært måler underkroppen. Personer med pacemaker eller andre implanterede elektroniske apparater frarådes normalt at bruge bioimpedansvægte.",
   "tips": [
-   "Indtast rabatkoden i kurven før du betaler, og se den præcise rabat. Koden er udleveret af Smartscan selv.",
-   "Overvej om en vægt kan deles i husstanden. Én kropsscanner til flere personer giver mere værdi for pengene end flere enkeltstående vægte.",
-   "Brug vægten på samme tid hver dag, så målingerne kan sammenlignes. Så får du mest ud af de mange målinger, du har betalt for."
+   "Vej dig på samme tidspunkt og på hårdt gulv hver gang. Tæpper og skiftende væskebalance flytter tallene.",
+   "Rabattens størrelse er ikke oplyst på forhånd, så indtast koden og se beløbet i kurven, før du betaler."
   ],
   "faq": [
    {
-    "q": "Har Smartscan en rabatkode lige nu?",
-    "a": "Ja, rabatkoden giver rabat hos Smartscan. Koden er udleveret af Smartscan, og rabattens størrelse vises i kurven, når du har indtastet den. Der er ikke angivet nogen udløbsdato."
-   },
-   {
-    "q": "Hvordan bruger jeg rabatkoden hos Smartscan?",
-    "a": "Læg kropsscanneren i kurven på smartscan.dk, og indsæt rabatkoden i rabatfeltet ved kassen. Rabatten bliver vist i kurven, så du kan se den nye pris, før du betaler."
-   },
-   {
-    "q": "Kan rabatkoden kombineres med andre tilbud?",
-    "a": "Betingelserne nævner ikke noget om kombination med andre tilbud. Tjek betingelserne og totalen i kurven, så du kan se, om rabatten bliver lagt oven i en eventuel kampagnepris."
-   },
-   {
-    "q": "Hvad måler Smartscan kropsscanneren?",
-    "a": "Ifølge Smartscan måler badevægten fedtprocent, muskelmasse og 27 andre målinger ud over din vægt. Se produktsiden for den fulde liste over, hvad vægten registrerer, og hvordan målingerne vises."
+    "q": "Hvor præcis er fedtprocenten på en kropsanalysevægt?",
+    "a": "Den er et skøn. Bioimpedans kan afvige flere procentpoint fra en DEXA-scanning, og tallet ændrer sig med væskeindtag, træning og tidspunkt på dagen. Vægten er bedst til at vise retningen over tid under ens målebetingelser."
    }
   ]
  },
  "annebrauner": {
-  "meta_desc": "ANNEBRAUNER rabatkode: Se aktuelle tilbud på designersmykker af Anne Brauner. Vi opdaterer siden, når der kommer nye rabatkoder.",
-  "intro": "ANNEBRAUNER sælger designersmykker af Anne Brauner, som butikken selv beskriver som elegance og luksus, alle har råd til. Lige nu er der ikke en aktiv ANNEBRAUNER rabatkode, men vi holder øje og tilføjer en, så snart den dukker op. Skal du finde en gave eller forkæle dig selv med et nyt smykke, kan du stadig handle klogt ved at følge butikkens egne kampagner.",
-  "about": "ANNEBRAUNER er webshoppen på annebrauner.dk, hvor du kan købe designersmykker af Anne Brauner. Ifølge butikken selv handler det om elegance og luksus, som alle har råd til. Smykkerne henvender sig til dig, der vil have design til hverdag eller fest, og er også oplagte som gave. Når du køber smykker online, er det værd at læse produktbeskrivelserne grundigt for materiale, mål og eventuelle størrelser, især ved ringe og armbånd. Se billederne nøje, så du har en realistisk forestilling om smykkets størrelse. Køber du en gave, kan det være klogt at tjekke butikkens bytte- og returbetingelser på forhånd. Se også fragtprisen i kurven, inden du betaler.",
+  "intro": "Smykkerne hos ANNEBRAUNER er designet af Anne Brauner. Mærket beskriver dem selv som elegance og luksus, som alle har råd til, og henvender sig til købere, der vil have designersmykker uden at betale juvelerpriser.",
+  "about": "Prisen på et smykke følger materialet. Massivt guld er dyrest, og derefter kommer forgyldt sterlingsølv, hvor et lag guld ligger uden på sølv stemplet 925. Tykkelsen på forgyldningen opgives i mikron, og et tykkere lag holder længere. Forgyldt messing er billigst og slides hurtigst. Forgyldning tåler ikke parfume, creme og klorvand særlig godt, så tag smykkerne af i bad og sæt dem på til sidst, når du gør dig klar. Opbevar dem hver for sig, så de ikke ridser hinanden. Sølv bliver mørkt af svovl i luften og pudses op med en sølvklud.",
   "tips": [
-   "Køb gaver i god tid før jul og mærkedage. Så kan du nå at vente på et tilbud og undgår dyr ekspreslevering.",
-   "Mål fingeren eller håndleddet før du bestiller ringe eller armbånd. Den rigtige størrelse første gang sparer dig for returfragt.",
-   "Saml flere smykker i samme ordre, for eksempel et sæt med halskæde og øreringe. Så betaler du kun fragt én gang."
+   "Læs materialebeskrivelsen på hvert smykke. Forgyldt sølv og forgyldt messing ser ens ud på billeder, men holder forskelligt."
   ],
   "faq": [
    {
-    "q": "Har ANNEBRAUNER en rabatkode lige nu?",
-    "a": "Nej, der er ikke en aktiv rabatkode til ANNEBRAUNER i øjeblikket. Vi opdaterer siden, når der kommer nye koder eller kampagner, så tjek gerne igen inden dit næste smykkekøb."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos ANNEBRAUNER?",
-    "a": "Kopiér koden fra denne side, læg smykkerne i kurven på annebrauner.dk, og indtast koden i rabatfeltet ved kassen. Kontrollér, at rabatten er trukket fra, før du gennemfører købet."
-   },
-   {
-    "q": "Hvad skal jeg tænke på, når jeg køber et smykke som gave?",
-    "a": "Vælg gerne et smykke, hvor størrelsen ikke er afgørende, som en halskæde eller øreringe. Tjek også butikkens betingelser for bytte, så modtageren har mulighed for at bytte, hvis gaven ikke passer."
+    "q": "Hvor længe holder forgyldte smykker?",
+    "a": "Det afhænger af lagets tykkelse og brugen. Ringe og armbånd slides hurtigst, fordi de gnider mod hud og overflader, mens øreringe og halskæder kan holde i årevis. De fleste guldsmede kan forgylde et smykke igen, når laget er slidt."
    }
   ]
  },
  "jule-sweaters": {
-  "meta_desc": "Jule-Sweaters.dk rabatkode: Ingen kode lige nu, men fri fragt fra 399 kr. og dag-til-dag-levering på julesweatere og julepyjamas.",
-  "intro": "Julefrokosten nærmer sig, og hvad er bedre end en sweater med rensdyr? Jule-Sweaters.dk har julesweatere og julepyjamas i over 200 designs. Der er ingen aktiv Jule-Sweaters.dk rabatkode lige nu, men butikken tilbyder fri fragt fra 399 kr. og dag-til-dag-levering. Bestiller du til hele familien eller kontoret, er det nemt at nå beløbsgrænsen og slippe for fragten.",
-  "about": "Jule-Sweaters.dk er en webshop, der har specialiseret sig i julesweatere og julepyjamas. Udvalget tæller over 200 designs, så der er mulighed for alt fra det diskrete til det helt vilde. Butikken er oplagt til julefrokosten, juleaften, familiebilleder og firmaarrangementer, hvor mange skal have matchende trøjer. Der er fri fragt fra 399 kr., og butikken tilbyder dag-til-dag-levering, hvilket er praktisk, når julefrokosten pludselig står for døren. Vær opmærksom på størrelser, især hvis du bestiller til andre, og tjek størrelsesguiden på produktsiden. I december kan travlheden være stor, så bestil gerne i god tid. Se den samlede pris i kurven, inden du betaler.",
+  "intro": "Julefrokosten, juleklippedagen i skolen og selve juleaften er de anledninger, Jule-Sweaters.dk lever af. Butikken sælger julesweatere og julepyjamas i over 200 designs, så der er noget at vælge mellem, og fragten er fri fra 399 kr.",
+  "about": "Julesweatere er oftest strikket i akryl eller en blanding med bomuld. Akryl holder farverne og er billig, men den er varm at have på indendørs, så vælg en størrelse med lidt luft, hvis sweateren skal bruges til en lang julefrokost. Modeller med lys eller lyd har et lille batterimodul, som skal tages ud før vask. Vask på vrangen ved lav temperatur, så motiver og pailletter holder. Julepyjamas til hele familien sælges typisk i ens mønstre på tværs af børne- og voksenstørrelser, så tjek størrelsesguiden for hver model. Tilbuddet om fri fragt oplyser dag-til-dag-levering.",
   "tips": [
-   "Bestil sammen med kolleger eller familie, så I nemt når 399 kr. og får fri fragt på hele ordren.",
-   "Bestil i god tid før julefrokosten. Dag-til-dag-levering er praktisk, men i december er det klogt at have lidt luft i planen.",
-   "Vælg en julesweater i et design, du kan bruge flere år i træk. Så fordeler prisen sig over mange julefrokoster."
+   "Saml familiens sweatere i én ordre, så I kommer over 399 kr. og får fri fragt.",
+   "Tag batterimodulet ud af sweatere med lys, før de vaskes."
   ],
   "faq": [
    {
-    "q": "Har Jule-Sweaters.dk en rabatkode lige nu?",
-    "a": "Der er ingen aktiv rabatkode til Jule-Sweaters.dk i øjeblikket. Til gengæld tilbyder butikken fri fragt fra 399 kr. og dag-til-dag-levering, så du kan spare fragten ved at handle for mindst det beløb."
-   },
-   {
-    "q": "Hvordan får jeg fri fragt hos Jule-Sweaters.dk?",
-    "a": "Du får fri fragt, når din ordre er på 399 kr. eller mere. Der skal ingen kode til. Fragten bortfalder, når beløbet er nået, og du kan se det i kurven, før du betaler."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Jule-Sweaters.dk?",
-    "a": "Hvis der kommer en kode, indtaster du den i rabatfeltet i kurven på jule-sweaters.dk. Kontrollér, at prisen bliver justeret, og tjek betingelserne i kurven, hvis du også vil have fri fragt."
-   },
-   {
-    "q": "Kan jeg nå at få en julesweater til julefrokosten?",
-    "a": "Butikken tilbyder dag-til-dag-levering, så der er gode muligheder for at få den hurtigt. Bestil gerne et par dage før, da travlheden i december kan give forsinkelser hos fragtfirmaerne."
+    "q": "Hvordan vasker jeg en julesweater med lys?",
+    "a": "Fjern batteriboksen, som normalt sidder i en lille lomme på indersiden. Vask sweateren på vrangen ved 30 grader eller i hånden, og lad den tørre liggende. Tørretumbler kan ødelægge ledninger og dioder."
    }
   ]
  },
  "sokkeposten": {
-  "meta_desc": "Sokkeposten.dk rabatkode: Ingen kode lige nu, men fri fragt på hele shoppen. Strømper i alle størrelser og farver, bl.a. iZ sock.",
-  "intro": "Hvor mange enlige sokker ligger der i din skuffe? Sokkeposten.dk sælger strømper i alle størrelser og farver, blandt andet iZ sock i bambus og bomuld. Der er ingen aktiv Sokkeposten.dk rabatkode lige nu, men butikken har fri fragt på hele shoppen. Det gør det nemt at købe præcis det antal par, du har brug for, uden at skulle tænke på en beløbsgrænse.",
-  "about": "Sokkeposten.dk er en webshop med strømper i alle størrelser og farver. En del af udvalget er iZ sock, som fås i bambus og bomuld. Butikken er relevant for alle, der vil have nye strømper uden at skulle i byen, og for dig, der leder efter en bestemt størrelse eller farve, der kan være svær at finde. Sokkeposten.dk tilbyder fri fragt på hele shoppen, så selv en lille ordre kan sendes uden ekstra omkostninger. Overvej, hvilket materiale du foretrækker. Bambus og bomuld føles forskelligt og passer til forskellige behov. Se produktbeskrivelsen for størrelser og materialesammensætning, og tjek den samlede pris i kurven, inden du betaler.",
+  "intro": "Strømper i alle størrelser og farver er, hvad Sokkeposten.dk lover. Blandt mærkerne er iZ sock, som fås i bambus og bomuld, og butikken henvender sig til alle, der skal have fyldt sokkeskuffen op. Fragten er fri på hele shoppen.",
+  "about": "Bambusstrømper er lavet af viskose udvundet af bambus. Fibrene er glatte og bløde, og stoffet føles køligere end bomuld. Bomuld er slidstærk og tåler varm vask, men holder på fugten. De fleste strømper har en andel polyamid og elastan, som giver pasform og gør hæl og tå stærkere. Strømper uden stram elastik i kanten sælges ofte som komfortstrømper og efterlader ikke mærker på læggen. Vælg størrelse efter skostørrelse, og gå en størrelse op, hvis du ligger på grænsen, for en strømpe, der strækkes for meget, slides hurtigere i hælen. Vask bambus ved højst 40 grader.",
   "tips": [
-   "Udnyt den fri fragt på hele shoppen og køb kun det, du har brug for. Du behøver ikke fylde kurven op for at nå en beløbsgrænse.",
-   "Køb flere par af samme model og farve. Så kan du kombinere de enlige sokker, når en af dem forsvinder i vaskemaskinen.",
-   "Kig efter multipakker, hvis butikken har dem. Prisen pr. par er ofte lavere, når du køber flere sammen."
+   "Fragten er fri på alle ordrer, så du kan bestille et enkelt par for at teste størrelse og materiale først."
   ],
   "faq": [
    {
-    "q": "Har Sokkeposten.dk en rabatkode lige nu?",
-    "a": "Nej, der er ingen aktiv rabatkode til Sokkeposten.dk i øjeblikket. Butikken tilbyder dog fri fragt på hele shoppen, så du sparer fragten uanset hvor stor din ordre er."
-   },
-   {
-    "q": "Er der fri fragt hos Sokkeposten.dk?",
-    "a": "Ja, Sokkeposten.dk har fri fragt på hele shoppen. Der er ikke angivet nogen beløbsgrænse, så du behøver ikke en kode for at slippe for fragtomkostningerne. Kontrollér det gerne i kurven."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Sokkeposten.dk?",
-    "a": "Når der er en aktiv kode, kopierer du den og indsætter den i rabatfeltet i kurven på sokkeposten.dk. Se efter, at rabatten er trukket fra, før du betaler."
-   },
-   {
     "q": "Hvad er forskellen på strømper i bambus og bomuld?",
-    "a": "Bambus og bomuld føles forskelligt mod huden og har forskellige egenskaber. Læs produktbeskrivelserne for iZ sock hos Sokkeposten.dk for at se materialesammensætningen og vælge det, der passer dig bedst."
+    "a": "Bambusviskose er blødere og glattere og føles kølig mod huden. Bomuld er mere robust, tåler 60 graders vask og holder formen længere. Mange vælger bambus til hverdag og kontor og bomuld til arbejdssko og sport."
    }
   ]
  },
  "kidskitchen": {
-  "meta_desc": "Kidskitchen.dk rabatkode: Nye kunder får 10% rabat med nykundekoden på køkkentøj til børn, så de kan være sikkert med i køkkenet.",
-  "intro": "Børn elsker at hjælpe til i køkkenet, og med det rette udstyr kan de gøre det mere sikkert. Kidskitchen.dk sælger køkkentøj til børn. Er du ny kunde, giver Kidskitchen.dk rabatkode til nye kunder dig 10% rabat på købet. Det er en god anledning til at finde en børnekniv, et forklæde eller andet udstyr, så de små kan være med, når aftensmaden skal laves.",
-  "about": "Kidskitchen.dk er en webshop med køkkentøj til børn. Formålet er, at børn kan være sikkert med i køkkenet, og udvalget er derfor tiltænkt forældre, bedsteforældre og pædagoger, der gerne vil lade børnene være med til madlavningen. Den aktuelle rabatkode giver 10% rabat til nye kunder. Har du handlet i butikken før, er koden derfor ikke nødvendigvis gældende for dig. Når du vælger køkkentøj til børn, er det en god idé at se på den anbefalede alder og læse produktbeskrivelsen, så udstyret passer til barnets alder og evner. Køkkentøj til børn kan også være en praktisk gave. Tjek fragtprisen i kurven, inden du betaler.",
+  "intro": "Børn, der vil hjælpe til med aftensmaden, er udgangspunktet for Kidskitchen.dk. Butikken sælger køkkentøj til børn, så de kan være med ved køkkenbordet på en sikker måde. Nye kunder kan bruge en fast kode på 10%.",
+  "about": "Køkkenredskaber til børn er mindre og lettere, så en lille hånd kan styre dem. Børneknive har typisk afrundet spids og et savtakket eller mindre skarpt skær, der skærer grøntsager, men kræver mere tryk for at skære i hud. Et skærebræt med skridsikker bund gør arbejdet mere stabilt. Højden betyder meget. Barnet skal stå, så albuerne er lidt over bordkanten, og det kræver en stabil skammel eller et læringstårn med kant. Forklæder i børnestørrelse med justerbar nakkestrop kan følge barnet i flere år. Vælg redskaber, der tåler opvaskemaskine, hvis de skal bruges hver dag.",
   "tips": [
-   "Er det første gang, du handler hos Kidskitchen.dk, så brug nykundekoden og få 10% rabat på hele den første ordre.",
-   "Saml alt det udstyr, du skal bruge, i den første ordre. Rabatten til nye kunder kan typisk kun bruges én gang.",
-   "Køb køkkentøj, der passer til barnets alder, men som det kan vokse med. Så holder udstyret i flere år."
+   "Koden på 10% gælder nye kunder, så saml det, du mangler, i den første ordre."
   ],
   "faq": [
    {
-    "q": "Har Kidskitchen.dk en rabatkode lige nu?",
-    "a": "Ja. Med nykundekoden får nye kunder 10% rabat hos Kidskitchen.dk. Der er ingen angivet udløbsdato, men koden er tiltænkt kunder, der handler i butikken for første gang."
-   },
-   {
-    "q": "Hvordan bruger jeg rabatkoden hos Kidskitchen.dk?",
-    "a": "Læg varerne i kurven på kidskitchen.dk, og indsæt nykundekoden i feltet til rabatkoder ved kassen. Kontrollér, at de 10% er trukket fra totalen, før du betaler."
-   },
-   {
-    "q": "Kan rabatkoden kombineres med andre tilbud?",
-    "a": "Der er ikke angivet betingelser for kombination med andre tilbud. Tjek betingelserne i kurven, så du kan se, om rabatten bliver lagt oven i eventuelle nedsatte priser."
-   },
-   {
-    "q": "Fra hvilken alder kan børn hjælpe i køkkenet?",
-    "a": "Det afhænger af barnet og opgaven. Selv små børn kan røre og hælde under opsyn. Se den anbefalede alder på det enkelte produkt hos Kidskitchen.dk, og hold altid øje, når barnet bruger kniv."
+    "q": "Fra hvilken alder kan børn bruge en børnekniv?",
+    "a": "Mange børn kan fra omkring to til tre år skære bløde ting som banan og agurk med en børnekniv, når en voksen står ved siden af. Skarpere børneknive med fingerbeskyttelse bruges typisk fra fem til seks år."
    }
   ]
  },
  "batteribyen": {
-  "meta_desc": "Batteribyen.dk rabatkode: Se aktuelle tilbud på batterier, ladere, elværktøj og havemaskiner til private og virksomheder.",
-  "intro": "Batteribyen.dk sælger batterier, ladere, elværktøj og havemaskiner, og butikken henvender sig både til private og virksomheder. Lige nu har vi ingen aktiv Batteribyen.dk rabatkode, men vi opdaterer siden, når der dukker en op. Har du allerede elværktøj fra et bestemt mærke, kan du spare penge ved at genbruge dine batterier og kun købe selve værktøjet.",
-  "about": "Batteribyen.dk er en webshop med batterier, ladere, elværktøj og havemaskiner. Sortimentet er rettet mod både private og virksomheder, så det er relevant for alt fra gør-det-selv-folk og haveejere til håndværkere. Ved køb af batterier og ladere er kompatibilitet det vigtigste. Tjek spænding, kapacitet og hvilket system, batteriet passer til, så det fungerer med dit værktøj. Køber du elværktøj eller havemaskiner, kan det betale sig at se, om de fås uden batteri, hvis du allerede har batterier fra samme system. Handler du som virksomhed, så undersøg, hvordan priser vises med og uden moms. Tjek fragtprisen i kurven, inden du betaler, især ved tungere varer.",
+  "intro": "Private og virksomheder kan hos Batteribyen.dk købe batterier, ladere, elværktøj og havemaskiner. Butikken dækker dermed både udskiftning af et slidt batteri og køb af en ny batteridrevet maskine til værkstedet eller haven.",
+  "about": "Et batteri vælges på tre tal: spænding i volt, kapacitet i amperetimer og fysisk størrelse. Spændingen skal passe til apparatet, mens flere amperetimer giver længere driftstid og mere vægt. Batterier til elværktøj og havemaskiner passer kun inden for producentens egen platform, så et 18 volt batteri fra ét mærke kan ikke bruges i et andet mærkes maskine. Vælg derfor platform, før du køber den første maskine. Blybatterier til bil, båd og campingvogn skal lades med en lader, der passer til typen, for eksempel AGM eller gel. Litiumbatterier opbevares bedst halvt opladede og frostfrit om vinteren. Brugte batterier afleveres på genbrugspladsen.",
   "tips": [
-   "Køb værktøj uden batteri og lader, hvis du allerede har et batterisystem fra samme mærke. Det kan gøre værktøjet markant billigere.",
-   "Tjek spænding og kompatibilitet før du køber et nyt batteri. Et batteri, der ikke passer, ender som en dyr returforsendelse.",
-   "Saml batterier, ladere og værktøj i én ordre. Så betaler du kun fragt én gang og har alt klar til projektet."
+   "Køb maskiner uden batteri, hvis du allerede har batterier og lader fra samme mærkes platform.",
+   "Notér batteriets betegnelse, volt og mål fra det gamle batteri, før du søger efter et nyt."
   ],
   "faq": [
    {
-    "q": "Har Batteribyen.dk en rabatkode lige nu?",
-    "a": "Nej, der er ingen aktiv rabatkode til Batteribyen.dk i øjeblikket. Vi tilføjer koder og kampagner på denne side, så snart de bliver tilgængelige, så kig gerne forbi igen."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Batteribyen.dk?",
-    "a": "Kopiér koden, læg dine varer i kurven på batteribyen.dk, og indsæt koden i rabatfeltet ved kassen. Se efter, at rabatten er trukket fra, før du gennemfører betalingen."
-   },
-   {
-    "q": "Hvordan finder jeg et batteri, der passer til mit værktøj?",
-    "a": "Se på værktøjets mærke, model og spænding, og sammenlign med produktbeskrivelsen hos Batteribyen.dk. Batterisystemer er ofte mærkespecifikke, så kontakt butikken, hvis du er i tvivl om kompatibiliteten."
+    "q": "Kan jeg bruge et batteri med flere amperetimer end det originale?",
+    "a": "Ja, så længe spændingen og den fysiske form passer. Flere amperetimer giver længere driftstid, ikke mere kraft. Til elværktøj skal batteriet høre til samme mærke og platform, og et større batteri gør maskinen tungere."
    }
   ]
  },
  "beerpongshoppen": {
-  "meta_desc": "Beerpongshoppen rabatkode: Brug rabatkoden på beerpong-kopper, beerpong-borde og ølbonger. Se den præcise rabat i kurven.",
-  "intro": "Skal festen have en beerpong-turnering? Beerpongshoppen sælger beerpong-kopper, beerpong-borde og ølbonger. Med Beerpongshoppen rabatkode får du rabat på din ordre. Koden er udleveret af Beerpongshoppen selv, og du ser den præcise rabat i kurven, når du har tastet den ind. Så er der lidt flere penge tilbage til resten af festen.",
-  "about": "Beerpongshoppen er en webshop på beerpongshoppen.dk, der har specialiseret sig i beerpong. Udvalget består af beerpong-kopper, beerpong-borde og ølbonger, så du kan finde både det faste udstyr og de ting, der bliver brugt op. Butikken er oplagt til fester, studenterfester, polterabender og alle andre arrangementer, hvor der skal leges. Den aktuelle rabatkode er udleveret af Beerpongshoppen, og rabatten vises i kurven. Når du køber et beerpong-bord, så se på mål, vægt og om det kan klappes sammen, så det er nemt at have med og opbevare. Tjek fragtprisen i kurven, inden du betaler. Husk at drikke ansvarligt. Spillet kan sagtens spilles med vand i kopperne.",
+  "intro": "Festarrangører, studerende og planlæggere af polterabender er de typiske kunder hos Beerpongshoppen. Butikken sælger beerpong-kopper, beerpong-borde og ølbonger. Den har en fast rabatkode, hvor rabattens størrelse først vises i kurven.",
+  "about": "Et officielt beerpong-bord måler 8 fod i længden, cirka 244 cm, og er 61 cm bredt og 70 cm højt. Mange borde kan foldes sammen til kuffertstørrelse med håndtag. Kopperne er traditionelt røde plastikkrus på 16 ounce, cirka 47 cl, og der stilles ti op i trekant i hver ende. Spillet kræver mindst 20 kopper og to bordtennisbolde, så køb ekstra bolde, for de forsvinder. Hårde genbrugskopper tåler opvask og flere fester, mens tynde engangskrus revner. Kopperne kan fyldes med vand eller sodavand, hvis ikke alle drikker alkohol.",
   "tips": [
-   "Indtast rabatkoden i kurven og se rabatten, før du betaler. Koden er udleveret af Beerpongshoppen selv.",
-   "Køb ekstra kopper i samme ordre som bordet. Kopper bliver hurtigt mast til en fest, og så slipper du for en ekstra fragt senere.",
-   "Vælg et sammenklappeligt bord, hvis du skal bruge det flere steder. Det er nemmere at transportere og kan bruges til mange fester."
+   "Rabattens størrelse er ikke oplyst på forhånd, så indtast koden i kurven og se beløbet, før du betaler.",
+   "Bestil ekstra bolde sammen med kopperne. Et spil kræver kun to, men de bliver hurtigt trådt flade."
   ],
   "faq": [
    {
-    "q": "Har Beerpongshoppen en rabatkode lige nu?",
-    "a": "Ja, rabatkoden giver rabat hos Beerpongshoppen. Koden er udleveret af butikken selv, og den præcise rabat bliver vist i kurven. Der er ikke angivet nogen udløbsdato for koden."
+    "q": "Hvor stort er et beerpong-bord?",
+    "a": "Standardmålet er 8 fod, cirka 244 cm langt, 61 cm bredt og omkring 70 cm højt. Regn med mindst en meter fri plads i hver ende til spillerne. Foldeborde fylder omtrent som en stor kuffert, når de er pakket sammen."
    },
    {
-    "q": "Hvordan bruger jeg rabatkoden hos Beerpongshoppen?",
-    "a": "Læg dine varer i kurven på beerpongshoppen.dk, og indsæt rabatkoden i rabatfeltet. Rabatten vises i kurven, så du kan se den endelige pris, før du gennemfører købet."
-   },
-   {
-    "q": "Kan rabatkoden kombineres med andre tilbud?",
-    "a": "Betingelserne siger ikke noget om kombination med andre tilbud. Tjek betingelserne og totalen i kurven for at se, om koden kan bruges sammen med eventuelle nedsatte varer."
-   },
-   {
-    "q": "Hvad skal man bruge for at spille beerpong?",
-    "a": "Det klassiske udstyr er et bord, et sæt kopper og et par bolde. Med et dedikeret beerpong-bord fra Beerpongshoppen får du en jævn spilleflade. Kopperne kan fyldes med vand i stedet for øl."
+    "q": "Hvor mange kopper skal man bruge til beerpong?",
+    "a": "Standardspillet bruger 20 kopper, ti i hver ende stillet i en trekant. Dertil kommer ofte en kop vand i hver ende til at skylle bolden. En kortere udgave spilles med seks kopper pr. hold."
    }
   ]
  },
  "mammu": {
-  "meta_desc": "Mammu rabatkode: Se aktuelle tilbud på miljøvenlige madkasser og drikkedunke med gravering. Vi opdaterer siden, når der kommer koder.",
-  "intro": "Mammu sælger miljøvenlige madkasser og drikkedunke, som kan få gravering. Det gør dem oplagte til madpakken, sportstasken og som personlig gave. Vi har ingen aktiv Mammu rabatkode lige nu, men vi følger butikken og opdaterer siden, når der kommer en. Skal hele familien have nye madkasser, kan du spare ved at bestille det hele på én gang.",
-  "about": "Mammu er en webshop på mammu.dk med miljøvenlige madkasser og drikkedunke. Et særligt kendetegn er muligheden for gravering, så du kan få et navn eller en tekst på produktet. Det gør Mammu relevant for forældre, der vil undgå, at madkassen bliver væk i institutionen, og for dig, der leder efter en personlig gave. Når du bestiller graverede produkter, så tjek stavningen grundigt, før du betaler, da personlige varer ofte ikke kan byttes på samme måde som almindelige varer. Læs butikkens betingelser om dette. Se også, om gravering koster ekstra, og om produkterne kan tåle opvaskemaskine. Tjek den samlede pris i kurven, inden du betaler.",
+  "intro": "Madkasser og drikkedunke med gravering er Mammus produkt. Butikken beskriver dem selv som miljøvenlige, og med navn på er de oplagte til børn i institution og skole, hvor ens dunke let bliver forbyttet.",
+  "about": "Madkasser og drikkedunke fås typisk i rustfrit stål, plast eller glas. Rustfrit stål i kvaliteten 18/8 afgiver ikke smag, tåler fald og kan holde i mange år. Enkeltvæggede stålflasker er lette, mens dobbeltvæggede med vakuum holder drikken kold eller varm i timevis, men vejer mere. Tætheden afhænger af silikonepakningen i låget, og den bør kunne tages ud og rengøres. Rum eller skillevægge i madkassen holder rugbrød og frugt adskilt. Tjek, om delene tåler opvaskemaskine, for malede og isolerede flasker skal ofte vaskes i hånden. En gravering slides ikke af som et klistermærke, men gør som regel varen undtaget fra fortrydelsesretten.",
   "tips": [
-   "Bestil madkasser og drikkedunke til hele familien i én ordre. Så betaler du kun fragt én gang.",
-   "Dobbelttjek navne og tekst før du bestiller gravering. En stavefejl på et personligt produkt kan være svær at få rettet.",
-   "Køb en madkasse og drikkedunk, der holder i mange år. Det er billigere og bedre for miljøet end at erstatte billige plastbokse hvert år."
+   "Tjek stavningen af navnet, før du bestiller. Varer med personlig gravering kan normalt ikke returneres."
   ],
   "faq": [
    {
-    "q": "Har Mammu en rabatkode lige nu?",
-    "a": "Der er ingen aktiv Mammu rabatkode i øjeblikket. Vi tilføjer nye koder og tilbud på denne side, når de bliver tilgængelige, så tjek gerne igen, før du bestiller."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Mammu?",
-    "a": "Vælg dine produkter og eventuel gravering, læg dem i kurven på mammu.dk, og indsæt koden i rabatfeltet ved kassen. Kontrollér, at rabatten er trukket fra, før du betaler."
-   },
-   {
-    "q": "Kan man bytte en madkasse med gravering?",
-    "a": "Personlige og graverede varer kan have særlige vilkår for bytte og retur. Læs Mammus handelsbetingelser, før du bestiller, og tjek stavningen nøje, så du er sikker på, at graveringen bliver rigtig."
+    "q": "Kan drikkedunke i rustfrit stål komme i opvaskemaskinen?",
+    "a": "Enkeltvæggede flasker uden maling tåler det som regel. Dobbeltvæggede termoflasker og flasker med farvet belægning bør vaskes i hånden, da varmen kan skade vakuumforseglingen og lakken. Låg og pakninger vaskes separat."
    }
   ]
  },
  "hydrolife": {
-  "meta_desc": "Hydrolife rabatkode: Få 10% ekstra rabat med Black Weeks-koden til 29. november, eller 5% på hele ordren med 5%-koden.",
-  "intro": "Hydrolife sælger antioxidantrige sundhedsprodukter, blandt andet HydroBottle Pro. Lige nu kører Black Weeks, hvor HydroBottle Pro er sat ned fra 1.599 kr. til 899 kr., og med Hydrolife Black Weeks-rabatkode får du 10% ekstra rabat. Koden udløber 29. november 2026, så du skal være hurtig. Når den er udløbet, kan du stadig få 5% rabat på hele ordren med 5%-koden.",
-  "about": "Hydrolife er en webshop på hydrolife.dk med antioxidantrige sundhedsprodukter. Det mest kendte produkt i sortimentet er HydroBottle Pro. Lige nu er der to rabatkoder. Black Weeks-koden giver 10% ekstra rabat som en del af butikkens Black Weeks-kampagne, hvor HydroBottle Pro samtidig er sat ned fra 1.599 kr. til 899 kr. Koden udløber 29. november 2026. Den anden kode giver 5% rabat på hele ordren og har ingen angivet udløbsdato. Du kan normalt kun bruge én rabatkode pr. ordre, så vælg den, der giver mest. Læs produktbeskrivelserne grundigt for at forstå, hvad produkterne gør, og tjek den samlede pris med fragt i kurven, inden du betaler.",
+  "intro": "Hydrolife sælger sundhedsprodukter, som butikken selv betegner som antioxidantrige. Blandt produkterne er HydroBottle Pro. Butikken henvender sig til forbrugere, der interesserer sig for sundhedsprodukter til daglig brug. En fast kode på 5% gælder hele ordren.",
+  "about": "Butikkens egen beskrivelse nævner antioxidanter, men oplyser ikke, hvad de enkelte produkter indeholder eller gør. Læs derfor produktsiden grundigt, før du køber. I EU må sundhedsanprisninger kun bruges om fødevarer og kosttilskud, hvis de står på EU-Kommissionens liste over godkendte anprisninger, og ordet antioxidant er ikke i sig selv dokumentation for en virkning. Se efter konkrete specifikationer: materialer, kapacitet, batteri og opladning på elektriske produkter, og hvilke test producenten henviser til. Produkter til drikkevand bør være lavet af materialer godkendt til kontakt med fødevarer, hvilket vises med glas og gaffel-symbolet.",
   "tips": [
-   "Brug Black Weeks-koden inden den udløber 29. november 2026. De 10% kommer oven i Black Weeks-prisen på HydroBottle Pro.",
-   "Når Black Weeks-koden er udløbet, så skift til 5%-koden. Den giver 5% på hele ordren og har ingen angivet udløbsdato.",
-   "Prøv begge koder i kurven, hvis du er i tvivl, og se hvilken der giver den laveste totalpris på netop din ordre."
+   "Koden på 5% gælder hele ordren og har ingen udløbsdato, så den kan også bruges uden for kampagneperioder."
   ],
   "faq": [
    {
-    "q": "Har Hydrolife en rabatkode lige nu?",
-    "a": "Ja, der er to. Black Weeks-koden giver 10% ekstra rabat i Black Weeks og udløber 29. november 2026. 5%-koden giver 5% rabat på hele ordren og har ingen angivet udløbsdato."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Hydrolife?",
-    "a": "Læg dine produkter i kurven på hydrolife.dk, og skriv koden i rabatfeltet ved kassen, præcis som den står her. Tjek, at rabatten bliver trukket fra, før du betaler."
-   },
-   {
-    "q": "Kan rabatkoden kombineres med Black Weeks-tilbuddet?",
-    "a": "Ja, ifølge kampagnen giver Black Weeks-koden 10% ekstra rabat, samtidig med at HydroBottle Pro er sat ned fra 1.599 kr. til 899 kr. Om 5%-koden kan lægges oveni, fremgår ikke, så tjek betingelserne i kurven."
-   },
-   {
-    "q": "Hvad er HydroBottle Pro?",
-    "a": "HydroBottle Pro er et af Hydrolifes antioxidantrige sundhedsprodukter. Læs produktbeskrivelsen på hydrolife.dk for detaljer om, hvordan den virker, og hvad der følger med, før du køber."
+    "q": "Hvad betyder det, at et produkt er antioxidantrigt?",
+    "a": "Antioxidanter er stoffer, der kan hæmme oxidation, for eksempel C-vitamin og E-vitamin. Betegnelsen siger ikke noget om en bestemt virkning i kroppen. I EU må producenter kun bruge sundhedsanprisninger, der er godkendt og står på Kommissionens liste."
    }
   ]
  },
  "denlillerytter": {
-  "meta_desc": "Denlillerytter.dk rabatkode: Se aktuelle tilbud på rideudstyr til den lille rytter og ponyen hos den e-mærkede webshop.",
-  "intro": "Når barnet har fået smag for ridning, vokser listen over udstyr hurtigt. Denlillerytter.dk sælger rideudstyr til den lille rytter og ponyen, og webshoppen er e-mærket. Der er ikke en aktiv Denlillerytter.dk rabatkode lige nu, men vi opdaterer siden, når der kommer en. Indtil da kan du spare ved at planlægge indkøbene og tænke på, at børn vokser hurtigt.",
-  "about": "Denlillerytter.dk er en webshop, der sælger rideudstyr til den lille rytter og ponyen. Fokus på børn og ponyer gør butikken relevant for forældre til ridende børn og for ponyejere, der leder efter udstyr i de mindre størrelser. Webshoppen er e-mærket, hvilket betyder, at den er tilmeldt den danske e-mærkeordning for netbutikker. Når du køber rideudstyr til børn, er størrelsen afgørende, især for sikkerhedsudstyr som ridehjelme og sikkerhedsveste. Tjek størrelsesguiden, og mål barnet før du bestiller. Husk også, at udstyr til ponyen skal passe til ponyens mål. Se fragtprisen i kurven, inden du betaler, og læs butikkens betingelser for bytte.",
+  "intro": "Forældre til rideskolebørn er kernekunderne hos Denlillerytter.dk. Butikken sælger rideudstyr til den lille rytter og til ponyen og er e-mærket. E-mærket er en dansk mærkningsordning, som kontrollerer, at en webshop overholder reglerne for nethandel.",
+  "about": "Ridehjelmen er det vigtigste køb. Den skal være godkendt efter en gældende standard, for eksempel VG1 eller EN 1384, og sidde fast uden at trykke. Mål hovedets omkreds lige over øjenbrynene, og køb aldrig en hjelm, barnet skal vokse i. En hjelm skal skiftes efter et styrt, også selv om den ser hel ud. Sikkerhedsveste til børn er mærket efter EN 13158, hvor niveau 3 er det, rideklubber normalt kræver. Ridestøvler eller jodhpurstøvler skal have en lille hæl, så foden ikke glider gennem stigbøjlen. Ponyudstyr som trenser og dækkener sælges i størrelser som shetland, pony og cob.",
   "tips": [
-   "Mål barnets hoved og overkrop før du bestiller ridehjelm og sikkerhedsvest. Den rigtige størrelse er vigtig for både sikkerhed og økonomi.",
-   "Køb ridetøj med lidt plads til at vokse, hvor det er forsvarligt. Det gælder dog ikke hjelme, som skal sidde korrekt.",
-   "Saml udstyr til både rytter og pony i én ordre. Så betaler du kun fragt én gang."
+   "Mål barnets hovedomkreds i centimeter, før du bestiller ridehjelm, og køb ikke en størrelse til at vokse i."
   ],
   "faq": [
    {
-    "q": "Har Denlillerytter.dk en rabatkode lige nu?",
-    "a": "Nej, der er ingen aktiv rabatkode til Denlillerytter.dk i øjeblikket. Vi opdaterer siden, når der kommer nye koder eller tilbud, så kig gerne forbi igen før dit næste køb."
+    "q": "Hvilket udstyr skal et barn have til den første ridetime?",
+    "a": "En godkendt ridehjelm, som de fleste rideskoler kan låne ud i starten, og fodtøj med glat sål og en lille hæl. Lange, smidige bukser uden tykke sømme på indersiden er nok, til barnet ved, om det vil fortsætte."
    },
    {
-    "q": "Hvordan bruger jeg en rabatkode hos Denlillerytter.dk?",
-    "a": "Kopiér koden, læg udstyret i kurven på denlillerytter.dk, og indsæt koden i rabatfeltet ved kassen. Kontrollér, at prisen er justeret korrekt, før du går videre til betaling."
-   },
-   {
-    "q": "Hvordan vælger jeg den rigtige ridehjelm til mit barn?",
-    "a": "Mål hovedomkredsen lige over øjenbrynene, og sammenlign med størrelsesguiden. Hjelmen skal sidde fast uden at trykke. Køb aldrig en hjelm, barnet skal vokse ind i, da den så ikke beskytter korrekt."
+    "q": "Hvornår skal en ridehjelm skiftes?",
+    "a": "Efter ethvert styrt, hvor hjelmen har fået et slag, da skallen kan være svækket uden synlige skader. Derudover anbefaler producenterne typisk udskiftning efter tre til fem år, og hos børn tidligere, når hovedet vokser."
    }
   ]
  },
  "heyo": {
-  "meta_desc": "Heyo rabatkode: Se aktuelle tilbud på pleje, tilskud og udstyr til rytter og hest fra rideudstyrsbutikken i Sønderborg.",
-  "intro": "Heyo er en rideudstyrsbutik i Sønderborg, der sælger pleje, tilskud og udstyr til både rytter og hest. Du kan handle online på heyo.dk. Lige nu har vi ingen aktiv Heyo rabatkode, men vi følger butikken og opdaterer, når der kommer en. Har du hest, er der mange faste indkøb, så det kan betale sig at planlægge og samle dem.",
-  "about": "Heyo er en rideudstyrsbutik med adresse i Sønderborg og en webshop på heyo.dk. Sortimentet dækker pleje, tilskud og udstyr til både rytter og hest. Butikken er relevant for ryttere og hesteejere, der vil have det hele samlet ét sted, og bor du i nærheden af Sønderborg, kan det være en fordel at kunne besøge den fysiske butik. Ved køb af tilskud til hesten er det en god idé at læse produktbeskrivelsen grundigt og tale med din dyrlæge, hvis du er i tvivl om, hvad hesten har brug for. Ved udstyr som dækkener og grimer skal du tjekke størrelser. Se fragtprisen i kurven, inden du betaler, hvis du handler online.",
+  "intro": "I Sønderborg ligger rideudstyrsbutikken Heyo. Sortimentet dækker plejeprodukter, tilskud og udstyr til både rytter og hest, så butikken henvender sig til hesteejere og ryttere, der køber ind til den daglige pasning.",
+  "about": "Plejeprodukter til heste dækker blandt andet hovolie, shampoo, man- og halespray og insektmidler. Hovolie og hovfedt vælges efter årstid, da hove tørrer ud om sommeren og bliver bløde i våde vintre. Tilskudsfoder er et supplement til grovfoder og kraftfoder og erstatter ikke en foderplan. Få en analyse af dit hø eller wrap, før du køber vitaminer og mineraler, så du kun giver det, der mangler. Konkurrenceryttere skal tjekke, at tilskud ikke indeholder stoffer på forbundets dopingliste. Udstyr til rytteren vælges efter disciplin, og udstyr til hesten efter mål, så hav hestens størrelse i dækken, trense og gjord klar.",
   "tips": [
-   "Køb tilskud og plejeprodukter, du bruger fast, i større mængder. Så skal du sjældnere bestille og kan spare på fragten.",
-   "Bor du nær Sønderborg, så overvej at handle i den fysiske butik. Så kan du se udstyret og undgå fragt.",
-   "Mål hesten før du bestiller dækkener og grimer. Den rigtige størrelse første gang sparer dig for tid og returfragt."
+   "Sammenlign dosering pr. dag og antal dage i bøtten på tilskud, ikke kun prisen pr. bøtte."
   ],
   "faq": [
    {
-    "q": "Har Heyo en rabatkode lige nu?",
-    "a": "Nej, der er ingen aktiv rabatkode til Heyo i øjeblikket. Vi opdaterer siden, når butikken lancerer nye koder eller kampagner, så tjek gerne igen, før du bestiller."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Heyo?",
-    "a": "Når der er en kode, lægger du dine varer i kurven på heyo.dk og indtaster koden i rabatfeltet ved kassen. Kontrollér, at rabatten er trukket fra, før du betaler."
-   },
-   {
-    "q": "Hvordan vælger jeg det rigtige tilskud til min hest?",
-    "a": "Det afhænger af hestens alder, arbejdsmængde og foder. Læs produktbeskrivelserne hos Heyo grundigt, og spørg din dyrlæge til råds, hvis du er i tvivl om, hvad din hest mangler."
+    "q": "Skal alle heste have tilskudsfoder?",
+    "a": "Nej. En hest på godt grovfoder og en passende mængde kraftfoder eller mineralfoder får ofte dækket sit behov. En foderplan baseret på en grovfoderanalyse viser, om der mangler mineraler eller vitaminer, og hvor meget."
    }
   ]
  },
  "dating": {
-  "meta_desc": "Dating.dk rabatkode: Se aktuelle tilbud på det danskejede datingsite med tusindvis af singler. Vi opdaterer, når der er nye koder.",
-  "intro": "Dating.dk er et dansk ejet datingsite med tusindvis af singler, og ifølge siden selv er det Danmarks første datingsite. Lige nu har vi ingen aktiv Dating.dk rabatkode, men vi opdaterer siden, når der kommer en. Overvejer du et medlemskab, kan det betale sig at sammenligne de forskellige perioder og læse vilkårene, før du betaler.",
-  "about": "Dating.dk er et datingsite, der ifølge siden selv er Danmarks første. Det er dansk ejet og har tusindvis af singler som medlemmer. Siden henvender sig til danske singler, der vil møde nye mennesker online. Inden du opretter et betalt medlemskab, bør du læse vilkårene grundigt. Se især efter, hvor længe abonnementet løber, om det fornyes automatisk, og hvordan du opsiger det. Det er en god idé at notere fornyelsesdatoen, så du ikke betaler for en periode, du ikke vil bruge. Når du dater online, så tænk over, hvilke personlige oplysninger du deler, og mød gerne nye bekendtskaber første gang et offentligt sted.",
+  "intro": "Singler, der vil møde andre på nettet, er brugerne på Dating.dk. Sitet er ifølge egne oplysninger Danmarks første datingsite, det er dansk ejet, og det har tusindvis af singler som medlemmer.",
+  "about": "Datingsider adskiller sig fra apps ved, at profilerne typisk er længere, og at man søger på alder, område og interesser frem for at swipe. De fleste datingsider har gratis oprettelse og kræver betalt medlemskab for at skrive frit med andre. Betalte medlemskaber løber ofte som abonnement, der fornyes automatisk, så læs opsigelsesvilkårene, før du betaler. Efter forbrugeraftaleloven kan et løbende abonnement opsiges med en måneds varsel til udgangen af en måned, når der er gået fem måneder. En profil med flere vellignende billeder og en konkret tekst får flere svar end en tom. Send aldrig penge til nogen, du kun kender fra nettet.",
   "tips": [
-   "Tjek om medlemskabet fornyes automatisk, og sæt en påmindelse i kalenderen før fornyelsesdatoen, så du ikke betaler for en periode, du ikke ønsker.",
-   "Sammenlign prisen pr. måned på forskellige medlemsperioder. En længere periode kan være billigere pr. måned, men kun hvis du faktisk bruger den.",
-   "Prøv sidens gratis funktioner først, hvis der er nogen. Så ved du, om siden passer til dig, før du betaler."
+   "Notér fornyelsesdatoen, når du køber medlemskab, da abonnementer på datingsider normalt fortsætter automatisk."
   ],
   "faq": [
    {
-    "q": "Har Dating.dk en rabatkode lige nu?",
-    "a": "Nej, der er ikke en aktiv rabatkode til Dating.dk i øjeblikket. Vi tilføjer koder og tilbud på denne side, når de bliver tilgængelige, så kig gerne forbi igen."
+    "q": "Hvordan genkender jeg en falsk profil på et datingsite?",
+    "a": "Advarselstegn er billeder, der ligner modelfotos, hurtige kærlighedserklæringer, afvisning af videoopkald og historier, der ender med en bøn om penge eller gavekort. Søg på billederne med omvendt billedsøgning, og anmeld profilen til sitet."
    },
    {
-    "q": "Hvordan bruger jeg en rabatkode hos Dating.dk?",
-    "a": "Hvis der kommer en kode, indtaster du den typisk, når du vælger medlemskab og går til betaling. Kontrollér, at rabatten er trukket fra, og læs vilkårene, før du bekræfter købet."
-   },
-   {
-    "q": "Fornyes et medlemskab på Dating.dk automatisk?",
-    "a": "Det afhænger af medlemskabets vilkår. Læs betingelserne grundigt, når du vælger et abonnement, og notér datoen for eventuel fornyelse, så du kan opsige i tide, hvis du ikke vil fortsætte."
+    "q": "Hvordan mødes man sikkert første gang?",
+    "a": "Mød personen et offentligt sted som en café, sørg selv for transporten, og fortæl en ven, hvor du er, og hvem du skal møde. Et kort videoopkald inden mødet bekræfter, at personen er den samme som på billederne."
    }
   ]
  },
  "plakatsnedkeren": {
-  "meta_desc": "Plakatsnedkeren rabatkode: Se aktuelle tilbud på naturplakater og undervandsplakater fra hele Danmark, baseret på egne fotos.",
-  "intro": "Plakatsnedkeren sælger naturplakater og undervandsplakater fra hele Danmark, og motiverne er butikkens egne fotos. Det giver vægkunst med et dansk præg, der skiller sig ud fra de mest sete plakater. Lige nu er der ikke en aktiv Plakatsnedkeren rabatkode, men vi følger butikken og opdaterer, når der kommer en. Indtil da kan du spare ved at samle flere plakater i én ordre.",
-  "about": "Plakatsnedkeren er en webshop på plakatsnedkeren.dk med naturplakater og undervandsplakater fra hele Danmark. Motiverne er butikkens egne fotos, så du får billeder af dansk natur, både over og under vandet. Plakaterne er oplagte for dig, der vil have naturen ind i stuen, sommerhuset eller kontoret, og de kan også fungere som gave til en, der holder af den danske natur eller dykning. Før du køber, så overvej, hvilken størrelse der passer til væggen, og om du skal bruge en ramme. Tjek om rammer kan købes med, og hvad standardstørrelserne er, så det er nemt at finde en passende ramme. Se fragtprisen i kurven, inden du betaler.",
+  "intro": "Motiverne hos Plakatsnedkeren er fotograferet i dansk natur, både over og under vandet. Butikken sælger naturplakater og undervandsplakater fra hele landet med egne fotos og henvender sig til naturinteresserede og folk med tilknytning til et bestemt sted i Danmark.",
+  "about": "Fotoplakater stiller større krav til tryk og papir end grafiske plakater, fordi farveovergange i vand og himmel hurtigt afslører dårlig opløsning. Mat papir på 180 til 250 gram giver dybe farver uden genskin. Undervandsbilleder har mange blå og grønne toner, som falmer i direkte sollys, så hæng dem ikke over for et sydvendt vindue, eller brug rammeglas med UV-filter. Vælg størrelse efter væggen: 50 x 70 cm kan stå alene over en kommode, mens 30 x 40 cm fungerer bedst i en gruppe. En passepartout giver luft omkring motivet. Plakater leveres normalt rullet i rør og skal ligge fladt et døgn før indramning.",
   "tips": [
-   "Vælg en standardstørrelse, så du nemt kan finde en billig ramme. Specialmål kræver ofte dyrere rammer.",
-   "Køb flere plakater til en billedvæg i samme ordre. Så betaler du kun fragt én gang, og motiverne passer sammen.",
-   "Mål væggen og tegn plakatens størrelse op med malertape, før du bestiller. Så undgår du at købe en forkert størrelse."
+   "Vælg et standardformat som 30 x 40, 50 x 70 eller 70 x 100 cm, så en almindelig ramme passer."
   ],
   "faq": [
    {
-    "q": "Har Plakatsnedkeren en rabatkode lige nu?",
-    "a": "Der er ingen aktiv rabatkode til Plakatsnedkeren i øjeblikket. Vi opdaterer siden, når der kommer nye koder eller kampagner, så tjek gerne igen, før du køber plakater."
-   },
-   {
-    "q": "Hvordan bruger jeg en rabatkode hos Plakatsnedkeren?",
-    "a": "Vælg dine plakater på plakatsnedkeren.dk, læg dem i kurven, og indsæt koden i rabatfeltet ved kassen. Kontrollér, at rabatten er trukket fra, inden du betaler."
-   },
-   {
-    "q": "Hvordan vælger jeg den rigtige plakatstørrelse?",
-    "a": "Mål den væg eller det område, plakaten skal hænge på. En god tommelfingerregel er, at plakaten skal fylde en passende del af væggen eller møblet nedenunder. Tjek de tilgængelige størrelser hos Plakatsnedkeren."
+    "q": "Hvordan undgår jeg, at en fotoplakat falmer?",
+    "a": "Hæng den væk fra direkte sollys, og brug en ramme med UV-beskyttende glas eller akryl. Pigmentblæk på syrefrit papir holder farverne i årtier, mens billigere tryk kan blegne på få år i et lyst rum."
    }
   ]
  },
  "sikkerhedsgiganten": {
-  "meta_desc": "Sikkerhedsgiganten rabatkode: Se aktuelle tilbud på sikkerhedsudstyr, arbejdstøj og rengøringsprodukter til arbejdspladsen.",
-  "intro": "Sikkerhedsgiganten sælger sikkerhedsudstyr, arbejdstøj og rengøring, så både værkstedet, byggepladsen og kontoret kan få det nødvendige ét sted. Vi har ikke en aktiv Sikkerhedsgiganten rabatkode lige nu, men vi opdaterer siden, når der kommer en. Skal du købe ind til en hel arbejdsplads, kan det betale sig at samle indkøbene og bestille større mængder ad gangen.",
-  "about": "Sikkerhedsgiganten er en webshop på sikkerhedsgiganten.dk med sikkerhedsudstyr, arbejdstøj og rengøring. Butikken hører under kategorien business-to-business og er derfor især relevant for virksomheder, håndværkere og institutioner, der skal købe ind til medarbejdere og arbejdspladser. Private kan dog også have glæde af sortimentet, for eksempel til større gør-det-selv-projekter. Når du køber sikkerhedsudstyr, er det vigtigt at kontrollere, at produktet lever op til de krav og standarder, der gælder for netop din opgave. Ved arbejdstøj skal du tjekke størrelser og materialer. Handler du som virksomhed, så vær opmærksom på, om priserne vises med eller uden moms. Tjek fragtprisen i kurven, inden du betaler.",
+  "intro": "Virksomheder, der skal købe ind til arbejdspladsen, er målgruppen hos Sikkerhedsgiganten. Sortimentet er delt i sikkerhedsudstyr, arbejdstøj og rengøring, så værnemidler og forbrugsvarer kan bestilles samme sted og på samme faktura.",
+  "about": "Personlige værnemidler skal være CE-mærkede og følge en EN-standard, og standarden fortæller, hvad udstyret er testet til. Sikkerhedssko er mærket efter EN ISO 20345, hvor S1 har tåkappe og antistatisk sål, S1P også sømværn, og S3 desuden er vandafvisende. Handsker mod mekaniske risici mærkes efter EN 388 med tal for slid, snit og rivestyrke. Synligt arbejdstøj følger EN ISO 20471 i klasse 1 til 3, hvor klasse 3 er den højeste og bruges ved arbejde tæt på trafik. Åndedrætsværn inddeles i FFP1, FFP2 og FFP3 efter filtreringsgrad. Arbejdsgiveren har pligt til at stille værnemidler til rådighed og betale for dem.",
   "tips": [
-   "Køb forbrugsvarer som handsker og rengøringsmidler i større mængder. Det giver ofte en lavere stykpris og færre forsendelser.",
-   "Saml bestillingen for hele arbejdspladsen i én ordre i stedet for at lade hver medarbejder bestille selv. Det sparer fragt og administration.",
-   "Tjek om priserne vises med eller uden moms, før du sammenligner med andre leverandører. Det kan gøre en stor forskel."
+   "Tjek arbejdspladsvurderingen for, hvilken sikkerhedsklasse opgaven kræver, før du bestiller sko, handsker eller synligt tøj."
   ],
   "faq": [
    {
-    "q": "Har Sikkerhedsgiganten en rabatkode lige nu?",
-    "a": "Nej, der er ikke en aktiv rabatkode til Sikkerhedsgiganten i øjeblikket. Vi tilføjer nye koder og tilbud, når de bliver tilgængelige, så kig gerne forbi igen før din næste bestilling."
+    "q": "Hvad er forskellen på S1P og S3 sikkerhedssko?",
+    "a": "Begge har tåkappe, antistatiske egenskaber, stødabsorberende hæl og sømværn i sålen. S3 har derudover en overdel, der modstår vandindtrængning, og en profileret ydersål. S1P bruges mest indendørs og i tørt vejr, S3 udendørs."
    },
    {
-    "q": "Hvordan bruger jeg en rabatkode hos Sikkerhedsgiganten?",
-    "a": "Læg dine varer i kurven på sikkerhedsgiganten.dk, og indsæt koden i rabatfeltet ved kassen. Kontrollér, at rabatten er trukket fra totalen, før du gennemfører ordren."
-   },
-   {
-    "q": "Hvordan sikrer jeg, at sikkerhedsudstyret lever op til kravene?",
-    "a": "Se efter certificeringer og standarder i produktbeskrivelsen, og sammenlign med kravene for den opgave, udstyret skal bruges til. Er du i tvivl, så kontakt Sikkerhedsgiganten eller din arbejdsmiljørepræsentant."
+    "q": "Hvem skal betale for sikkerhedsudstyr på arbejdspladsen?",
+    "a": "Arbejdsgiveren. Efter arbejdsmiljøreglerne skal arbejdsgiveren stille de nødvendige personlige værnemidler til rådighed, afholde udgiften og sørge for, at de ansatte er instrueret i brugen. De ansatte har pligt til at bruge dem."
    }
   ]
  }

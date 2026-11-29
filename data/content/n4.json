@@ -1,0 +1,122 @@
+{
+ "easyclean": {
+  "intro": "Elektriske rengøringsbørster, støvsugere og robotvinduespudsere er hovedvarerne hos EasyClean. Priserne går ifølge butikken fra 49 kr. til 4.000 kr. Shoppen er for dig, der vil lade en maskine tage en del af arbejdet med fuger, gulve og ruder.",
+  "about": "EasyClean sælger elektriske rengøringsbørster, støvsugere og robotvinduespudsere og oplyser et prisspænd fra 49 kr. til 4.000 kr. En robotvinduespudser suger sig fast på ruden og kører selv hen over glasset. De fleste modeller skal være tilsluttet strøm under brug og har en sikkerhedsline, som skal fastgøres, når robotten arbejder udvendigt. Tjek mindste rudestørrelse, og om den kan køre på glas uden ramme. Firkantede robotter kommer længere ud i hjørnerne end runde. Ved en elektrisk rengøringsbørste er batteritid, vandtæthed og udskiftelige børstehoveder de vigtige punkter.",
+  "tips": [
+   "Mål dine mindste ruder, før du vælger robotvinduespudser, da sprossevinduer og små felter ofte er under minimumsstørrelsen.",
+   "Fastgør altid sikkerhedslinen, når en robotvinduespudser bruges på ydersiden af vinduer over stueplan."
+  ],
+  "faq": [
+   {
+    "q": "Kan en robotvinduespudser bruges på alle vinduer?",
+    "a": "Nej. Ruden skal have en vis minimumsstørrelse, som fremgår af specifikationerne, og meget snavsede ruder bør forvaskes. Vinduer med sprosser, skrå ovenlys og glas uden ramme kræver, at modellen er lavet til det."
+   },
+   {
+    "q": "Hvad bruger man en elektrisk rengøringsbørste til?",
+    "a": "Børsten roterer selv, så du ikke skal skrubbe. Den bruges især til fuger, fliser, brusekabiner, vaske og fælge. Bløde hoveder er til glatte flader, mens stive hoveder tager kalk og fastgroet snavs i fuger."
+   }
+  ]
+ },
+ "house-lab": {
+  "intro": "House Lab sælger møbler, belysning, tekstiler og boligtilbehør og lægger ifølge butikken vægt på unikt design. Shoppen er for dig, der er ved at indrette og vil have ting, som skiller sig lidt ud. En fast kode giver 10% rabat.",
+  "about": "House Lab fører møbler, belysning, tekstiler og boligtilbehør med fokus på unikt design. Ved lamper er lyskilden lige så vigtig som skærmen. Farvetemperaturen måles i kelvin, og omkring 2700 kelvin giver det varme lys, de fleste foretrækker i stuen. En pendel over spisebordet hænger normalt 55 til 65 cm over bordpladen, så den ikke blænder. Mål døråbninger og trappe, før du bestiller større møbler. Ved tekstiler fortæller materialet, hvordan de skal passes: hør krøller og bliver blødere med tiden, mens uld sjældent skal vaskes og ofte kan nøjes med at blive luftet.",
+  "tips": [
+   "Tjek fatning og maksimal watt på lampen, så du kan købe den rigtige pære med det samme.",
+   "Mål døråbninger, trappeløb og elevator, før du bestiller sofa eller skab, så møblet kan komme ind."
+  ],
+  "faq": [
+   {
+    "q": "Hvor højt skal en pendel hænge over spisebordet?",
+    "a": "Den gængse anbefaling er 55 til 65 cm fra bordplade til lampens underkant. Så oplyses bordet jævnt, og gæsterne kan se hinanden uden at blive blændet. Ved meget store skærme kan lampen hænge lidt højere."
+   }
+  ]
+ },
+ "comtek": {
+  "intro": "COMTEK sælger alarm, netværk, wifi og IT-udstyr og oplyser, at produkterne er testet og afprøvet af butikken selv. Shoppen er for boligejere og mindre virksomheder, der vil have bedre dækning på det trådløse net eller sikre huset med alarm.",
+  "about": "COMTEK fører alarm, netværk, wifi og IT-udstyr, som butikken ifølge egne oplysninger selv har testet og afprøvet. Dårlig wifi-dækning løses sjældent med en kraftigere router alene. Et mesh-system med flere enheder dækker store boliger bedre, og resultatet bliver bedst, når enhederne forbindes med netværkskabel. Wi-Fi 6 og nyere håndterer mange samtidige enheder bedre end ældre standarder. Adgangspunkter og kameraer med PoE får strøm gennem netværkskablet og kræver en switch, der understøtter det. Ved alarmer er batteribackup og mobilforbindelse afgørende, så systemet virker under strømsvigt.",
+  "tips": [
+   "Tegn boligen op og markér, hvor dækningen er dårlig, før du vælger antal mesh-enheder eller adgangspunkter.",
+   "Tjek at din switch leverer PoE med nok watt, før du køber kameraer eller adgangspunkter uden strømforsyning."
+  ],
+  "faq": [
+   {
+    "q": "Hvad er forskellen på et mesh-system og en wifi-forstærker?",
+    "a": "En forstærker gentager routerens signal og halverer ofte hastigheden. Et mesh-system består af flere enheder, der samarbejder om ét net med samme navn, og dine enheder skifter selv til den nærmeste. Mesh giver mere stabil dækning i større boliger."
+   },
+   {
+    "q": "Hvad betyder PoE?",
+    "a": "PoE står for Power over Ethernet. Strømmen sendes gennem netværkskablet, så et kamera eller adgangspunkt ikke skal bruge en stikkontakt. Det kræver en PoE-switch eller en injektor, og kablet bør være mindst Cat5e."
+   }
+  ]
+ },
+ "sugar-pilots": {
+  "intro": "Slikkepinde med navn, tekst eller logo er specialet hos Sugar Pilots. De er ifølge butikken håndlavede og henvender sig til brudepar, konfirmander og virksomheder, der vil have noget spiseligt med eget præg til gæsterne.",
+  "about": "Sugar Pilots laver håndlavede, personlige slikkepinde med navn, tekst eller logo til bryllup, konfirmation og events. Håndlavede varer med personligt motiv har produktionstid, så bestil i god tid, og regn med et par ekstra ud over antallet af gæster. Korte tekster står tydeligst på en lille flade, og et logo bør sendes i høj opløsning. Slikkepinde af sukker optager fugt fra luften og bliver klistrede, så de skal opbevares tørt og køligt indtil festen. Bed om ingredienslisten, hvis der er gæster med allergi. Personligt fremstillede fødevarer kan normalt ikke returneres.",
+  "tips": [
+   "Bestil et par slikkepinde mere end gæsteantallet, så der er reserver ved brud eller ekstra gæster.",
+   "Opbevar slikkepindene tørt og ikke i køleskab, hvor de trækker fugt og bliver klistrede."
+  ],
+  "faq": [
+   {
+    "q": "Hvor lang tid før festen skal jeg bestille?",
+    "a": "Håndlavede varer med personligt motiv fremstilles efter ordre. Bestil flere uger før, og tjek butikkens oplyste produktionstid, især op til konfirmationer i foråret og bryllupssæsonen om sommeren, hvor mange bestiller samtidig."
+   }
+  ]
+ },
+ "danske-billeder": {
+  "intro": "Fotografen Martin Søby står bag motiverne hos Danske Billeder. Butikken sælger hans plakater fra dansk natur og danske byer samt abstrakt kunst på lærred. Den er for dig, der vil have et motiv fra en egn eller by, du har et forhold til.",
+  "about": "Danske Billeder sælger fotokunst af Martin Søby som plakater med dansk natur og danske byer og som abstrakt kunst på lærred. En plakat er trykt på papir og skal i ramme, hvor glasset beskytter, men kan give genskin over for et vindue. Et lærred hænger uden glas og har derfor ingen reflekser. Standardmål som 30 x 40, 50 x 70 og 70 x 100 cm passer i almindelige rammer. Billedets midte bør hænge i øjenhøjde, omkring 150 cm over gulvet. Undgå direkte sollys, som bleger farverne med tiden.",
+  "tips": [
+   "Vælg lærred til vægge over for vinduer, da glas i en ramme giver genskin.",
+   "Køb plakaten i et standardmål, så du kan bruge en almindelig ramme og ikke skal have en lavet på mål."
+  ],
+  "faq": [
+   {
+    "q": "Skal jeg vælge plakat eller lærred?",
+    "a": "Plakat i ramme giver et skarpt og grafisk udtryk og kan nemt skiftes ud. Lærred har en stoflig overflade, vejer lidt og hænger uden glas. Lærred passer til store formater, mens plakater er lettere at kombinere i en billedvæg."
+   }
+  ]
+ },
+ "living-nature": {
+  "intro": "Living Nature sælger naturplakater, børneplakater og laserskårne træprodukter som verdenskort, festpynt og julepynt. Butikken er for dig, der indretter børneværelse eller stue med naturmotiver, eller som mangler pynt i træ til fest og jul.",
+  "about": "Living Nature fører naturplakater, børneplakater og laserskårne træprodukter som verdenskort, festpynt og julepynt. Laserskæring brænder sig gennem tynde træplader, typisk krydsfiner eller MDF, og efterlader en mørk kant, som er en del af udtrykket. Tynde detaljer er skrøbelige, så pynt i træ opbevares bedst fladt og tørt mellem sæsonerne. Et verdenskort i træ består ofte af mange løse dele, så tjek hvordan det monteres, og mål væggen op på forhånd. Åretegningen varierer fra plade til plade. Børneplakater i standardmål passer i almindelige rammer, og akrylglas er sikrere end glas på et børneværelse.",
+  "tips": [
+   "Opbevar laserskåret julepynt og festpynt fladt i en æske, da de tynde trædele let knækker.",
+   "Vælg ramme med akryl i stedet for glas til plakater, der skal hænge på børneværelset."
+  ],
+  "faq": [
+   {
+    "q": "Hvordan hænger man et verdenskort i træ op?",
+    "a": "Det afhænger af produktet. Mange kort i træ sættes op del for del med dobbeltklæbende tape efter en skabelon. Tjek monteringsmåden på produktsiden, og om tapen kan fjernes uden at skade maling eller tapet."
+   }
+  ]
+ },
+ "plakana": {
+  "intro": "Hos Plakana designer du selv din plakat i en editor, der viser resultatet, mens du arbejder. Butikken sælger personlige plakater og er for dig, der vil give en gave med navne, datoer eller egen tekst til fødsel, bryllup eller indflytning.",
+  "about": "Plakana sælger personlige plakater, som kunden tilpasser i en editor med live-visning. Fordelen ved en live-visning er, at du ser linjeskift, skriftstørrelse og placering, før du bestiller. Det, du godkender på skærmen, er det, der bliver trykt, så stavefejl rettes ikke undervejs. Tjek navne, datoer og tegn som æ, ø og å. Farver ser lysere ud på en skærm end på papir, fordi skærmen lyser selv. Vælg et standardmål, hvis plakaten skal i en almindelig ramme. Personligt fremstillede varer er normalt undtaget fra fortrydelsesretten.",
+  "tips": [
+   "Gennemgå live-visningen på en computerskærm frem for mobilen, så små fejl i tekst og linjeskift er lettere at se.",
+   "Lad en anden læse navne og datoer igennem, før du bestiller, da personlige plakater normalt ikke kan returneres."
+  ],
+  "faq": [
+   {
+    "q": "Kan jeg fortryde købet af en personlig plakat?",
+    "a": "Som udgangspunkt nej. Varer, der er fremstillet efter kundens egne valg, er undtaget fra de 14 dages fortrydelsesret i forbrugeraftaleloven. Reklamationsretten gælder stadig, hvis plakaten har trykfejl eller er beskadiget ved levering."
+   }
+  ]
+ },
+ "nautii": {
+  "intro": "Sexlegetøj og tilbehør er sortimentet hos Nautii.dk, som beskriver sig som en danskejet sexshop med diskret levering. Shoppen er for voksne, der vil handle hjemmefra til sig selv eller til brug sammen med en kæreste.",
+  "about": "Nautii.dk beskriver sig som en danskejet sexshop med sexlegetøj og tilbehør og oplyser diskret levering. Diskret levering betyder normalt, at pakken er neutral, og at indholdet ikke fremgår af emballagen. Ved køb af sexlegetøj er mål og materiale vigtigere end billederne, så læs længde og diameter i centimeter. Silikone er blødt, lugtfrit og let at holde rent, mens billigere bløde plasttyper kan være porøse. Støjniveauet har betydning, hvis væggene er tynde. Opladelige produkter lades typisk med USB eller magnetkabel. Opbevar legetøj hver for sig i stofposer, da nogle materialer reagerer med hinanden.",
+  "tips": [
+   "Læs målene i centimeter og sammenlign med noget, du kender, da størrelser er svære at bedømme ud fra billeder.",
+   "Vælg vandbaseret glidecreme til silikonelegetøj, da silikonebaseret glidecreme kan skade overfladen."
+  ],
+  "faq": [
+   {
+    "q": "Hvad skal jeg vælge som mit første sexlegetøj?",
+    "a": "Start med et mindre produkt i silikone med flere styrketrin, så du kan prøve dig frem. Læs målene, og vælg en model, der er vandtæt, da den er lettest at rengøre. Køb vandbaseret glidecreme med i samme ordre."
+   }
+  ]
+ }
+}

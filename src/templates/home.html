@@ -4,7 +4,7 @@
 <section class="hero">
  <div class="wrap">
   <h1>Rabatkoder der virker – <span>direkte fra butikkerne</span></h1>
-  <p class="lead">{{ N_CODES }} aktive rabatkoder og tilbud fra {{ N_STORES }} danske webshops. Klik på en kode – den kopieres automatisk, og butikken åbner i en ny fane.</p>
+  <p class="lead">Aktive rabatkoder og tilbud fra {{ N_OFFER_STORES }} danske webshops, udsendt af butikkerne selv. Klik på en kode, så kopieres den, og butikken åbner i en ny fane.</p>
   <div class="search hero-search" role="search">
    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
    <label class="sr" for="hq">Søg efter butik</label><input id="hq" type="search" placeholder="Søg efter butik, fx Designhome eller WowPadel" autocomplete="off">
@@ -17,7 +17,7 @@
   </ul>
   <div class="stats">
    <div class="stat"><b>{{ N_CODES }}</b><span>aktive rabatkoder</span></div>
-   <div class="stat"><b>{{ N_STORES }}</b><span>danske butikker</span></div>
+   <div class="stat"><b>{{ N_OFFER_STORES }}</b><span>butikker med kode eller tilbud</span></div>
    <div class="stat"><b>{{ DATE_DK }}</b><span>seneste opdatering</span></div>
   </div>
  </div>
@@ -57,7 +57,7 @@
 </div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap">
- <div class="sec-h"><div><h2>Alle butikker med rabatkoder</h2></div><a href="/butikker/">Se A-Å →</a></div>
+ <div class="sec-h"><div><h2>Butikker med aktiv kode eller tilbud</h2></div><a href="/butikker/">Se A-Å →</a></div>
  <div class="rel">{% for s in stores %}{% if s.codes %}<a href="{{ s.url }}">{{ mono(s) }}<span>{{ s.name }}</span></a>{% endif %}{% endfor %}</div>
 </div></section>
 

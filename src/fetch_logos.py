@@ -33,6 +33,11 @@ class Icons(HTMLParser):
                 m = re.search(r"(\d+)x\d+", a.get("sizes") or "")
                 size = int(m.group(1)) if m else (180 if "apple" in rel else 32)
                 self.found.append((size, a["href"]))
+        if tag == "img":
+            blob = " ".join(str(a.get(k) or "") for k in ("src", "class", "id", "alt")).lower()
+            src = a.get("src") or a.get("data-src") or ""
+            if "logo" in blob and src and not src.startswith("data:") and len(self.found) < 40:
+                self.found.append((20, src))   # sidste udvej: butikkens logo i sidehovedet
         if tag == "meta" and (a.get("property") or a.get("name") or "").lower() in ("og:logo",):
             self.found.append((200, a.get("content", "")))
 
@@ -69,15 +74,19 @@ def fetch(store):
     path = os.path.join(DIR, slug + ".png")
     if os.path.exists(path):
         return slug, "cache"
-    base = "https://" + host.replace("https://", "").strip("/") + "/"
+    h0 = host.replace("https://", "").strip("/")
+    alt = h0[4:] if h0.startswith("www.") else "www." + h0
     cands = []
-    try:
-        html, final = get(base, 800_000)
-        p = Icons(); p.feed(html.decode("utf-8", "ignore"))
-        cands += [(s, urljoin(final, h)) for s, h in p.found if h]
-        base = final
-    except Exception:
-        pass
+    base = "https://" + h0 + "/"
+    for b in ("https://" + h0 + "/", "https://" + alt + "/"):
+        try:
+            html, final = get(b, 800_000)
+            p = Icons(); p.feed(html.decode("utf-8", "ignore"))
+            cands += [(s, urljoin(final, h)) for s, h in p.found if h]
+            base = final
+            break
+        except Exception:
+            continue
     cands += [(180, urljoin(base, "/apple-touch-icon.png")), (180, urljoin(base, "/apple-touch-icon-precomposed.png")), (32, urljoin(base, "/favicon.ico"))]
     cands.sort(key=lambda x: -x[0])
     seen = set()
