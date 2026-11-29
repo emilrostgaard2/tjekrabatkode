@@ -15,6 +15,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Pak projekt-zip ud (hvis den ligger i repoet)
+        run: |
+          for z in *.zip; do
+            [ -f "$z" ] || continue
+            echo "Pakker $z ud"
+            unzip -o "$z" -x '.github/*'
+          done
+          ls -la
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
