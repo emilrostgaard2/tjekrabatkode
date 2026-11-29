@@ -22,7 +22,6 @@ jobs:
             echo "Pakker $z ud"
             unzip -o "$z" -x '.github/*'
           done
-          ls -la
 
       - uses: actions/setup-python@v5
         with:
@@ -30,6 +29,17 @@ jobs:
 
       - name: Installer afhængigheder
         run: pip install -r requirements.txt
+
+      - name: Genbrug logoer fra sidste deploy
+        uses: actions/cache@v4
+        with:
+          path: src/assets/logos
+          key: logos-${{ github.run_id }}
+          restore-keys: logos-
+
+      - name: Hent butikslogoer
+        run: python src/fetch_logos.py
+        continue-on-error: true
 
       - name: Byg sitet
         run: python src/build.py
