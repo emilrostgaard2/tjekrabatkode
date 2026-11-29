@@ -36,19 +36,31 @@ class Icons(HTMLParser):
         if tag == "meta" and (a.get("property") or a.get("name") or "").lower() in ("og:logo",):
             self.found.append((200, a.get("content", "")))
 
-def to_png(data):
-    if data[:5] == b"<?xml" or b"<svg" in data[:300]:
-        return None  # SVG springes over (kræver ekstra afhængighed)
+def to_png(data, min_size=32):
+    head = data[:500].lstrip()
+    if head[:5] == b"<?xml" or b"<svg" in head:
+        try:
+            import cairosvg
+            data = cairosvg.svg2png(bytestring=data, output_width=256, output_height=256)
+        except Exception:
+            return None
     im = Image.open(io.BytesIO(data))
-    if getattr(im, "n_frames", 1) > 1 and im.format == "ICO":
-        im.size  # noqa
+    if im.format == "ICO" and hasattr(im, "ico"):
+        sizes = sorted(im.ico.sizes(), key=lambda s: -s[0])
+        if sizes:
+            im.size = sizes[0]
     im = im.convert("RGBA")
-    if min(im.size) < 48:
+    if min(im.size) < min_size:
         return None  # for lille/uskarpt – brug hellere bogstaver
+    # beskær gennemsigtig kant væk
+    bbox = im.getchannel("A").getbbox()
+    if bbox:
+        im = im.crop(bbox)
     # beskær til kvadrat og skaler
-    w, h = im.size; s = min(w, h)
-    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((128, 128), Image.LANCZOS)
-    bg = Image.new("RGBA", (128, 128), (255, 255, 255, 255)); bg.alpha_composite(im)
+    w, h = im.size; s = max(w, h)
+    sq = Image.new("RGBA", (s, s), (255, 255, 255, 0)); sq.alpha_composite(im, ((s - w) // 2, (s - h) // 2))
+    im = sq.resize((112, 112), Image.LANCZOS)
+    bg = Image.new("RGBA", (128, 128), (255, 255, 255, 255)); bg.alpha_composite(im, (8, 8))
     out = io.BytesIO(); bg.convert("RGB").save(out, "PNG", optimize=True)
     return out.getvalue()
 
@@ -66,7 +78,7 @@ def fetch(store):
         base = final
     except Exception:
         pass
-    cands += [(180, urljoin(base, "/apple-touch-icon.png")), (180, urljoin(base, "/apple-touch-icon-precomposed.png"))]
+    cands += [(180, urljoin(base, "/apple-touch-icon.png")), (180, urljoin(base, "/apple-touch-icon-precomposed.png")), (32, urljoin(base, "/favicon.ico"))]
     cands.sort(key=lambda x: -x[0])
     seen = set()
     for _, url in cands:
@@ -78,6 +90,17 @@ def fetch(store):
             if png:
                 open(path, "wb").write(png)
                 return slug, "ok"
+        except Exception:
+            continue
+    # Fallback: Googles og DuckDuckGos ikon-tjenester (kun hvis de har et rigtigt ikon i mindst 32 px)
+    dom = host.replace("www.", "")
+    for url in (f"https://www.google.com/s2/favicons?domain={dom}&sz=128", f"https://icons.duckduckgo.com/ip3/{dom}.ico"):
+        try:
+            data, _ = get(url)
+            png = to_png(data, min_size=32)
+            if png:
+                open(path, "wb").write(png)
+                return slug, "ok-fallback"
         except Exception:
             continue
     return slug, "none"
