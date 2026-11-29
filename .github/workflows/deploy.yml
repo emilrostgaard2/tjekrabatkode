@@ -3,6 +3,8 @@ name: Byg og deploy til Simply
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "23 4 * * *"   # hver nat: fjerner udløbne koder og holder måned/år i titlerne ajour
   workflow_dispatch:
 
 concurrency:
