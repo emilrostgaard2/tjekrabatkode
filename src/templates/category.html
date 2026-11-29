@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, breadcrumbs, mono %}
+{% block main %}
+{{ breadcrumbs(crumbs) }}
+<section class="sec" style="padding-top:18px"><div class="wrap">
+ <h1>Rabatkoder til {{ cat.name|lower }}</h1>
+ <p class="prose" style="color:var(--ink-2)">{{ offers|length }} aktive rabatkoder og tilbud fra {{ cat.stores|length }} butikker inden for {{ cat.name|lower }}. Alle koder er udsendt af butikkerne selv. Opdateret {{ DATE_DK }}.</p>
+ {% if offers %}<div class="grid" style="margin-top:16px">{% for s,c in offers %}{{ card(s,c) }}{% endfor %}</div>{% endif %}
+ {% if no_code %}
+ <h2 style="margin-top:34px">Flere butikker i {{ cat.name|lower }}</h2>
+ <p style="color:var(--muted)">Ingen aktiv kode lige nu – se butikkens aktuelle tilbud.</p>
+ <div class="rel">{% for s in no_code %}<a href="{{ s.url }}">{{ mono(s) }}<span>{{ s.name }}</span></a>{% endfor %}</div>
+ {% endif %}
+ <h2 style="margin-top:34px">Andre kategorier</h2>
+ <div class="cats">{% for c in cat_list if c.slug != cat.slug %}<a class="cat" href="/kategori/{{ c.slug }}/">{{ c.name }}<span>{{ c.stores|length }}</span></a>{% endfor %}</div>
+</div></section>
+{% endblock %}

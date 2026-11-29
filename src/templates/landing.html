@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, breadcrumbs, faqblock %}
+{% block main %}
+{{ breadcrumbs(crumbs) }}
+<section class="sec" style="padding-top:18px"><div class="wrap">
+ <h1>{{ h1 }}</h1>
+ <p class="prose" style="color:var(--ink-2);font-size:1.05rem">{{ lead }}</p>
+ <div class="grid" style="margin-top:16px">{% for s,c in offers %}{{ card(s,c) }}{% endfor %}</div>
+ <div class="box prose" style="max-width:none;margin-top:26px">
+  <h2>Få mest ud af Black Week og Cyber Monday</h2>
+  <p>Black Friday-tilbud og rabatkoder kan ofte ikke kombineres – læs betingelserne under hver kode. Kampagnekoder har typisk en kort levetid, så koder med slutdato står øverst på listen og forsvinder automatisk, når de udløber.</p>
+  <p>Tjek altid den endelige pris i kurven, og sammenlign med prisen før kampagnen, så du er sikker på, at rabatten er reel.</p>
+ </div>
+ {{ faqblock(faq) }}
+</div></section>
+{% endblock %}

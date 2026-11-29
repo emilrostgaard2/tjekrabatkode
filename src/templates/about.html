@@ -1,0 +1,19 @@
+{% extends "page.html" %}
+{% block body %}
+<h1>Om {{ NAME }}</h1>
+<p>{{ NAME }} er en dansk rabatkodeside med ét enkelt princip: <strong>vi viser kun rabatkoder, som butikkerne selv har udsendt.</strong>{% if OWNER %} Siden drives af {{ OWNER }}.{% endif %}</p>
+<h2>Hvor kommer koderne fra?</h2>
+<p>Vi er affiliate-partner hos de butikker, du finder på siden, gennem det danske affiliate-netværk Partner-ads. Når en butik laver en rabatkode til sine partnere, modtager vi den sammen med butikkens betingelser – fx minimumskøb, hvilke varer koden gælder for, og slutdato. Det er præcis de oplysninger, du ser under hver kode.</p>
+<p>Vi henter ikke koder fra fora, browserudvidelser eller andre rabatsider, og vi opdigter aldrig koder for at fylde siden ud. Har en butik ingen aktiv kode, skriver vi det.</p>
+<h2>Sådan holder vi koderne opdaterede</h2>
+<ul>
+ <li>Nye koder fra butikkerne lægges på siden løbende.</li>
+ <li>Koder med en slutdato skjules automatisk på slutdatoen – også selvom vi ikke har nået at opdatere siden.</li>
+ <li>Hvis en butik trækker en kode tilbage, fjerner vi den.</li>
+ <li>Hver side viser, hvornår den sidst blev opdateret.</li>
+</ul>
+<h2>Redaktionelle principper</h2>
+<p>Vi rangerer koder efter størrelsen på rabatten for dig – ikke efter hvor meget vi tjener. Butikkerne kan ikke betale sig til en bedre placering eller til at få negative oplysninger fjernet. Teksterne om butikkerne bygger på butikkernes egne oplysninger, og vi skriver ikke anmeldelser af produkter, vi ikke selv har prøvet.</p>
+<h2>Kontakt</h2>
+<p>Virker en kode ikke, eller har du et tip? Skriv til <a href="mailto:{{ EMAIL }}">{{ EMAIL }}</a> eller se <a href="/kontakt/">kontaktsiden</a>.</p>
+{% endblock %}

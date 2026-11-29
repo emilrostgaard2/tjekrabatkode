@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card, faqblock, mono %}
+{% block main %}
+<section class="hero">
+ <div class="wrap">
+  <h1>Rabatkoder der virker – <span>direkte fra butikkerne</span></h1>
+  <p class="lead">{{ N_CODES }} aktive rabatkoder og tilbud fra {{ N_STORES }} danske webshops. Klik på en kode – den kopieres automatisk, og butikken åbner i en ny fane.</p>
+  <div class="search hero-search" role="search">
+   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+   <label class="sr" for="hq">Søg efter butik</label><input id="hq" type="search" placeholder="Søg efter butik, fx Designhome eller WowPadel" autocomplete="off">
+   <ul class="sugg"></ul>
+  </div>
+  <ul class="trust">
+   <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Koder direkte fra butikkerne</li>
+   <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Udløbne koder fjernes automatisk</li>
+   <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>100% gratis – ingen tilmelding</li>
+  </ul>
+  <div class="stats">
+   <div class="stat"><b>{{ N_CODES }}</b><span>aktive rabatkoder</span></div>
+   <div class="stat"><b>{{ N_STORES }}</b><span>danske butikker</span></div>
+   <div class="stat"><b>{{ DATE_DK }}</b><span>seneste opdatering</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec"><div class="wrap">
+ <div class="banner-bf">
+  <div><h2>Black Week & Cyber Monday {{ YEAR }}</h2><p>Kampagnekoder med kort udløb – samlet ét sted.</p></div>
+  <a class="btn" href="/black-friday-rabatkoder/">Se alle Black Friday-koder →</a>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:6px"><div class="wrap">
+ <div class="sec-h"><div><h2>Dagens bedste rabatkoder</h2><p>Sorteret efter største rabat · opdateret {{ DATE_DK }}</p></div></div>
+ <div class="grid">{% for s,c in top %}{{ card(s,c) }}{% endfor %}</div>
+</div></section>
+
+{% if expiring %}
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sec-h"><div><h2>Udløber snart</h2><p>Brug dem, før de forsvinder</p></div><a href="/black-friday-rabatkoder/">Se alle →</a></div>
+ <div class="grid">{% for s,c in expiring %}{{ card(s,c) }}{% endfor %}</div>
+</div></section>
+{% endif %}
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sec-h"><div><h2>Rabatkoder efter kategori</h2><p>Find koder til det, du skal købe</p></div></div>
+ <div class="cats">{% for c in cat_list %}<a class="cat" href="/kategori/{{ c.slug }}/">{{ c.name }}<span>{{ c.stores|length }}</span></a>{% endfor %}</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <h2>Sådan sparer du penge med en rabatkode</h2>
+ <div class="how">
+  <div><b>1</b><h3>Find din butik</h3><p>Søg eller vælg en kategori. Hver kode viser rabatten, betingelserne og hvornår den udløber.</p></div>
+  <div><b>2</b><h3>Klik "Vis rabatkode"</h3><p>Koden kopieres automatisk, og butikken åbner i en ny fane – du mister ikke koden.</p></div>
+  <div><b>3</b><h3>Indsæt ved kassen</h3><p>Sæt koden ind i feltet "Rabatkode" i kurven, og tjek at rabatten er trukket fra, før du betaler.</p></div>
+ </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sec-h"><div><h2>Alle butikker med rabatkoder</h2></div><a href="/butikker/">Se A-Å →</a></div>
+ <div class="rel">{% for s in stores %}{% if s.codes %}<a href="{{ s.url }}">{{ mono(s) }}<span>{{ s.name }}</span></a>{% endif %}{% endfor %}</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap" style="display:grid;grid-template-columns:minmax(0,1fr);gap:16px">
+ <div class="box prose" style="max-width:none">
+  <h2>Hvorfor {{ NAME }}?</h2>
+  <p>De fleste rabatkodesider fylder siden med koder, de har fundet andre steder – og en stor del af dem virker ikke. Vi gør det anderledes: <strong>alle koder på siden er udsendt af butikkerne selv</strong> til deres affiliate-partnere via netværket Partner-ads. Vi viser betingelserne præcis som butikken har oplyst dem, og koder med en slutdato forsvinder automatisk, når de udløber.</p>
+  <p>Vi tjener penge, når du handler via vores links. Det koster dig ikke noget, og det ændrer ikke på hvilke koder vi viser. <a href="/saadan-tjener-vi-penge/">Læs hvordan siden finansieres</a> eller <a href="/om-os/">mød redaktionen</a>.</p>
+ </div>
+ {{ faqblock(faq) }}
+</div></section>
+{% endblock %}

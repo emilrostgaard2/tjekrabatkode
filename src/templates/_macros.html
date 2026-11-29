@@ -1,0 +1,41 @@
+{% macro mono(s, cls='') %}<span class="mono {{ cls }}" style="background:{{ s.color }}" aria-hidden="true">{{ s.ini }}</span>{% endmacro %}
+
+{% macro reveal(s, c) %}
+{% if c.kind == 'code' %}
+<a class="rev peel" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener" data-id="{{ c.id }}" data-code="{{ c.code }}" data-store="{{ s.name }}" data-title="{{ c.title }}" data-terms="{{ c.terms }}" data-ini="{{ s.ini }}" data-color="{{ s.color }}"><span class="peel-code" aria-hidden="true">{{ c.code[-3:] }}</span><span class="peel-btn">Vis rabatkode</span></a>
+{% else %}
+<a class="rev deal" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener">Se tilbuddet <span aria-hidden="true">→</span></a>
+{% endif %}
+{% endmacro %}
+
+{% macro card(s, c) %}
+<article class="offer"{% if c.expires %} data-exp="{{ c.expires }}"{% endif %}>
+ <div class="offer-top">{{ mono(s) }}<a class="offer-store" href="{{ s.url }}">{{ s.name }}<small>{{ s.cat }}</small></a></div>
+ <div class="offer-body">
+  <div class="val">{{ c.vp[0] }}<small>{{ c.vp[1] }}</small></div>
+  <div class="offer-title">{{ c.title }}</div>
+  <div class="meta"><span class="tag ok">{{ 'Rabatkode' if c.kind=='code' else 'Tilbud' }}</span><span class="tag exp-tag">{{ c.exp_text }}</span></div>
+  {{ reveal(s, c) }}
+ </div>
+</article>
+{% endmacro %}
+
+{% macro row(s, c, top=False) %}
+<article class="row{% if top %} top{% endif %}" id="{{ c.id }}"{% if c.expires %} data-exp="{{ c.expires }}"{% endif %}>
+ <div class="badge">{{ c.vp[0] }}<small>{{ c.vp[1] }}</small></div>
+ <div>
+  <h3>{{ c.title }}</h3>
+  {% if c.terms %}<p>{{ c.terms }}</p>{% endif %}
+  <div class="meta"><span class="tag ok">{{ 'Rabatkode' if c.kind=='code' else 'Tilbud – ingen kode' }}</span><span class="tag exp-tag">{{ c.exp_text }}</span><span class="tag">Fra butikken via Partner-ads</span></div>
+ </div>
+ <div class="act">{{ reveal(s, c) }}<div class="ad">Annoncelink · åbner {{ s.name }} i ny fane</div></div>
+</article>
+{% endmacro %}
+
+{% macro breadcrumbs(cr) %}
+<nav class="crumbs wrap" aria-label="Brødkrummer"><ol>{% for n,u in cr %}<li>{% if loop.last %}<span aria-current="page">{{ n }}</span>{% else %}<a href="{{ u }}">{{ n }}</a>{% endif %}</li>{% endfor %}</ol></nav>
+{% endmacro %}
+
+{% macro faqblock(faq, h='Ofte stillede spørgsmål') %}
+<section class="box faq" id="faq"><h2>{{ h }}</h2>{% for q in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><p>{{ q.a }}</p></details>{% endfor %}</section>
+{% endmacro %}

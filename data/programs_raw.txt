@@ -1,0 +1,353 @@
+# cat|id|name|status(G=godkendt,I=ikke ansøgt,A=afvist)|lead/salg%
+# cats: 0 Bolig, Have og Interiør;1 Gør-det-selv og Hobby;2 Bil, MC, Cykling og Båd;3 Sport og Fitness;4 Tøj og Accessories;5 Baby, Børn og Teenager;6 Computer og Elektronik;7 Telefoni og Internet;8 Musik og Film;9 Mad, Drikke og Fest;10 Sundhed og Personlig pleje;11 Outdoor, Natur og Dyr;12 Spil og Dating;13 Ferie og Oplevelser;14 Bøger og Kunst;15 Penge og Forsikring;16 Business-to-business;17 Shopping og Gaver;18 Erotik og Sex
+0|10088|Aerislumen.com|G|0,00/9,00
+0|9411|BilligeRobotknive.dk|G|0,00/12,00
+0|10255|Brusefilteret.dk|I|0,00/20,00
+0|7947|Bubliq|G|0,00/15,00
+0|5072|By Tika|G|0,00/8,00
+0|11776|CleanCopenhagen|I|0,00/10,00
+0|12706|Cleanstream|I|0,00/20,00
+0|11645|Comfy Home|I|0,00/3,00
+0|12883|Copenhagen Home Design|I|0,00/10,00
+0|12843|CopenhagenPure|I|0,00/30,00
+0|10098|Daily-Living.dk|G|0,00/12,00
+0|10702|Dansk Isolering|G|300,00/0,00
+0|6404|Designhome - lamper, møbler og outdoor|G|0,00/8,00
+0|12737|Deskneat|I|0,00/10,00
+0|7099|Din-Bolighandel ApS|I|200,00/0,00
+0|12239|EasyClean|I|0,00/15,00
+0|12525|EasyGardin|I|0,00/10,00
+0|10212|Enggården Havemøbler|I|0,00/5,00
+0|11351|Enjoythewood - salg af 3D verdenskort|I|0,00/10,00
+0|4091|FC Beton|I|0,00/5,00
+0|11254|FindElpriser.dk - indhent 3 eltilbud|G|75,00/0,00
+0|10552|Gammelholm Copenhagen|G|0,00/15,00
+0|9412|Gizmo|I|0,00/15,00
+0|12977|GoBlend|I|0,00/12,00
+0|9754|Hamam.dk|I|0,00/20,00
+0|12768|Hango|I|0,00/10,00
+0|12857|HappyClean|I|0,00/10,00
+0|7368|Happyhoola|I|0,00/10,00
+0|12218|Hjemmely|I|0,00/15,00
+0|6790|Hoejgaardbrugskunst.dk|I|0,00/4,00
+0|11186|Home Feeling|I|0,00/10,00
+0|12827|House Lab|I|0,00/10,00
+0|11656|HouseZone|G|0,00/10,00
+0|10776|Juleby.dk|I|0,00/6,00
+0|9486|Kasia Lilja|I|0,00/12,00
+0|10901|Kitchen Gadget Danmark|I|0,00/20,00
+0|7643|Kurvemageren.dk|I|0,00/15,00
+0|10420|Laguioleshop.dk|I|0,00/8,00
+0|8860|Lepong.dk|I|0,00/7,00
+0|4829|LforLiving.dk|I|0,00/8,00
+0|12703|Little Plants|I|0,00/10,00
+0|5918|Lyshygge.dk|I|0,00/11,00
+0|10610|Matrivo.dk|I|0,00/12,00
+0|12464|MinStøvsuger|I|0,00/10,00
+0|10598|Møbelsalg.dk|I|0,00/8,00
+0|11250|Natureseeds|I|0,00/20,00
+0|11592|Nordic-Water|I|0,00/20,00
+0|12572|NordicAdvance|I|0,00/10,00
+0|4774|Propagandashop.dk|I|0,00/8,00
+0|9247|Proverm|I|0,00/12,00
+0|5691|RAW58|G|0,00/10,00
+0|12014|RoboShine|G|0,00/15,00
+0|9572|Royaltubs.dk|I|0,00/3,00
+0|11487|Silkedeluxe.dk|I|0,00/12,00
+0|10099|Skeen & Piskeriset|I|0,00/14,00
+0|12861|SleepKindly|I|0,00/15,00
+0|12504|Smedegrossisten|I|0,00/10,00
+0|12391|SproutScout|I|0,00/12,00
+0|11072|Støvsugerbanden|I|0,00/10,00
+0|9030|SunFlux ApS|I|0,00/8,00
+0|1959|Texas A/S|I|0,00/3,00
+0|12725|Trap!t|I|0,00/10,00
+0|12960|VakuuMini|I|0,00/20,00
+0|11128|Vandslanger.dk|I|0,00/8,00
+0|12869|Vooma - Alt til hjem, have og fritid|I|0,00/8,00
+0|12833|ÆLOA|I|0,00/20,00
+1|10778|Altikrea.dk|G|0,00/6,00
+1|10777|Batteri-salg.dk|I|0,00/6,00
+1|11832|Beadhouse of Copenhagen|G|0,00/5,00
+1|12104|CreativeCarve.dk|I|0,00/20,00
+1|12798|DIYstudio|I|0,00/10,00
+1|11384|Drageshoppen|I|0,00/15,00
+1|12542|Figro.dk|I|0,00/5,00
+1|10090|Gebenna.com|G|0,00/10,00
+1|7132|Homeshop.dk|G|0,00/2,40
+1|12665|Ledlysplader.dk|I|0,00/16,00
+1|8896|Mal og Spar|I|0,00/8,00
+1|8103|NextLevelGames.dk|I|0,00/4,50
+1|10757|Pasautomaten|I|20,00/0,00
+1|9563|Picment.dk|I|0,00/15,00
+1|10643|Savklingen|I|0,00/10,00
+1|12197|SikeWear|I|0,00/10,00
+1|6286|Vivi´s Butik|I|0,00/10,00
+1|12732|VVS Deluxe|I|0,00/20,00
+1|2581|VVS.dk|I|0,00/5,00
+2|11080|Bedste Bil Pris|I|15,00/0,00
+2|8395|Bedste Skrot Pris|I|20,00/0,00
+2|11381|Bilbuster|G|0,00/10,00
+2|7945|Dania Bikes|G|0,00/5,60
+2|7425|Dinled.dk|G|0,00/20,00
+2|11724|Neuthox DK|G|0,00/40,00
+2|4392|Profillageret.dk|I|0,00/6,00
+3|12608|Activ8|I|0,00/15,00
+3|12824|Align Golf|I|0,00/10,00
+3|9482|Ascendic ApS|G|0,00/15,00
+3|2753|Billigepokaler.dk|G|0,00/10,00
+3|11967|BodyFlex|G|0,00/15,00
+3|8851|CBL-Fitness.dk|G|0,00/10,00
+3|4369|Den Intelligente Krop|G|0,00/10,00
+3|12940|EURO-DE: RetroFootballStore.de|I|0,00/10,00
+3|12904|FAR FROM HOME|I|0,00/10,00
+3|12900|FITNESSFREE.DK|I|0,00/14,00
+3|11199|Gelblaster Danmark|I|0,00/15,00
+3|11497|Lexton Links|G|0,00/12,00
+3|5661|MM Sport|I|0,00/10,00
+3|11704|MySports|I|0,00/15,00
+3|10739|NoWayBack|I|0,00/5,00
+3|12796|Retrotrøjer.dk|I|0,00/10,00
+3|11619|Smartscan|G|0,00/15,00
+3|11588|Snowdays|G|0,00/8,00
+3|8310|Supersox|I|0,00/8,00
+3|12651|Viking Supplements DK|I|0,00/8,50
+3|10862|WowPadel|G|0,00/10,00
+4|11934|AltIStøttestrømper.dk|I|0,00/10,00
+4|12786|Anne-Marie Brissón|I|0,00/10,00
+4|7812|ANNEBRAUNER|G|0,00/10,00
+4|10969|Blicher Fuglsang Smykker|G|0,00/15,00
+4|12598|Cozy Casera|I|0,00/20,00
+4|7386|Expectations|I|0,00/16,00
+4|12334|Fadeless.dk|I|0,00/14,00
+4|11081|Global Urban Jewelry|I|0,00/15,00
+4|11630|Goldi|I|0,00/30,00
+4|11505|Guldsmed Lind|G|0,00/15,00
+4|9727|Hart & Holm|I|0,00/15,00
+4|9506|Hugo P|I|0,00/8,00
+4|5386|IZ-sock.dk|I|0,00/20,00
+4|11084|Jule-Sweaters.dk|G|0,00/15,00
+4|11917|Lichard|I|0,00/20,00
+4|12866|Love & Divine|I|0,00/12,00
+4|5441|Lykke by Lykke|I|0,00/5,00
+4|8396|Marcus.dk|I|0,00/11,00
+4|2514|Marjoe.dk - Smykker til mænd|I|0,00/20,00
+4|12233|MAS SELECTION|I|0,00/15,00
+4|9270|MICHA Group DK|I|0,00/10,00
+4|11639|Monarch Copenhagen|I|0,00/15,00
+4|11666|Navnelapper|I|0,00/12,00
+4|12263|Nordic Fashion|I|0,00/15,00
+4|12565|Nordisk Diamant|I|0,00/20,00
+4|8520|OpalSmykker.dk|I|0,00/10,00
+4|6055|Paraplybutik.dk|I|0,00/10,00
+4|8696|PREEND.DK|I|0,00/12,00
+4|12688|Prismila Jewellery|I|0,00/20,00
+4|8826|Promiz.dk|I|0,00/20,00
+4|9466|Pure Basic|I|0,00/8,00
+4|12943|RA Genbrug|I|0,00/10,00
+4|12210|RAHSTRÖM|I|0,00/20,00
+4|7493|Sif Jakobs Jewellery DK|A|0,00/15,00
+4|11962|Sisters Point|I|0,00/12,00
+4|11233|Sistie|G|0,00/15,00
+4|11157|Skovhuus Strik|G|0,00/10,00
+4|4949|Sokkeposten.dk|G|0,00/15,00
+4|11932|T-Shirten.dk|I|0,00/20,00
+4|10762|THE COZY SHEEP|I|0,00/12,00
+4|11715|TheWarni|I|0,00/20,00
+4|12885|TopDesign|I|0,00/10,00
+4|10635|Topsko.dk|I|0,00/12,00
+4|10209|Trendysun|I|0,00/25,00
+5|5604|Babyplan.dk|A|0,00/20,00
+5|12677|BalanceBarn|I|0,00/10,00
+5|12623|Barnetsrum|I|0,00/20,00
+5|12506|Bejoline Copenhagen|I|0,00/15,00
+5|6720|Billigwallsticker|I|0,00/15,00
+5|7505|Buump - graviditet, fødsel og barsel|G|0,00/15,00
+5|12321|Cuddletune|I|0,00/20,00
+5|10060|Djaevlehuen.dk|I|0,00/15,00
+5|3838|Godesko|I|0,00/5,00
+5|11007|Hanevild|G|0,00/15,00
+5|11266|Kidskitchen.dk|G|0,00/15,00
+5|7567|Legekammeraten.dk|G|0,00/10,00
+5|12465|Lillekok|I|0,00/10,00
+5|12873|Little Miracles|I|0,00/22,00
+5|11909|LittleLab|I|0,00/15,00
+5|8305|Livrig.dk|I|0,00/10,00
+5|9879|Lukaki.dk|I|0,00/8,00
+5|12829|Minibygger|I|0,00/12,00
+5|12501|Miniminds.dk|I|0,00/20,00
+5|9650|My Little Nordic|I|0,00/12,00
+5|12022|Myfutcard|I|0,00/20,00
+5|12642|Mæt & Modig|I|0,00/15,00
+5|12138|NuttetBaby|I|0,00/25,00
+5|10176|Ohana Helmer|I|0,00/20,00
+5|3409|Renleg.dk|I|0,00/8,00
+5|12420|ScreenFree|I|0,00/25,00
+5|12426|Skabeo|I|0,00/15,00
+5|10997|Skoletid.nu|I|0,00/5,00
+5|11770|Tumler.dk|G|0,00/20,00
+5|1784|Unik Kids|I|0,00/8,00
+5|5553|WITHWHITE.dk|I|0,00/10,00
+6|12892|AI I hverdagen - Bog|I|0,00/23,00
+6|8521|Alabazar.dk|I|0,00/10,00
+6|492|Batteribyen.dk|G|0,00/10,00
+6|7693|COMTEK|I|0,00/5,00
+6|8764|Dalgaard-IT|I|0,00/4,00
+6|12225|Din printer|I|0,00/18,00
+6|8093|Droneland.dk|G|0,00/5,00
+6|5556|E-Gear.dk|I|0,00/5,00
+6|12787|JINK|I|0,00/20,00
+6|12644|LevelAir|I|0,00/15,00
+6|10671|Myway - computer på abonnement|I|400,00/0,00
+6|8188|Netsound|I|0,00/12,00
+6|12654|NordicProjektor|I|0,00/10,00
+6|12526|Offi|I|0,00/21,00
+6|11056|PC Service Center|I|0,00/7,00
+6|12223|PixelGear|I|0,00/7,00
+6|10136|RobotterOnline.dk|I|0,00/5,00
+6|12003|ScreenBooster.dk|G|0,00/15,00
+6|12834|Sikkerhedslageret|I|0,00/10,00
+6|12808|Smartsupply|I|0,00/10,00
+7|7841|e-studio.dk|I|0,00/60,00
+8|9875|URBANDO|I|0,00/3,00
+9|12923|Bargear|I|0,00/8,00
+9|7773|Beer Me|I|0,00/10,00
+9|11508|Beerpongshoppen|G|0,00/12,00
+9|9994|Bornholm Spirits|I|0,00/10,00
+9|12705|Bælgfrugten|I|0,00/10,00
+9|12814|Cakeprint|I|0,00/10,00
+9|11100|DH Wines|G|0,00/10,00
+9|3657|Eriksminde-gaardbutik|I|0,00/8,00
+9|2988|Eventzonen|I|20,00/0,00
+9|7781|Freehand Coffee Club|G|0,00/10,00
+9|11856|Frk.Hansens Ide|I|0,00/12,50
+9|6482|Gourmetshoppen.com|I|0,00/15,00
+9|12583|Kirlund|I|0,00/20,00
+9|12446|Lauridsen Vine|I|0,00/21,00
+9|10515|Løvegården|I|0,00/10,00
+9|12140|Made In Spain|I|0,00/15,00
+9|11712|Mammu|G|0,00/15,00
+9|12820|MinTallerken.dk|I|0,00/25,00
+9|12571|Nordic Hydrate|I|0,00/10,00
+9|12060|Nordic Jerky|I|0,00/10,00
+9|12782|Otto Suenson|I|0,00/10,00
+9|11492|Saffronwork DK|I|0,00/15,00
+9|12400|SnackKing|I|0,00/10,00
+9|12830|Sugar Pilots|I|0,00/10,00
+9|9112|Westjysk Smag|I|0,00/10,00
+9|11991|Winesommelier|I|0,00/10,00
+9|7999|Winther Vin - Vine fra hele verden|I|0,00/10,00
+9|8750|Worldmart|I|0,00/10,00
+9|10144|Økologisk-Supermarked|I|0,00/5,00
+10|7146|Alensa.dk|G|0,00/2,20
+10|11322|AMPMshop.dk|I|0,00/20,00
+10|5273|ANTIBITE - DK|I|0,00/10,00
+10|12260|Beova.dk|I|0,00/8,00
+10|12129|Clearwell|I|0,00/25,00
+10|12261|Clinic Iconic Shop|I|0,00/17,50
+10|12659|Daneswell|I|0,00/15,00
+10|10626|Dansk Lysterapi|I|0,00/10,00
+10|12674|DeepBalance|I|0,00/25,00
+10|12832|Elluna|I|0,00/15,00
+10|12137|Funchis|I|0,00/15,00
+10|11238|Gainerlab.dk|G|0,00/15,00
+10|9237|Glow Studio|I|0,00/10,00
+10|12643|Golden Shilajit|I|0,00/15,00
+10|11295|Heat Sense|I|0,00/12,00
+10|12105|HI-GENE|I|0,00/10,00
+10|11908|Hugcare|I|0,00/15,00
+10|12042|Hydrolife|G|0,00/15,00
+10|11682|Ionic Dry|I|0,00/15,00
+10|11025|LevStressFri|I|0,00/35,00
+10|6922|Mammut Hair Products ApS|I|0,00/20,00
+10|11977|Mhudpleje|I|0,00/15,00
+10|12274|Natures N´ctar|I|0,00/10,00
+10|12576|Nicesmiles.dk|I|0,00/15,00
+10|12288|Nobl Life|I|0,00/15,00
+10|10456|Nordic cosmetics Group|I|0,00/15,00
+10|10714|Nordic Recover|I|0,00/20,00
+10|8791|Nordic-wellness|G|0,00/20,00
+10|12694|NordicKomfort|I|0,00/13,00
+10|12758|Nuvalia DK|I|0,00/9,00
+10|12567|Painrelief|I|0,00/15,00
+10|12616|Perfumeza.dk|I|0,00/15,00
+10|11590|Probrush|G|0,00/15,00
+10|10589|REMsleep.dk|I|0,00/21,00
+10|12337|restflow.dk|I|0,00/20,00
+10|12909|Rootix Copenhagen|I|0,00/20,00
+10|10786|SKNS|I|0,00/20,00
+10|9196|SkySkin|I|0,00/15,00
+10|8778|Super Sover|I|0,00/10,00
+10|11476|TheraLight.dk|I|0,00/20,00
+10|2745|Well.dk|I|0,00/4,00
+10|11939|Zenffuser|I|0,00/20,00
+10|6963|ZNORE - DK|I|0,00/10,00
+11|12442|Amazinganimals.dk|I|0,00/20,00
+11|10254|Denlillerytter.dk|G|0,00/10,00
+11|12075|Design for Pets|I|0,00/22,00
+11|9912|Fishnote Shop|G|0,00/10,00
+11|10740|Gode Bakterier|G|0,00/10,00
+11|9560|Heyo|G|0,00/15,00
+11|12102|PawFix|I|0,00/15,00
+11|8943|Rider Sport Rideudstyr|I|0,00/7,00
+11|512|Sportdres Fiskegrej.dk|G|0,00/8,00
+11|9561|St. Hippolyt|I|0,00/10,00
+11|12762|TopOutdoor|I|0,00/10,00
+11|10072|Travshoppen.dk|G|0,00/10,00
+12|4112|Dating.dk|G|51,00/0,00
+12|4571|Senior.dk Dating|G|40,00/0,00
+12|11621|SmileZone.dk|I|0,00/15,00
+12|12573|SpilEntusiasten|I|0,00/5,00
+13|11530|BoSpanien|I|200,00/0,00
+13|12397|Flyforsinkelse.dk|I|150,00/0,00
+13|10548|Flyingsuperkids.com|I|100,00/0,00
+13|10772|Nakkepude-shop.dk|I|0,00/6,00
+13|8638|Summersand.eu|I|0,00/10,00
+13|11459|Urban Hunt|I|0,00/20,00
+14|12601|Booktok|I|0,00/4,00
+14|12789|Danske Billeder - Plakater fra Danmark|I|0,00/20,00
+14|9349|Detbedstehjem.dk|I|0,00/10,00
+14|8351|KISPUS|G|0,00/25,00
+14|7913|Living Nature|I|0,00/20,00
+14|9464|Plakana|I|0,00/26,00
+14|10991|Plakatsnedkeren|G|0,00/20,00
+14|7907|Plusbog|I|16,00/4,00
+14|11009|Printway|I|0,00/20,00
+14|12853|Samtaleuniverset|I|0,00/35,00
+14|11258|Sizzino.dk|I|0,00/20,00
+14|9952|Songshape|I|0,00/15,00
+14|8636|Unik Plakat|G|0,00/20,00
+15|4935|Findforsikring.dk|G|60,00/0,00
+15|10074|Jura-Docs|I|0,00/35,00
+16|11120|AI Links|I|0,00/50,00
+16|12682|Coherta|I|575,00/0,00
+16|12791|Companyshop24|I|0,00/10,00
+16|8664|LEI Service DK|I|120,00/0,00
+16|12795|LinkBlitz|I|0,00/15,00
+16|11225|LinkPlatform|I|500,00/0,00
+16|12831|Maxigastro.dk|I|0,00/7,50
+16|12964|Precio|I|0,00/40,00
+16|12729|Prislogik|G|800,00/0,00
+16|9763|SHUP - Start din egen webshop på 10 min.|I|600,00/0,00
+16|11043|Sikkerhedsgiganten|G|0,00/8,00
+17|12724|Bazta DK|I|0,00/12,00
+17|10526|Bjørn Art|I|250,00/0,00
+17|10506|Fototilmaleri.dk|I|0,00/20,00
+17|12929|GivEtMinde.dk|I|0,00/10,00
+17|10939|Greenvibe.dk|G|0,00/10,00
+17|12934|Hasbeenfluencer|I|0,00/15,00
+17|9831|Hobbix|I|0,00/6,00
+17|7003|Just Karikatur|I|0,00/15,00
+17|9105|LighterLand.dk|I|0,00/10,00
+17|10859|Luban.dk|I|0,00/10,00
+17|10923|Mutmut.dk|I|0,00/15,00
+17|4629|Nemmegaver.dk|G|0,00/7,00
+17|10775|Newstuff.dk|I|0,00/6,00
+17|10535|Startist|I|0,00/10,00
+17|12932|TILEN.dk|I|0,00/10,00
+17|11546|Ultrashop|I|0,00/5,00
+18|8992|Nautii.dk|I|0,00/17,00
+18|5151|ORION Erotik Shop|I|0,00/19,00
+18|8033|Private Play|I|0,00/25,00
+18|7301|Secretly.dk|I|0,00/15,00
+18|12859|Toperotik.dk|I|0,00/15,00

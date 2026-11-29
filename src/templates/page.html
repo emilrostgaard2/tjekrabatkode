@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% from "_macros.html" import breadcrumbs %}
+{% block main %}
+{{ breadcrumbs(crumbs) }}
+<section class="sec" style="padding-top:18px"><div class="wrap"><article class="box prose" style="max-width:820px;padding:30px">
+{% block body %}{% endblock %}
+<p style="color:var(--muted);font-size:.85rem;margin-top:24px">Senest opdateret {{ DATE_DK }}.</p>
+</article></div></section>
+{% endblock %}

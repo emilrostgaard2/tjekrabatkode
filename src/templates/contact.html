@@ -1,0 +1,10 @@
+{% extends "page.html" %}
+{% block body %}
+<h1>Kontakt {{ NAME }}</h1>
+<p>Vi vil gerne høre fra dig – særligt hvis en kode ikke virker. Så fjerner eller retter vi den hurtigst muligt.</p>
+<h2>Skriv til os</h2>
+<p><a class="btn" href="mailto:{{ EMAIL }}?subject=Rabatkode%20virker%20ikke">Meld en kode, der ikke virker</a> <a class="btn ghost" href="mailto:{{ EMAIL }}">Generel henvendelse</a></p>
+<p>E-mail: <a href="mailto:{{ EMAIL }}">{{ EMAIL }}</a>{% if CVR %}<br>CVR: {{ CVR }}{% endif %}</p>
+<h2>Er du en butik?</h2>
+<p>Vi samarbejder med butikker via Partner-ads. Er du annoncør hos Partner-ads og tillader rabatkodesider, kan du sende os koder gennem netværket – eller skrive direkte til os.</p>
+{% endblock %}
