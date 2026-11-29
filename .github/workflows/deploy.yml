@@ -15,12 +15,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Pak projekt-zip ud (hvis den ligger i repoet)
+        run: |
+          for z in *.zip; do
+            [ -f "$z" ] || continue
+            echo "Pakker $z ud"
+            unzip -o "$z" -x '.github/*'
+          done
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Installer afhængigheder
         run: pip install -r requirements.txt
+
+      - name: Genbrug logoer fra sidste deploy
+        uses: actions/cache@v4
+        with:
+          path: src/assets/logos
+          key: logos-${{ github.run_id }}
+          restore-keys: logos-
+
+      - name: Hent butikslogoer
+        run: python src/fetch_logos.py
+        continue-on-error: true
 
       - name: Byg sitet
         run: python src/build.py
