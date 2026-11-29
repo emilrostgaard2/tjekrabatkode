@@ -26,6 +26,17 @@ CONTENT = {}
 for f in glob.glob(f"{ROOT}/data/content/*.json"):
     CONTENT.update(json.load(open(f, encoding="utf-8")))
 
+RABAT = json.load(open(f"{ROOT}/data/rabat.json", encoding="utf-8"))
+KEEP_TLD = {"Dating.dk", "Senior.dk", "VVS.dk", "Fiskegrej.dk"}   # uden .dk bliver navnet et almindeligt ord
+
+def brand(name):
+    """Brandnavn uden domæneendelse – det folk søger på."""
+    return name if name in KEEP_TLD else re.sub(r"\.(dk|com|nu|eu|net|de)$", "", name, flags=re.I)
+
+def pick(slug, options, salt=""):
+    """Fast, men forskelligt valg pr. butik, så siderne ikke er bygget 1:1."""
+    return options[int(hashlib.md5((slug + salt).encode()).hexdigest(), 16) % len(options)]
+
 def color(slug):
     return PALETTE[int(hashlib.md5(slug.encode()).hexdigest(), 16) % len(PALETTE)]
 
@@ -78,6 +89,8 @@ for s in stores:
         c["vp"] = value_parts(c["value"])
         c["exp_text"] = exp_text(c)
     s["color"] = color(s["slug"])
+    s["brand"] = brand(s["name"])
+    s["rabat"] = RABAT.get(s["slug"], "")
     s["ini"] = initials(s["name"])
     s["logo"] = f"/assets/logos/{s['slug']}.png" if os.path.exists(f"{ROOT}/src/assets/logos/{s['slug']}.png") else ""
     s["n_codes"] = sum(1 for c in s["codes"] if c["kind"] == "code")
@@ -86,7 +99,9 @@ for s in stores:
     s["best_label"] = (b["value"] + (" rabat" if re.match(r"\d", b["value"]) else "")) if b and b["value"] not in ("Rabat",) else ("Rabatkode" if b else "")
     s["content"] = CONTENT.get(s["slug"], {})
     s["url"] = f"/rabatkode/{s['slug']}/"
-    s["h1v"] = b["value"] if b and b["kind"] == "code" and re.match(r"\d", b["value"]) else ""
+    fixed = next((c for c in s["codes"] if c["kind"] == "code" and not c["expires"]), None)   # fast kode uden udløb -> stabil titel
+    s["fixed"] = fixed
+    s["h1v"] = fixed["value"] if fixed and re.match(r"\d", fixed["value"]) else ""
     s["indexable"] = bool(s["codes"])   # sider uden kode/tilbud får noindex og holdes ude af sitemap, til de har noget
 
 stores.sort(key=lambda s: s["name"].lower())
@@ -155,7 +170,7 @@ home_faq = [
  {"q": "Hvor ofte bliver koderne opdateret?", "a": f"Vi gennemgår koderne løbende, og udløbne koder fjernes automatisk på deres slutdato. Seneste opdatering: {DATE_DK}."},
 ]
 write("/", "home.html", priority="1.0",
-      title=f"Rabatkoder {MONTH}: {N_CODES} aktive koder fra danske webshops",
+      title="Rabatkoder fra danske webshops – udsendt af butikkerne selv",
       desc=f"{N_CODES} aktive rabatkoder og tilbud, udsendt af butikkerne selv. Klik, kopiér og brug koden i kurven. Opdateret {DATE_DK}.",
       top=code_offers[:12], expiring=expiring[:6], faq=home_faq,
       ld=[ORG, WEBSITE, ld_faq(home_faq)])
@@ -163,31 +178,46 @@ write("/", "home.html", priority="1.0",
 # ---------- butikssider ----------
 for s in stores:
     c = s["content"]
-    cr = crumbs((s["cat"], f"/kategori/{s['cat_slug']}/"), (f"{s['name']} rabatkode", s["url"]))
+    cr = crumbs((s["cat"], f"/kategori/{s['cat_slug']}/"), (f"{brand(s['name'])} rabatkode", s["url"]))
     best = s["best"]
     n = s["n_codes"]
     def dk(d):
         d = datetime.date.fromisoformat(d); return f"{d.day}. {MONTHS[d.month-1]}"
-    if best and best["kind"] == "code" and re.match(r"\d", best["value"]):
-        title = f"{s['name']} rabatkode: {best['value']} rabat ({MONTH})"
-    elif best and best["kind"] == "code":
-        title = f"{s['name']} rabatkode ({MONTH}): {best['title']}"
+    B = s["brand"]
+    lc = lambda x: x[0].lower() + x[1:]
+    fx = s["fixed"]
+    if fx and B.lower() not in fx["title"].lower():
+        title = f"{B} rabatkode: {fx['title']}"
+    elif s["n_codes"]:
+        title = f"{B} rabatkode: aktive koder fra butikken"
     elif best:
-        title = f"{s['name']} rabatkode og tilbud ({MONTH}): {best['title']}"
+        title = f"{B} rabatkode og tilbud"
     else:
-        title = f"{s['name']} rabatkode ({MONTH})"
-    # Kort, datadrevet svar øverst (det folk og AI-søgning leder efter)
+        title = f"{B} rabatkode"
+    sl = s["slug"]
     if best and best["kind"] == "code":
-        exp = f" Koden gælder til og med {dk(best['expires'])}." if best["expires"] else " Koden har ingen fast slutdato."
-        more = f" Der er {n} aktive koder i alt." if n > 1 else ""
-        answer = f"Ja. {s['name']} har pr. {DATE_DK} en rabatkode, der giver {best['title'][0].lower() + best['title'][1:]}.{exp}{more}"
+        exp = pick(sl, [f" Den gælder til og med {dk(best['expires'])}.", f" Sidste dag er {dk(best['expires'])}.", f" Koden udløber {dk(best['expires'])}."], "e") if best["expires"] else pick(sl, [" Butikken har ikke sat en slutdato på.", " Koden har ingen fast slutdato.", " Den løber indtil videre.", ""], "e")
+        more = pick(sl, [f" I alt ligger der {n} koder her på siden.", f" Der er {n} aktive koder at vælge imellem.", f" Butikken har {n} koder ude lige nu."], "m") if n > 1 else ""
+        answer = pick(sl, [
+            f"Ja. Den aktuelle kode giver {lc(best['title'])}.{exp}{more}",
+            f"Ja, {B} har en aktiv kode: {lc(best['title'])}.{exp}{more}",
+            f"Der er en kode til {B} lige nu. Den giver {lc(best['title'])}.{exp}{more}",
+            f"Ja. Med koden får du {lc(best['title'])}.{exp}{more}"], "a") + f" Tjekket {DATE_DK}."
     elif best:
-        answer = f"{s['name']} har ingen rabatkode pr. {DATE_DK}, men butikken har et tilbud uden kode: {best['title'][0].lower() + best['title'][1:]}."
+        answer = pick(sl, [
+            f"Ikke en kode, men et tilbud: {lc(best['title'])}. Det kræver ingen rabatkode.",
+            f"{B} har ingen rabatkode ude lige nu. Til gengæld gælder dette uden kode: {lc(best['title'])}.",
+            f"Nej, men butikken har et tilbud, der ikke kræver kode: {lc(best['title'])}."], "a") + f" Tjekket {DATE_DK}."
     else:
-        answer = f"Nej. {s['name']} har ikke udsendt en rabatkode, der gælder pr. {DATE_DK}."
+        answer = f"Nej. {B} har ikke udsendt en rabatkode, der gælder pr. {DATE_DK}."
+    faq_q = pick(sl, [f"Har {B} en rabatkode lige nu?", f"Findes der en rabatkode til {B}?", f"Kan jeg få rabat hos {B}?", f"Hvilken rabatkode virker hos {B}?"], "q")
+    h_rabat = pick(sl, [f"Sådan virker rabatkoden hos {B}", f"Det dækker {B}-koden", f"Vilkår for rabatten hos {B}", f"Det skal du vide om {B}-rabatten", f"Få mest ud af din {B} rabatkode"], "h") if s["n_codes"] else pick(sl, [f"Sådan får du rabat hos {B} uden kode", f"Tilbuddet hos {B}", f"Rabat hos {B} uden rabatkode"], "h")
+    h_about = pick(sl, [f"Om {B}", f"Hvad sælger {B}?", f"Kort om {B}", f"{B} kort fortalt"], "o")
+    h_tips = pick(sl, [f"Værd at vide, før du handler hos {B}", f"Før du bestiller hos {B}", f"Købsråd til {B}", f"Tips til dit køb hos {B}"], "t")
+    h_faq = pick(sl, [f"Spørgsmål og svar om {B}", f"Ofte stillede spørgsmål om {B}", f"{B}: spørgsmål og svar"], "f")
     first = re.split(r"(?<=[.!?])\s", s["desc"])[0]
-    desc = (f"{s['name']} rabatkode {MONTH}: {best['title']}. {first}" if best else f"{s['name']} har ingen aktiv rabatkode lige nu. {first}")
-    faq = [{"q": f"Har {s['name']} en rabatkode lige nu?", "a": answer + (f" {best['terms']}" if best and best.get("terms") else "")}]
+    desc = (f"{B} rabatkode: {best['title']}. {(s['rabat'] or first).split('. ')[0]}." if best else f"{B} har ingen aktiv rabatkode lige nu. {first}").replace("..", ".")
+    faq = [{"q": faq_q, "a": answer + (f" {best['terms']}" if best and best.get("terms") else "")}]
     faq += [q for q in (c.get("faq") or []) if not re.search(r"rabatkode", q["q"], re.I)][:2]
     terms_hint = next((x["terms"] for x in s["codes"] if x["kind"] == "code" and x.get("terms")), "")
     related = [x for x in cats[s["cat"]] if x is not s]
@@ -199,7 +229,7 @@ for s in stores:
         "dateModified": UPDATED, "isPartOf": {"@id": SITE + "/#website"},
         "about": {"@type": "Organization", "name": s["name"], "url": "https://" + s["host"]}}]
     write(s["url"], "store.html", priority="0.8", s=s, c=c, faq=faq, crumbs=cr, related=related, title=title, desc=desc, ld=ld,
-          answer=answer, terms_hint=terms_hint, noindex=not s["indexable"])
+          answer=answer, terms_hint=terms_hint, faq_q=faq_q, h_rabat=h_rabat, h_about=h_about, h_tips=h_tips, h_faq=h_faq, noindex=not s["indexable"])
 
 # ---------- kategorier ----------
 for cat in cat_list:
@@ -207,7 +237,7 @@ for cat in cat_list:
     offers = sorted([(s, c) for s in cat["stores"] for c in s["codes"]], key=lambda x: -score(x[1]))
     no_code = [s for s in cat["stores"] if not s["codes"]]
     write(f"/kategori/{cat['slug']}/", "category.html", priority="0.7", cat=cat, offers=offers, no_code=no_code, crumbs=cr, noindex=not offers,
-          title=f"Rabatkoder til {cat['name'].lower()} ({MONTH})",
+          title=f"Rabatkoder til {cat['name'].lower()}",
           desc=f"{len(offers)} aktive rabatkoder og tilbud inden for {cat['name'].lower()}, bl.a. fra {', '.join(dict.fromkeys(x[0]['name'] for x in offers[:6]))}. Opdateret {DATE_DK}." if offers else f"Butikker inden for {cat['name'].lower()}.",
           ld=[ORG, ld_breadcrumb(cr)])
 

@@ -58,7 +58,7 @@
     <p style="margin-top:12px">Rabatkoder fra danske webshops. Vi viser kun koder, butikkerne selv har udsendt.</p>
    </div>
    <div><h4>Populære kategorier</h4><ul>{% for c in cat_list[:6] %}<li><a href="/kategori/{{ c.slug }}/">{{ c.name }}</a></li>{% endfor %}</ul></div>
-   <div><h4>Populære butikker</h4><ul>{% for s in stores|sort(attribute='n_codes', reverse=True) %}{% if loop.index <= 6 %}<li><a href="{{ s.url }}">{{ s.name }} rabatkode</a></li>{% endif %}{% endfor %}</ul></div>
+   <div><h4>Populære butikker</h4><ul>{% for s in stores|sort(attribute='n_codes', reverse=True) %}{% if loop.index <= 6 %}<li><a href="{{ s.url }}">{{ s.brand }} rabatkode</a></li>{% endif %}{% endfor %}</ul></div>
    <div><h4>{{ NAME }}</h4><ul>
     <li><a href="/om-os/">Om os</a></li>
     <li><a href="/saadan-tjener-vi-penge/">Sådan tjener vi penge</a></li>

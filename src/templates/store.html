@@ -6,12 +6,12 @@
  <header class="store-hd">
   {{ mono(s, 'lg') }}
   <div>
-   <h1>{{ s.name }} rabatkode{% if s.h1v %}: {{ s.h1v }} rabat{% endif %} – {{ MONTH }}</h1>
+   <h1>{{ s.brand }} rabatkode{% if s.h1v %}: {{ s.h1v }} rabat{% endif %}</h1>
    <p class="sub">{% if s.n_codes %}{{ s.n_codes }} aktiv{{ 'e' if s.n_codes>1 }} rabatkode{{ 'r' if s.n_codes>1 }}{% elif s.codes %}Aktuelt tilbud{% else %}Ingen aktiv kode lige nu{% endif %} · {{ s.host }}</p>
    <span class="upd"><i></i>Tjekket {{ DATE_DK }} <span class="upd-src">· koder udsendt af {{ s.name }} via Partner-ads</span></span>
   </div>
  </header>
- <p class="answer"><strong>Har {{ s.name }} en rabatkode?</strong> {{ answer }}</p>
+ <p class="answer"><strong>{{ faq_q }}</strong> {{ answer }}</p>
 </div>
 <div class="wrap layout">
  <div>
@@ -22,13 +22,17 @@
   {% endif %}
   </section>
 
-  {% if s.n_codes %}
-  <p class="howto">Koden indsættes i feltet til rabatkode i kurven på {{ s.host }}, før du betaler.{% if terms_hint %} Betingelser: {{ terms_hint }}{% endif %} <a href="/saadan-bruger-du-en-rabatkode/">Se guiden, hvis koden ikke virker</a>.</p>
+  {% if s.codes and s.rabat %}
+  <section class="box prose" style="max-width:none;margin-top:22px">
+   <h2>{{ h_rabat }}</h2>
+   <p>{{ s.rabat }}</p>
+   {% if s.n_codes %}<p class="howto" style="margin:0">Koden sættes ind i kurven på {{ s.host }}, før du betaler. <a href="/saadan-bruger-du-en-rabatkode/">Virker den ikke? Se de typiske årsager</a>.</p>{% endif %}
+  </section>
   {% endif %}
 
   {% if c.intro or c.about %}
-  <section class="box prose" style="max-width:none;margin-top:22px">
-   <h2>Om {{ s.name }}</h2>
+  <section class="box prose" style="max-width:none">
+   <h2>{{ h_about }}</h2>
    {% if c.intro %}<p>{{ c.intro }}</p>{% endif %}
    {% if c.about %}<p>{{ c.about }}</p>{% endif %}
   </section>
@@ -36,12 +40,12 @@
 
   {% if c.tips %}
   <section class="box">
-   <h2>Værd at vide, før du handler hos {{ s.name }}</h2>
+   <h2>{{ h_tips }}</h2>
    <ul class="check">{% for t in c.tips %}<li>{{ t }}</li>{% endfor %}</ul>
   </section>
   {% endif %}
 
-  {{ faqblock(faq, 'Spørgsmål og svar om ' ~ s.name) }}
+  {{ faqblock(faq, h_faq) }}
 
   <section style="margin-top:22px">
    <h2>Andre butikker i {{ s.cat|lower }}</h2>
