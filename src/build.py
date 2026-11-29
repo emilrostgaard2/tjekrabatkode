@@ -71,6 +71,7 @@ for s in stores:
         c["exp_text"] = exp_text(c)
     s["color"] = color(s["slug"])
     s["ini"] = initials(s["name"])
+    s["logo"] = f"/assets/logos/{s['slug']}.png" if os.path.exists(f"{ROOT}/src/assets/logos/{s['slug']}.png") else ""
     s["n_codes"] = sum(1 for c in s["codes"] if c["kind"] == "code")
     s["best"] = s["codes"][0] if s["codes"] else None
     b = s["best"]
@@ -232,4 +233,5 @@ for p, pr in urls:
 sm.append("</urlset>")
 open(f"{OUT}/sitemap.xml", "w").write("\n".join(sm))
 open(f"{OUT}/robots.txt", "w").write(f"User-agent: *\nAllow: /\nDisallow: /*?kode=\n\nSitemap: {SITE}/sitemap.xml\n")
+print(f"Logoer: {sum(1 for s in stores if s['logo'])}/{N_STORES}")
 print(f"OK: {len(urls)} sider, {N_STORES} butikker, {N_CODES} koder, indhold for {sum(1 for s in stores if s['content'])}/{N_STORES}")

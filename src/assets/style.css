@@ -229,3 +229,6 @@ p{margin:0 0 1em}
   .row .meta .tag:nth-child(3){display:none}
   .hero{padding-top:30px}
 }
+
+.mono.logo-img{background:#fff;border:1px solid var(--line);padding:4px;overflow:hidden}
+.mono.logo-img img{width:100%;height:100%;object-fit:contain;border-radius:inherit}

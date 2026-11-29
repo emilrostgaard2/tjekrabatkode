@@ -31,7 +31,7 @@
   var modal=$("#codeModal"),lastFocus=null;
   function openModal(d){
     if(!modal)return;
-    $(".m-mono",modal).textContent=d.ini;$(".m-mono",modal).style.background=d.color;
+    var mm=$(".m-mono",modal);if(d.logo){mm.innerHTML='<img src="'+esc(d.logo)+'" alt="" width="128" height="128">';mm.className="mono lg m-mono logo-img";mm.style.background=""}else{mm.textContent=d.ini;mm.className="mono lg m-mono";mm.style.background=d.color}
     $(".m-title",modal).textContent=d.title;
     $(".m-store",modal).textContent=d.store;
     $(".m-code",modal).textContent=d.code;
@@ -53,7 +53,7 @@
     el.classList.add("shown");el.classList.remove("peel");
     el.innerHTML='<span>'+esc(code)+'</span><span class="cp">Kopiér</span>';
   }
-  function dataOf(el){return{id:el.getAttribute("data-id"),code:el.getAttribute("data-code"),store:el.getAttribute("data-store"),title:el.getAttribute("data-title"),terms:el.getAttribute("data-terms")||"",ini:el.getAttribute("data-ini"),color:el.getAttribute("data-color"),href:el.getAttribute("href")}}
+  function dataOf(el){return{id:el.getAttribute("data-id"),code:el.getAttribute("data-code"),store:el.getAttribute("data-store"),title:el.getAttribute("data-title"),terms:el.getAttribute("data-terms")||"",ini:el.getAttribute("data-ini"),logo:el.getAttribute("data-logo")||"",color:el.getAttribute("data-color"),href:el.getAttribute("href")}}
   $$("a.rev[data-code]").forEach(function(el){
     var d=dataOf(el);
     if(S.get("rv_"+d.id))markShown(el,d.code);

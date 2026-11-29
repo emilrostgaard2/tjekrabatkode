@@ -1,8 +1,8 @@
-{% macro mono(s, cls='') %}<span class="mono {{ cls }}" style="background:{{ s.color }}" aria-hidden="true">{{ s.ini }}</span>{% endmacro %}
+{% macro mono(s, cls='') %}{% if s.logo %}<span class="mono logo-img {{ cls }}"><img src="{{ s.logo }}" alt="{{ s.name }} logo" width="128" height="128" loading="lazy" decoding="async"></span>{% else %}<span class="mono {{ cls }}" style="background:{{ s.color }}" aria-hidden="true">{{ s.ini }}</span>{% endif %}{% endmacro %}
 
 {% macro reveal(s, c) %}
 {% if c.kind == 'code' %}
-<a class="rev peel" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener" data-id="{{ c.id }}" data-code="{{ c.code }}" data-store="{{ s.name }}" data-title="{{ c.title }}" data-terms="{{ c.terms }}" data-ini="{{ s.ini }}" data-color="{{ s.color }}"><span class="peel-code" aria-hidden="true">{{ c.code[-3:] }}</span><span class="peel-btn">Vis rabatkode</span></a>
+<a class="rev peel" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener" data-id="{{ c.id }}" data-code="{{ c.code }}" data-store="{{ s.name }}" data-title="{{ c.title }}" data-terms="{{ c.terms }}" data-ini="{{ s.ini }}" data-color="{{ s.color }}" data-logo="{{ s.logo }}"><span class="peel-code" aria-hidden="true">{{ c.code[-3:] }}</span><span class="peel-btn">Vis rabatkode</span></a>
 {% else %}
 <a class="rev deal" href="{{ s.link }}" target="_blank" rel="sponsored nofollow noopener">Se tilbuddet <span aria-hidden="true">→</span></a>
 {% endif %}
