@@ -6,7 +6,7 @@ approved=False -> ansøgt/ikke ansøgt; aktiveres når godkendt (sæt bid + appr
 Koder: kun koder annoncøren selv har udsendt via Partner-ads. Udløbne koder er udeladt.
 """
 PARTNER_ID = "29233"
-UPDATED = "2026-11-29"
+UPDATED = "2026-11-30"
 
 # id: (bannerid, host, beskrivelse fra annoncøren)
 APPROVED = {
@@ -193,3 +193,8 @@ _add("10144", kind="deal", value="2%", title="2% loyalitetsrabat på alle køb",
 _add("12260", kind="deal", value="Deal", title="Ny ugens deal hver mandag")
 _add("11630", kind="deal", value="Fri fragt", title="Gratis fragt og gratis retur")
 _add("12601", kind="deal", value="Fri fragt", title="Fri fragt ved køb over 499 kr.")
+
+# ---- Tilføjet 30.11.2026 ----
+_add("11081", kind="deal", value="3 for 2", title="3 smykker til 2's pris", terms="Rabatten trækkes automatisk fra ved kassen.")
+_add("8860", kind="deal", value="Fri fragt", title="Gratis fragt ved køb over 798 kr.")
+_add("12861", kind="deal", value="Fri fragt", title="Fri fragt og 365 nætters søvngaranti")

@@ -1,0 +1,152 @@
+{
+ "lepong": {
+  "intro": "Møbler til stue, have og badeværelse samt lamper fylder sortimentet hos Lepong, som ifølge butikken selv har over 15.000 produkter. Fragten er gratis, når ordren er over 798 kr.",
+  "about": "Lepong er en danskejet webshop med inde- og udendørsmøbler, badeværelsesindretning og belysning. Butikken har også en kategori med lagersalg. Ved møbler på nettet er målene det vigtigste: mål døråbninger og trappe, før du bestiller en sofa eller et skab, og tjek om varen leveres samlet eller som samlesæt. Havemøbler i træ kræver olie eller overdækning, mens aluminium og polyrattan klarer sig med en klud.",
+  "tips": [
+   "Kig i lagersalget først, hvis du ikke er bundet til en bestemt model.",
+   "Læg mindre ting som lamper oven i en møbelordre, så du kommer over grænsen for gratis fragt."
+  ],
+  "faq": [
+   {
+    "q": "Hvad skal jeg måle, før jeg køber møbler online?",
+    "a": "Mål pladsen, hvor møblet skal stå, og den smalleste passage på vejen derhen: dør, gang og trappe. Sammenlign med møblets mål og emballagens mål, hvis de er oplyst."
+   }
+  ]
+ },
+ "propagandashop": {
+  "intro": "Gaver og ting til boligen med et glimt i øjet er det, Propagandashop sælger. Sortimentet skifter efter, hvad der rører sig hos designerne lige nu.",
+  "about": "Butikken beskriver sig som stedet for sjove interiør- og gaveartikler fra aktuelle designere. Den slags varer købes ofte som værtindegave eller mandelgave, så leveringstiden betyder mere end ellers. Bestil i god tid før en mærkedag, og se efter, om varen er på lager. Designvarer findes tit i flere farver og størrelser under samme navn, så læs varianten grundigt.",
+  "tips": [],
+  "faq": []
+ },
+ "sleepkindly": {
+  "intro": "Madrassen fra SleepKindly har to sider, en blød og en fast, så du kan vende den, hvis den første ikke passer. Butikken giver 365 nætters søvngaranti og fri fragt.",
+  "about": "SleepKindly sælger en 2-i-1-madras, hvor fastheden vælges ved at vende madrassen. Kroppen bruger typisk nogle uger på at vænne sig til et nyt underlag, så en lang prøveperiode er mere værd end en kort test i en butik. Læs vilkårene for søvngarantien: hvordan en retur foregår, og om madrassen skal have været brugt et vist antal nætter først. Tjek også, at målene passer til din sengeramme.",
+  "tips": [
+   "Sov på den ene side i et par uger, før du vender madrassen og prøver den anden.",
+   "Gem ordrebekræftelsen, så du kan dokumentere købsdatoen, hvis du vil bruge søvngarantien."
+  ],
+  "faq": [
+   {
+    "q": "Hvor længe tager det at vænne sig til en ny madras?",
+    "a": "Mange oplever, at det tager to til fire uger. De første nætter kan føles uvante, også selvom madrassen passer til dig på længere sigt."
+   }
+  ]
+ },
+ "mal-og-spar": {
+  "intro": "Maling, træbeskyttelse og tilbehør fra Dyrup, GORI, Faxe og Junckers sælges hos Mal og Spar.",
+  "about": "Mal og Spar er en webshop med maling og malertilbehør i kendte mærker. Regn mængden ud, før du bestiller: areal i kvadratmeter divideret med malingens rækkeevne pr. liter, ganget med antal lag. Køb hellere en bøtte fra samme batch end at supplere senere, for farven kan variere en smule mellem produktioner. Glansen bestemmer, hvor let væggen er at vaske. Lav glans skjuler ujævnheder, højere glans tåler mere.",
+  "tips": [
+   "Skriv farvekode og glans ned, så du kan genbestille præcis samme maling.",
+   "Bestil pensler, ruller og afdækning i samme ordre, så du kun betaler fragt én gang."
+  ],
+  "faq": [
+   {
+    "q": "Hvor meget maling skal jeg bruge til et rum?",
+    "a": "Mål væggenes areal og træk døre og vinduer fra. Divider med rækkeevnen på bøtten, som ofte er 8 til 10 kvadratmeter pr. liter, og gang med to lag."
+   }
+  ]
+ },
+ "sikewear": {
+  "intro": "SikeWear laver sikkerhedsbriller, der skal kunne bæres hele dagen. De er ifølge butikken dugfri, slagfaste og UV-beskyttede.",
+  "about": "Butikken sælger sikkerhedsbriller til både arbejde og fritid. Skal brillerne bruges på en arbejdsplads, bør de være mærket efter den europæiske standard for øjenværn, EN 166, og mærkningen står på stel og glas. Spørg din arbejdsgiver, hvilken beskyttelsesklasse opgaven kræver. Bruger du almindelige briller, skal du vælge en model, der kan sidde uden på dem, eller en med styrke.",
+  "tips": [
+   "Se efter mærkningen på stellet, før du tager brillerne i brug på arbejde."
+  ],
+  "faq": []
+ },
+ "global-urban-jewelry": {
+  "intro": "Smykker til kvinder med PVD-belægning er specialet hos Global Urban Jewelry. Køber du tre, betaler du for to, og rabatten trækkes fra ved kassen.",
+  "about": "PVD er en belægning, der lægges på metallet i et vakuumkammer. Den giver en hårdere overflade end almindelig forgyldning, og butikken oplyser selv, at smykkerne er ti gange mere slidstærke end traditionelle smykker. Belægningen er dog stadig et tyndt lag, så parfume, klor og skurepulver slider på den. Har du nikkelallergi, så se efter, hvilket metal der ligger under belægningen.",
+  "tips": [
+   "Vælg tre smykker i nogenlunde samme prisleje, så det gratis smykke ikke bliver det billigste i en skæv kurv."
+  ],
+  "faq": [
+   {
+    "q": "Hvad betyder PVD-belagt?",
+    "a": "PVD står for physical vapor deposition. Farven dampes på metallet i vakuum og binder sig tættere til overfladen end en traditionel forgyldning."
+   }
+  ]
+ },
+ "marcus": {
+  "intro": "Marcus sælger modetøj og lægger ifølge butikken vægt på priser, hvor alle kan være med.",
+  "about": "Marcus henvender sig til dem, der går op i mode og stil, men ikke vil betale mærkevarepriser. Ved tøjkøb på nettet er størrelsen den hyppigste grund til retur. Brug butikkens størrelsesguide og mål et stykke tøj, du allerede har, i stedet for at gå efter din sædvanlige størrelse. Se efter materialet i varebeskrivelsen: bomuld krymper lidt i vask, mens blandinger med polyester holder formen.",
+  "tips": [],
+  "faq": []
+ },
+ "preend": {
+  "intro": "Pre End er et dansk designmærke fra 2001 med herretøj i den overkommelige ende. En fast kode giver 20% på hele webshoppen.",
+  "about": "Mærket beskriver sit mål som tøj af høj kvalitet til overkommelige priser. Når du køber direkte hos et mærke, er snittet det samme på tværs af sortimentet, så kender du din størrelse i én model, passer den som regel i de andre. Læs målskemaet første gang. Basisvarer som skjorter og strik kan med fordel købes samlet, fordi rabatten gælder hele kurven.",
+  "tips": [
+   "Koden gælder hele webshoppen, så brug den på et samlet køb i stedet for flere små."
+  ],
+  "faq": []
+ },
+ "promiz": {
+  "intro": "Promiz er en e-mærket webshop med smykker til kvinder. En kode giver 10% i rabat.",
+  "about": "E-mærket betyder, at butikken er certificeret af den danske e-handelsordning og har forpligtet sig til dens regler for blandt andet returret og klager. Ved smykker bør du se efter materialet: sterlingsølv, forgyldt sølv og stål opfører sig forskelligt over tid. Forgyldning slides med årene, mens massivt sølv kan pudses op. Tjek ringstørrelse og kædelængde i millimeter.",
+  "tips": [
+   "Mål en ring, du allerede bruger, indvendigt i millimeter, før du bestiller en ny."
+  ],
+  "faq": [
+   {
+    "q": "Hvad er e-mærket?",
+    "a": "E-mærket er en dansk mærkningsordning for webshops. Butikker med mærket bliver kontrolleret og skal følge ordningens regler om blandt andet oplysninger, returret og klagebehandling."
+   }
+  ]
+ },
+ "pixelgear": {
+  "intro": "Gamingudstyr fra kendte mærker er sortimentet hos PixelGear, en dansk webshop med dansk kundeservice. En fast kode giver 5%.",
+  "about": "PixelGear sælger udvalgt udstyr til gamere. Ved mus, tastatur og headset er tilslutningen det første, du skal se på: kabel, 2,4 GHz-modtager eller Bluetooth, og om udstyret virker med din konsol eller kun med pc. Tastaturer findes med nordisk og amerikansk layout, så tjek det i varebeskrivelsen. Elektronik har to års reklamationsret, uanset hvor i Danmark du køber.",
+  "tips": [
+   "Tjek, om tastaturet har nordisk layout med æ, ø og å, før du bestiller."
+  ],
+  "faq": []
+ },
+ "gourmetshoppen": {
+  "intro": "Køkkenudstyr og bageartikler er området hos Gourmetshoppen, som blandt andet fører italienske Tescoma.",
+  "about": "Butikken sælger udstyr til madlavning og bagning og får løbende nye produkter ind. Ved bageforme betyder materialet meget: stål leder varmen jævnt og giver sprød kant, mens silikone slipper let, men bruner mindre. Tjek, hvor mange grader formen tåler, og om den kan gå i opvaskemaskinen. Mål din ovn indvendigt, før du køber en stor bradepande eller bageplade.",
+  "tips": [],
+  "faq": [
+   {
+    "q": "Hvad er forskellen på bageforme i stål og silikone?",
+    "a": "Stål giver mere bruning og en fastere skorpe. Silikone er let at få kagen ud af og fylder lidt i skabet, men skal stå på en plade i ovnen."
+   }
+  ]
+ },
+ "ampmshop": {
+  "intro": "AMPMshop sælger et sundhedsprodukt i pulverform. En løbende kode giver 10% på alle produkter.",
+  "about": "Butikken oplyser ikke meget om produktet i sin beskrivelse, så læs indholdsfortegnelsen og den anbefalede daglige dosis på produktsiden, før du køber. Kosttilskud må i EU kun markedsføres med godkendte sundhedsanprisninger, og de erstatter ikke en varieret kost. Tager du medicin, eller er du gravid, bør du spørge din læge først.",
+  "tips": [
+   "Koden gælder alle produkter og løber indtil videre, så den kan også bruges ved genkøb."
+  ],
+  "faq": []
+ },
+ "heat-sense": {
+  "intro": "Heat Sense sælger paneler og apparater med rødt og infrarødt lys samt laserprodukter til hjemmebrug.",
+  "about": "Sortimentet består af lysterapiprodukter med røde og nærinfrarøde bølgelængder. Sammenlign produkterne på de tekniske data: bølgelængder i nanometer, effekt og hvor stort et område panelet dækker. Følg producentens anvisning om afstand og tid, og brug øjenbeskyttelse, hvis den følger med. Har du en sygdom eller tager lysfølsom medicin, så tal med din læge, før du går i gang.",
+  "tips": [],
+  "faq": []
+ },
+ "rootix-copenhagen": {
+  "intro": "Rootix Copenhagen laver en kosmetisk concealer til håret, som dækker synlig hovedbund. Den er ifølge mærket vand- og svedafvisende og er til både mænd og kvinder.",
+  "about": "En hår-concealer er et kosmetisk produkt. Den farver hovedbunden og hårene nær roden, så håret ser tættere ud, men den påvirker ikke hårvæksten. Farvevalget afgør resultatet: vælg den nuance, der ligger tættest på din hårfarve ved roden, ikke i spidserne. Produktet vaskes ud med shampoo.",
+  "tips": [
+   "Vælg farve efter håret ved roden, og gå hellere en tone mørkere end lysere."
+  ],
+  "faq": [
+   {
+    "q": "Får en hår-concealer håret til at vokse?",
+    "a": "Nej. Den er kosmetisk og dækker kun den synlige hovedbund, indtil den vaskes ud."
+   }
+  ]
+ },
+ "orion-erotik-shop": {
+  "intro": "ORION er en erotikbutik med over 14.000 produkter og, ifølge virksomheden selv, mere end 40 års erfaring i branchen.",
+  "about": "Sortimentet spænder over sexlegetøj, lingeri og tilbehør. Butikken lægger vægt på diskretion. Se på materialet, når du vælger legetøj: medicinsk silikone, glas og stål er lette at rengøre, og silikonelegetøj skal bruges med vandbaseret glidecreme. Hygiejnevarer kan normalt ikke returneres, når forseglingen er brudt.",
+  "tips": [
+   "Butikken sender jævnligt kampagnekoder ud. De står øverst på siden, når de gælder."
+  ],
+  "faq": []
+ }
+}
