@@ -4,7 +4,7 @@
 <section class="hero">
  <div class="wrap">
   <h1>Rabatkoder der virker – <span>direkte fra butikkerne</span></h1>
-  <p class="lead">Aktive rabatkoder og tilbud fra {{ N_OFFER_STORES }} danske webshops, udsendt af butikkerne selv. Klik på en kode, så kopieres den, og butikken åbner i en ny fane.</p>
+  <p class="lead">Aktive rabatkoder og tilbud fra {{ N_OFFER_STORES }} danske webshops, udsendt af butikkerne selv. Klik på en kode, så kopieres den og vises med det samme, mens butikken åbner i en fane ved siden af.</p>
   <div class="search hero-search" role="search">
    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
    <label class="sr" for="hq">Søg efter butik</label><input id="hq" type="search" placeholder="Søg efter butik, fx Designhome eller WowPadel" autocomplete="off">
@@ -24,20 +24,13 @@
 </section>
 
 <section class="sec"><div class="wrap">
- <div class="banner-bf">
-  <div><h2>Black Week & Cyber Monday {{ YEAR }}</h2><p>Kampagnekoder med kort udløb – samlet ét sted.</p></div>
-  <a class="btn" href="/black-friday-rabatkoder/">Se alle Black Friday-koder →</a>
- </div>
-</div></section>
-
-<section class="sec" style="padding-top:6px"><div class="wrap">
  <div class="sec-h"><div><h2>Dagens bedste rabatkoder</h2><p>Sorteret efter største rabat · opdateret {{ DATE_DK }}</p></div></div>
  <div class="grid">{% for s,c in top %}{{ card(s,c) }}{% endfor %}</div>
 </div></section>
 
 {% if expiring %}
 <section class="sec" style="padding-top:0"><div class="wrap">
- <div class="sec-h"><div><h2>Udløber snart</h2><p>Brug dem, før de forsvinder</p></div><a href="/black-friday-rabatkoder/">Se alle →</a></div>
+ <div class="sec-h"><div><h2>Udløber snart</h2><p>Brug dem, før de forsvinder</p></div></div>
  <div class="grid">{% for s,c in expiring %}{{ card(s,c) }}{% endfor %}</div>
 </div></section>
 {% endif %}
@@ -51,7 +44,7 @@
  <h2>Sådan sparer du penge med en rabatkode</h2>
  <div class="how">
   <div><b>1</b><h3>Find din butik</h3><p>Søg eller vælg en kategori. Hver kode viser rabatten, betingelserne og hvornår den udløber.</p></div>
-  <div><b>2</b><h3>Klik "Vis rabatkode"</h3><p>Koden kopieres automatisk, og butikken åbner i en ny fane – du mister ikke koden.</p></div>
+  <div><b>2</b><h3>Klik "Vis rabatkode"</h3><p>Koden kopieres og vises med det samme. Butikken åbner i en fane ved siden af, så du bliver her, til du er klar.</p></div>
   <div><b>3</b><h3>Indsæt ved kassen</h3><p>Sæt koden ind i feltet "Rabatkode" i kurven, og tjek at rabatten er trukket fra, før du betaler.</p></div>
  </div>
 </div></section>

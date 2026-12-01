@@ -6,7 +6,7 @@ approved=False -> ansøgt/ikke ansøgt; aktiveres når godkendt (sæt bid + appr
 Koder: kun koder annoncøren selv har udsendt via Partner-ads. Udløbne koder er udeladt.
 """
 PARTNER_ID = "29233"
-UPDATED = "2026-11-30"
+UPDATED = "2026-12-01"
 
 # id: (bannerid, host, beskrivelse fra annoncøren)
 APPROVED = {

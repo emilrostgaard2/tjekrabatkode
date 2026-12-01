@@ -253,20 +253,6 @@ write("/butikker/", "stores.html", priority="0.7", groups=sorted(groups.items())
       desc=f"Oversigt over alle {N_STORES} butikker med rabatkoder og tilbud på {NAME}. Find din butik fra A til Å.",
       ld=[ORG, ld_breadcrumb(cr)])
 
-# ---------- Black Friday / Cyber Monday ----------
-bf_faq = [
- {"q": f"Hvornår er Black Friday {TODAY.year}?", "a": f"Black Friday faldt fredag den 27. november {TODAY.year}, og Cyber Monday er mandag den 30. november {TODAY.year}. Mange butikker kører 'Black Week' hele uge 48."},
- {"q": "Kan man bruge rabatkoder oven i Black Friday-priser?", "a": "Det afhænger af butikken. Nogle koder gælder oveni nedsatte priser, andre gælder kun fuldpris-varer. Betingelserne står under hver kode."},
- {"q": "Hvordan undgår jeg falske Black Friday-tilbud?", "a": "Sammenlign med prisen før kampagnen, brug prissammenligning, og vær skeptisk over for 'før-priser' der kun har gældt kort tid. Handl gerne hos e-mærkede butikker."}]
-cr = crumbs((f"Black Friday & Cyber Monday {TODAY.year}", "/black-friday-rabatkoder/"))
-write("/black-friday-rabatkoder/", "landing.html", priority="0.9", crumbs=cr, faq=bf_faq,
-      h1=f"Black Friday & Cyber Monday rabatkoder {TODAY.year}",
-      lead=f"Alle aktive rabatkoder lige nu – med de kampagnekoder der udløber først øverst. Opdateret {DATE_DK}.",
-      offers=expiring + [x for x in code_offers if not x[1]["expires"]],
-      title=f"Black Friday og Cyber Monday rabatkoder {TODAY.year}",
-      desc=f"Black Week, Black Friday og Cyber Monday {TODAY.year}: aktive rabatkoder direkte fra butikkerne. Koder med kort udløb vist først.",
-      ld=[ORG, ld_breadcrumb(cr), ld_faq(bf_faq)])
-
 # ---------- statiske sider ----------
 for slug, tpl, t, d in [
     ("om-os", "about.html", f"Om {NAME} – sådan finder og tjekker vi rabatkoder", f"Hvem står bag {NAME}, hvor koderne kommer fra, og hvordan vi arbejder redaktionelt."),

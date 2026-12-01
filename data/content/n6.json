@@ -1,0 +1,29 @@
+{
+ "natures-nctar": {
+  "intro": "Shilajit og andre plantebaserede kosttilskud er det, Natures N´ctar sælger. En velkomstkode giver 10% i rabat.",
+  "about": "Butikken beskriver sig som en webshop med naturlige kosttilskud. Shilajit er en mørk, harpiksagtig masse, der samles i bjergegne og sælges som harpiks, pulver eller kapsler. Se efter, om produktet er testet for tungmetaller af et uafhængigt laboratorium, og om analysen kan ses. Kosttilskud må kun markedsføres med godkendte sundhedsanprisninger og erstatter ikke en varieret kost. Tager du medicin, eller er du gravid, så spørg din læge først.",
+  "tips": [
+   "Bed om eller find analysecertifikatet for den batch, du køber, før du bestiller."
+  ],
+  "faq": [
+   {
+    "q": "Hvilken form for shilajit er nemmest at dosere?",
+    "a": "Kapsler har en fast mængde pr. stk. Harpiks skal måles af med en lille ske og opløses i væske, så dosis bliver mindre præcis."
+   }
+  ]
+ },
+ "spilentusiasten": {
+  "intro": "Brætspil til både familieaftener og garvede spillere sælges hos SpilEntusiasten, som lægger vægt på lave priser og bæredygtighed.",
+  "about": "SpilEntusiasten sælger fysiske brætspil. Tre oplysninger på æsken fortæller det meste: antal spillere, spilletid og alder. Tjek dem mod dem, du skal spille med, for et spil til fire fungerer sjældent godt med to. Se også efter sproget. Mange spil findes kun på engelsk, og tekst på kortene kan være en barriere for børn. Udvidelser kræver som regel grundspillet.",
+  "tips": [
+   "Tjek, om spillet er på dansk, hvis I spiller med børn.",
+   "Butikken har tidligere haft kampagnekoder med minimumskøb på 50 kr., så en ny kode kan have samme vilkår."
+  ],
+  "faq": [
+   {
+    "q": "Hvordan vælger jeg et brætspil til familien?",
+    "a": "Gå efter den yngste spillers alder og en spilletid på under en time. Samarbejdsspil, hvor alle vinder eller taber sammen, fungerer godt, når børnene er små."
+   }
+  ]
+ }
+}

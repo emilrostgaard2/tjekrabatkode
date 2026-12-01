@@ -37,7 +37,7 @@
     $(".m-code",modal).textContent=d.code;
     var go=$(".m-go",modal);go.href=d.href;go.textContent="Gå til "+d.store+" →";
     var tr=$(".m-terms",modal);if(d.terms){tr.textContent=d.terms;tr.style.display=""}else{tr.style.display="none"}
-    $(".copied",modal).textContent=d.copied?"✓ Koden er kopieret – indsæt den i kurven hos "+d.store:"Markér koden og kopiér den manuelt";
+    $(".copied",modal).textContent=d.copied?"✓ Koden er kopieret – indsæt den i kurven hos "+d.store:"Tryk Kopiér, og indsæt koden i kurven hos "+d.store;
     lastFocus=document.activeElement;modal.classList.add("on");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
     setTimeout(function(){$(".m-copy",modal).focus()},30);
   }
@@ -58,16 +58,25 @@
     var d=dataOf(el);
     if(S.get("rv_"+d.id))markShown(el,d.code);
     el.addEventListener("click",function(e){
-      // Ny fane åbnes af selve linket (target=_blank) -> affiliate-cookie sættes ved brugerens klik.
       if(el.classList.contains("shown")){e.preventDefault();copy(d.code).then(function(){toast("Koden "+d.code+" er kopieret")});return}
+      // Almindeligt venstreklik: vores side med koden åbner i en ny fane (som får fokus),
+      // og butikken indlæses i denne fane bagved. Brugeren bliver hos os og ser koden med det samme.
+      if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+      e.preventDefault();
       S.set("rv_"+d.id,"1");
-      copy(d.code).then(function(ok){d.copied=ok;openModal(d);markShown(el,d.code)});
+      var here=location.pathname+"?kode="+encodeURIComponent(d.id)+"&k=1#"+d.id;
+      var w=null;try{w=window.open(here,"_blank")}catch(x){}
+      copy(d.code).then(function(ok){
+        if(w){location.href=d.href}                       // butikken i fanen bagved -> cookie sættes
+        else{d.copied=ok;openModal(d);markShown(el,d.code)}  // pop op-blokering: vis koden her, "Gå til butik" åbner linket
+      });
     });
   });
 
-  /* Delbare links: ?kode=ID åbner modal uden at åbne butikken */
+  /* ?kode=ID viser koden (bruges af klikket ovenfor og af delbare links) */
   var m=location.search.match(/[?&]kode=([\w-]+)/);
-  if(m){var el=$('a.rev[data-id="'+m[1]+'"]');if(el){var d=dataOf(el);d.copied=false;openModal(d);markShown(el,d.code)}}
+  if(m){var el=$('a.rev[data-id="'+m[1]+'"]');if(el){var d=dataOf(el);d.copied=/[?&]k=1/.test(location.search);openModal(d);markShown(el,d.code);
+    try{history.replaceState(null,"",location.pathname+location.hash)}catch(x){}}}
 
   /* ---------- Søgning ---------- */
   function initSearch(box){

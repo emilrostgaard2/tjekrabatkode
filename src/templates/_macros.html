@@ -28,7 +28,7 @@
   {% if c.terms %}<p>{{ c.terms }}</p>{% endif %}
   <div class="meta"><span class="tag ok">{{ 'Rabatkode' if c.kind=='code' else 'Tilbud – ingen kode' }}</span><span class="tag exp-tag">{{ c.exp_text }}</span><span class="tag">Fra butikken via Partner-ads</span></div>
  </div>
- <div class="act">{{ reveal(s, c) }}<div class="ad">Annoncelink · åbner {{ s.name }} i ny fane</div></div>
+ <div class="act">{{ reveal(s, c) }}<div class="ad">Annoncelink · {{ s.brand }} åbner i en fane bagved</div></div>
 </article>
 {% endmacro %}
 
